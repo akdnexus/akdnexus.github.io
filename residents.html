@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="bn"><head><meta charset="utf-8">
+<html data-root="" lang="bn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AkD Nexus · Residents — ২৮টা game-এর character</title><meta name="description" content="Nexus-এ বাস করা ২৮টা game-এর character, তাঁদের কাজ, বাসস্থান আর Eco Site-এর Architect।"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:site_name" content="AkD Nexus"><meta property="og:title" content="AkD Nexus · Residents — ২৮টা game-এর character"><meta property="og:description" content="Nexus-এ বাস করা ২৮টা game-এর character, তাঁদের কাজ, বাসস্থান আর Eco Site-এর Architect।"><meta property="og:image" content="https://akdnexus.github.io/og-image.jpg"><meta property="og:url" content="https://akdnexus.github.io/residents.html"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
@@ -117,7 +117,7 @@ section{border-top:1px solid;border-image:linear-gradient(90deg,transparent,var(
 #am a{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;color:var(--tx);text-decoration:none;font-size:15px;transition:.2s}
 #am a:hover{background:var(--ln)}#am a.c{border:1px solid var(--gd);color:var(--gd);pointer-events:none}
 #am a b{font:700 13px Cinzel,serif;color:var(--gd);min-width:22px}
-</style><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600&display=swap" rel="stylesheet"></head><body><div id="pg"></div>
+</style><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/nexus.css"></head><body><div id="pg"></div>
 <div class="bg"><i></i><i></i><i></i></div>
 <header class="hero"><div class="cvg"><i></i><i></i><i></i><i></i><i></i></div>
 <div class="orb"><b></b><b></b><b></b><span>👥</span></div>
@@ -350,4 +350,4 @@ const tile=(id,n,b,i,c)=>`<a class="gtl ${c||''}" href="#${id}" data-g="${id}"><
 document.getElementById('gt').innerHTML=T1.map((x,i)=>{const n=String(i+1).padStart(2,'0');return tile('g'+n,n,x[0],x[1])}).join('');
 document.getElementById('ge').innerHTML=T2.map((x,i)=>tile('e'+(i+1),'E'+(i+1),x[1],x[0],'eco')).join('');
 document.getElementById('xp').addEventListener('click',e=>{const a=e.target.closest('[data-g]');if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.g);if(t){t.closest('.rv').classList.add('on');t.scrollIntoView({behavior:'smooth'})}});
-})();</script><a class="akdhome" href="index.html" aria-label="AkD Nexus হোম"><img src="images/logo-mark.png" alt="">AKD NEXUS</a><style>.akdhome{position:fixed;z-index:60;left:max(12px,env(safe-area-inset-left,0px));top:calc(12px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:8px;padding:4px 14px 4px 4px;border:1px solid #e8b95a;border-radius:99px;background:#0b0c10c7;backdrop-filter:blur(6px);color:#e8b95a;font:600 11px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.22em;text-decoration:none}.akdhome img{width:28px;height:28px;border-radius:50%;display:block}</style></body></html>
+})();</script><a class="akdhome" href="index.html" aria-label="AkD Nexus হোম"><img src="images/logo-mark.png" alt="">AKD NEXUS</a><style>.akdhome{position:fixed;z-index:60;left:max(12px,env(safe-area-inset-left,0px));top:calc(12px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:8px;padding:4px 14px 4px 4px;border:1px solid #e8b95a;border-radius:99px;background:#0b0c10c7;backdrop-filter:blur(6px);color:#e8b95a;font:600 11px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.22em;text-decoration:none}.akdhome img{width:28px;height:28px;border-radius:50%;display:block}</style><script src="assets/data.js"></script><script src="assets/nexus.js"></script></body></html>
