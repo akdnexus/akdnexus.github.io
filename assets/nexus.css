@@ -46,3 +46,22 @@ html.nx-calm .static{display:block;max-width:34rem;margin:4rem auto;padding:0 1.
 .chno{font-size:1.25rem!important;letter-spacing:.2em!important;color:var(--gold)!important}.day{border:0!important;color:var(--mute)!important;font-size:.8rem!important;padding:0!important}
 @media(prefers-reduced-motion:reduce){body{animation:none}#nxm,#nxd,#nxb{transition:none}}
 .cp{bottom:calc(7% + 60px)!important}
+
+nav.pn{display:none!important}
+#nxb .hm .lg{position:relative;width:36px;height:36px;display:grid;place-items:center}#nxb .hm .lg::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,var(--g),transparent 55%,var(--g));-webkit-mask:radial-gradient(circle,transparent 15px,#000 16px);mask:radial-gradient(circle,transparent 15px,#000 16px);animation:lg 2.6s cubic-bezier(.3,.7,.2,1) 1}#nxb .hm .lg img{width:30px;height:30px}
+@keyframes lg{from{transform:rotate(-360deg);opacity:0}}
+#nxd a:hover,#nxd button:hover{color:var(--nxc)}
+.nxh{position:absolute;inset:0;pointer-events:none;overflow:hidden;color:var(--nxc);opacity:.3;mix-blend-mode:screen}
+.nxh svg{position:absolute;inset:0;width:100%;height:100%;margin:auto}
+.nxh-core svg{width:min(120vh,100%)}.nxh-core .r1{animation:sp 90s linear infinite}.nxh-core .r2{animation:sp 120s linear infinite reverse}.nxh-core .r3{animation:sp 60s linear infinite}
+.nxh-core circle{transform-origin:200px 200px}@keyframes sp{to{transform:rotate(360deg)}}
+.nxh-atlas .dr path{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 5s ease forwards}.nxh-atlas .dr path:nth-child(2){animation-delay:.5s}.nxh-atlas .dr path:nth-child(3){animation-delay:1s}.nxh-atlas .dr path:nth-child(n+4){animation-delay:1.6s}
+@keyframes dr{to{stroke-dashoffset:0}}.nxh-atlas .pd{animation:pu 3s ease-in-out infinite}.nxh-atlas .pd:nth-child(2){animation-delay:1s}.nxh-atlas .pd:nth-child(3){animation-delay:2s}@keyframes pu{50%{opacity:.15}}
+.nxh-residents i{position:absolute;width:70px;height:96px;border:1px solid currentColor;border-radius:8px;left:calc(var(--n,1)*15%);bottom:-110px;animation:fl 14s linear infinite;animation-delay:calc(var(--n,1)*-2.3s)}
+.nxh-residents i:nth-child(1){--n:1}.nxh-residents i:nth-child(2){--n:2}.nxh-residents i:nth-child(3){--n:3}.nxh-residents i:nth-child(4){--n:4}.nxh-residents i:nth-child(5){--n:5}.nxh-residents i:nth-child(6){--n:6}
+@keyframes fl{to{transform:translateY(-120vh) rotate(8deg);opacity:0}}
+.nxh-legacy .cd{position:absolute;left:50%;bottom:-20%;width:70vmin;height:70vmin;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,currentColor,transparent 62%);animation:fk 4.2s ease-in-out infinite}
+@keyframes fk{0%,100%{opacity:.55;transform:translateX(-50%) scale(1)}30%{opacity:.9;transform:translateX(-50%) scale(1.06)}55%{opacity:.65}78%{opacity:.85;transform:translateX(-50%) scale(1.03)}}
+html.nx-lite body::after,html.nx-lite .nxh{display:none}html.nx-lite #nxb,html.nx-lite #nxd,html.nx-lite #nxs{backdrop-filter:none}html.nx-lite .pc::before{display:none}html.nx-lite *{filter:none!important}
+@media(prefers-reduced-motion:reduce){.nxh *,.nxh{animation:none!important}}
+#nxb nav{position:static;background:none;border:0;padding:0;margin:0;box-shadow:none;width:auto;height:auto;inset:auto}#nxb nav a{border:0;background:none;padding:0;border-radius:0;box-shadow:none;margin:0}
