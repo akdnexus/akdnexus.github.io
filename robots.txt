@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akdnexus.github.io/sitemap.xml
