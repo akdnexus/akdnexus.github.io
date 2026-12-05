@@ -1,86 +1,165 @@
-<!DOCTYPE html><html lang="bn" data-root="" data-theme="dark"><head><meta charset="utf-8">
+<!DOCTYPE html><html lang="bn" data-theme="dark"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AkD Nexus · The Eternal Convergence</title><meta name="description" content="AkD Nexus: One Universe. Infinite Legacies. Nothing is rewritten. Nothing is forgotten. Every story continues. গল্প, character আর জগতের আর্কাইভ."><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:site_name" content="AkD Nexus"><meta property="og:title" content="AkD Nexus · The Eternal Convergence"><meta property="og:description" content="One Universe. Infinite Legacies. Nothing is rewritten. Nothing is forgotten."><meta property="og:image" content="https://akdnexus.github.io/og-image.jpg"><meta property="og:url" content="https://akdnexus.github.io/"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AkD Nexus","alternateName":"The Eternal Convergence","description":"One Universe. Infinite Legacies.","inLanguage":"bn"}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hind+Siliguri:wght@400;500&family=Noto+Serif+Bengali:wght@600;700&display=swap">
-<link rel="stylesheet" href="assets/nexus.css"><style>
-:root{--ink:#0b0d13;--bone:#ebe5d6;--mute:#a7a395;--gold:#e9b85b;--mist:#8aa0c0;--line:#ffffff1c;color-scheme:dark;box-sizing:border-box}
-*,*::before,*::after{box-sizing:inherit}html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--ink);color:var(--bone);font:400 1.0625rem/1.85 'Hind Siliguri',system-ui,sans-serif;overflow-x:hidden}
-a{color:inherit}img{display:block;max-width:100%}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-.hero{height:270vh;position:relative;--p:0}
-.stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2rem;padding-top:3.4rem;background:radial-gradient(ellipse at 50% 70%,#1a1408,var(--ink) 65%)}
-.door{width:min(34vw,150px);aspect-ratio:1/1.75;border-radius:999px 999px 0 0;background:#05060a;border:1px solid #e9b85b66;border-bottom:0;position:relative;overflow:hidden;transform-origin:50% 60%;transform:scale(calc(1 + var(--p)*var(--p)*18));opacity:clamp(0,calc((1 - var(--p))*9),1);flex:0 0 auto}
-.door i{position:absolute;left:50%;bottom:0;top:7%;width:calc(15% + var(--p)*90%);transform:translateX(-50%);background:linear-gradient(#ffe6ae,var(--gold) 55%,#e9b85b00);box-shadow:0 0 70px 14px #e9b85b55;animation:open 3.2s cubic-bezier(.2,.7,.2,1) both}
-@keyframes open{from{width:2px;opacity:.4}}
-.fl{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 55%,#fff3d2,#e9b85b 62%);opacity:min(clamp(0,calc((var(--p) - .6)*4),1),clamp(0,calc((1 - var(--p))*9),1))}
-.tx{text-align:center;opacity:clamp(0,calc(1 - var(--p)*2.4),1);transform:translateY(calc(var(--p)*-40px));padding:0 1rem}
-h1{margin:0;font:600 clamp(3.2rem,11vw,6.4rem)/.95 'Cormorant Garamond',serif;animation:ti 2.4s .5s cubic-bezier(.2,.7,.2,1) both}
-@keyframes ti{from{opacity:0;letter-spacing:.25em}}@keyframes up{from{opacity:0;transform:translateY(14px)}}
-.sub{margin:.4rem 0 .8rem;font:italic 500 clamp(1.25rem,4vw,1.9rem) 'Cormorant Garamond',serif;color:var(--gold);animation:ti 2s 1s both}
-.vow{margin:0 0 1rem;font:500 1.1rem/1.6 'Cormorant Garamond',serif;color:var(--mist);animation:ti 2s 1.4s both}
-.fb{margin:0 0 1.3rem;font:500 .95rem 'Cormorant Garamond',serif;color:var(--mute);letter-spacing:.2em;animation:up 1.4s 2s both}
-.fb b{display:block;margin-top:.2rem;font:600 clamp(1.25rem,4.2vw,1.9rem) 'Cormorant Garamond',serif;letter-spacing:.14em;color:#d9a64b}
-.fb b span span{display:inline-block;opacity:0;animation:ch .9s calc(2.2s + var(--i)*.06s) cubic-bezier(.2,.7,.2,1) forwards,gl 1.4s calc(3.8s + var(--i)*.07s) ease-in-out 1}
-@keyframes ch{from{opacity:0;transform:translateY(.5em) scale(.9);filter:blur(5px)}to{opacity:1}}@keyframes gl{50%{color:#fff3cf;text-shadow:0 0 14px #ffd98a}}
-.btns{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;animation:up 1.4s 3.4s both}
-.btn{display:inline-block;padding:.7rem 1.5rem;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-weight:500;transition:background .3s,color .3s}
-.btn.p{background:var(--gold);color:#1a1306}.btn:hover{background:#e9b85b2e;color:var(--bone)}.btn.p:hover{background:#f3c978;color:#1a1306}
-.ql{margin-top:1rem;font-size:.95rem;animation:up 1.4s 3.8s both}.ql a{color:var(--mute);text-decoration:none;margin:0 .7rem;border-bottom:1px solid #ffffff2a;transition:color .3s}.ql a:hover{color:var(--gold)}
-.orn{text-align:center;color:var(--gold);letter-spacing:.5em;padding:1rem 0;opacity:.8}
-section{padding:4.5rem 0;scroll-margin-top:3.5rem}
-h2{margin:0 0 .5rem;font:700 clamp(1.9rem,5vw,2.8rem)/1.3 'Noto Serif Bengali',serif}
-.lead{margin:0 0 2rem;color:var(--mute);max-width:38rem}
-.vh{margin:2.6rem 0 1rem;font:italic 500 1.5rem 'Cormorant Garamond',serif;color:var(--gold)}.vh small{font:400 1rem 'Hind Siliguri',sans-serif;color:var(--mute);margin-left:.6rem}
-.tlw{margin:0 0 2rem}.tlw .ln{height:1px;background:linear-gradient(90deg,var(--gold),transparent);transform:scaleX(0);transform-origin:left;transition:transform 2.2s cubic-bezier(.2,.7,.2,1);margin-bottom:.6rem}.tlw.on .ln{transform:none}
-.tl{display:flex;height:44px;gap:2px}
-.tl a{position:relative;display:grid;place-items:center;min-width:0;background:hsl(var(--h) 55% 36%);color:#fff;text-decoration:none;font:600 .85rem 'Noto Serif Bengali',serif;transform:scaleY(0);transform-origin:bottom;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .3s;transition-delay:calc(var(--i)*80ms)}
-.tlw.on .tl a{transform:none}.tl a:hover{filter:brightness(1.4);transition-delay:0s}.tl a::after{content:attr(data-t);position:absolute;bottom:115%;left:50%;transform:translateX(-50%);white-space:nowrap;padding:.2rem .6rem;background:#0b0d13f0;border:1px solid var(--line);font:500 .8rem 'Hind Siliguri',sans-serif;opacity:0;pointer-events:none;transition:opacity .25s;z-index:3}.tl a:hover::after{opacity:1}
-.gp{background:repeating-linear-gradient(90deg,#ffffff1a 0 2px,transparent 2px 8px);animation:gf 3s ease-in-out infinite}@keyframes gf{50%{opacity:.35}}
-.tlc{display:flex;justify-content:space-between;margin-top:.4rem;font:500 .95rem 'Cormorant Garamond',serif;color:var(--mute)}
-.pcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
-.pc{position:relative;display:flex;flex-direction:column;min-height:300px;padding:1.4rem 1.5rem;border:1px solid var(--line);background:linear-gradient(165deg,hsl(var(--h) 42% 15%),hsl(var(--h) 35% 6%));overflow:hidden;text-decoration:none;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .4s}
-.pc::before{content:"";position:absolute;inset:0;background:radial-gradient(340px circle at var(--x,50%) var(--y,0),hsl(var(--h) 85% 60%/.3),transparent 70%);opacity:0;transition:opacity .4s}
-.pc:hover{transform:translateY(-6px);border-color:hsl(var(--h) 70% 55%)}.pc:hover::before{opacity:1}.pc>*{position:relative}
-.pc .n{font:700 4rem/1 'Noto Serif Bengali',serif;color:hsl(var(--h) 70% 72%)}.pc .ad{margin-top:.2rem;font-size:.85rem;color:var(--mute)}
-.pc h3{margin:1.1rem 0 0;font:600 1.4rem/1.4 'Noto Serif Bengali',serif}.pc em{font:italic 500 1.1rem 'Cormorant Garamond',serif;color:var(--mist)}
-.pc p{margin:.5rem 0 1rem;color:var(--mute);font-size:.95rem}.pc .d{margin-top:auto;font:500 .95rem 'Cormorant Garamond',serif;color:var(--mute)}
-.v2{margin-top:1.4rem;padding:2.2rem 1.5rem;border:1px dashed #e9b85b55;text-align:center;color:var(--mute)}.v2 b{display:block;font:600 1.5rem 'Cormorant Garamond',serif;color:var(--gold)}
-.frame{padding:.6rem;border:1px solid var(--line);background:#07080c}.frame img{width:100%;height:auto;object-fit:contain}
-.mf{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:3rem;align-items:start}.logo{width:min(240px,70%);height:auto;margin-bottom:1.2rem}
-.ds{display:flex;gap:1.2rem;align-items:center;padding:1.1rem 1rem 1.1rem 1.4rem;margin-bottom:.7rem;border-left:4px solid var(--c);background:#ffffff08;text-decoration:none;transition:transform .35s,background .35s}.ds:hover{transform:translateX(8px);background:#ffffff12}
-.ds b{font:600 2rem 'Cormorant Garamond',serif;color:var(--c)}.ds strong{display:block;font:600 1.5rem 'Cormorant Garamond',serif}.ds small{color:var(--mute);font-size:.95rem}
-dl{margin:1.6rem 0 0}dt{font:600 1.25rem 'Cormorant Garamond',serif;color:var(--gold);margin-top:.9rem}dd{margin:0;color:var(--mute)}
-.fd{display:grid;grid-template-columns:1.15fr 1fr;gap:2.5rem;align-items:center}.phs{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
-.fd .t h2{margin-bottom:.2rem}.note{margin:1.2rem 0 0;font:italic 500 1.5rem/1.4 'Cormorant Garamond',serif;color:var(--gold)}
-footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);text-align:center;color:var(--mute);font-size:.95rem}footer b{display:block;margin-top:1.2rem;font:600 1.2rem 'Cormorant Garamond',serif;color:var(--bone)}
-.rv{opacity:0;transform:translateY(26px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}.rv.on{opacity:1;transform:none}
-@media(max-width:760px){.mf,.fd{grid-template-columns:1fr;gap:2rem}section{padding:3.2rem 0}.pc .n{font-size:3.4rem}.tl a{font-size:.7rem}.btn{padding:.65rem 1.2rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero{height:auto}.stage{position:relative;min-height:100svh}.door,.tx,.fl{transform:none;opacity:1}.fl{opacity:0}.rv,.tl a{opacity:1;transform:none}.tlw .ln{transform:none}*{animation:none!important}.fb b span span{opacity:1}}
+<title>AkD Nexus · The Eternal Convergence</title>
+<meta name="description" content="AkD Nexus: One Universe. Infinite Legacies. বিভিন্ন গেমের অসমাপ্ত গল্প এখানে শান্তি পেয়েছে। Nothing is rewritten. Nothing is forgotten. Every story continues.">
+<meta name="robots" content="index,follow"><meta name="theme-color" content="#070a12">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AkD Nexus"><meta property="og:title" content="AkD Nexus · The Eternal Convergence"><meta property="og:description" content="One Universe. Infinite Legacies. Every story continues."><meta property="og:image" content="https://akdnexus.github.io/og-image.jpg"><meta property="og:url" content="https://akdnexus.github.io/"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://akdnexus.github.io/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Serif+Bengali:wght@400;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AkD Nexus","alternateName":"The Eternal Convergence","url":"https://akdnexus.github.io/","description":"One Universe. Infinite Legacies.","inLanguage":"bn"}</script>
+<style>
+@view-transition{navigation:auto}
+:root{--bg:#070a12;--bg2:#0d1322;--tx:#ece6d6;--mu:#a29d8f;--gd:#e8b95a;--bl:#7fb0ff;--ln:#ffffff1c;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.95 'Noto Serif Bengali',serif;overflow-x:hidden}
+a{color:inherit}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:70;background:radial-gradient(120% 95% at 50% 42%,transparent 58%,#000b 100%)}
+body:after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:71;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr .9s steps(3) infinite}
+@keyframes gr{33%{transform:translate(-3%,2%)}66%{transform:translate(2%,-3%)}}
+.lb{position:fixed;left:0;right:0;height:15vh;background:#000;z-index:90;pointer-events:none;transition:transform 1.9s cubic-bezier(.7,0,.2,1) .5s}
+.lb.t{top:0}.lb.b{bottom:0}.go .lb.t{transform:translateY(-101%)}.go .lb.b{transform:translateY(101%)}
+.bar{position:fixed;top:0;left:0;right:0;z-index:80;padding-top:env(safe-area-inset-top,0px);transition:transform .5s;background:linear-gradient(#070a12f0,#070a1200)}
+.bar.h{transform:translateY(-115%)}
+.bar div{max-width:1100px;margin:auto;display:flex;align-items:center;gap:2px;padding:12px 18px;overflow-x:auto;scrollbar-width:none}
+.bar b{font:700 13px Cinzel,serif;letter-spacing:.32em;color:var(--gd);margin-right:auto;white-space:nowrap}
+.bar a{font:500 11px Cinzel,serif;letter-spacing:.2em;text-decoration:none;color:var(--mu);padding:6px 11px;white-space:nowrap;transition:.3s}.bar a:hover{color:var(--gd)}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:96px 22px 90px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:56vmin;height:56vmin;border-radius:50%;background:radial-gradient(circle,#e8b95a,transparent 65%);opacity:0;animation:glow 7s ease-in-out 1s infinite}
+@keyframes glow{0%{opacity:0;transform:scale(.4)}50%{opacity:.2;transform:scale(1.1)}100%{opacity:0;transform:scale(.4)}}
+.rg{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.rg i{grid-area:1/1;width:80vmin;height:80vmin;border:1px solid var(--gd);border-radius:50%;opacity:0;animation:conv 15s linear infinite}
+.rg i:nth-child(2){animation-delay:-3s}.rg i:nth-child(3){animation-delay:-6s}.rg i:nth-child(4){animation-delay:-9s}.rg i:nth-child(5){animation-delay:-12s}
+@keyframes conv{0%{transform:scale(2.1);opacity:0}25%{opacity:.5}100%{transform:scale(.08);opacity:0}}
+.hero>*{position:relative}.hero>.rg{position:absolute}
+.orn{color:var(--gd);letter-spacing:.5em;opacity:0;animation:fi 2s 1.6s forwards,sw 7s 4s ease-in-out infinite}@keyframes sw{50%{letter-spacing:.85em}}@keyframes fi{to{opacity:1}}
+h1{font:700 clamp(46px,12.5vw,134px)/1 Cinzel,serif;margin:.28em 0 .06em;color:var(--tx);text-shadow:0 0 40px #e8b95a40}
+h1 span{display:inline-block;opacity:0;filter:blur(14px);transform:translateY(20px);animation:ltr 1.5s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(1.7s + var(--i)*75ms)}
+h1 .sp{width:.32em}
+@keyframes ltr{to{opacity:1;filter:blur(0);transform:none}}
+.eter{font:500 clamp(13px,3.3vw,23px) Cinzel,serif;letter-spacing:.44em;color:var(--gd);opacity:0;animation:fi 2s 3.3s forwards}
+.tg{font:italic 500 clamp(19px,3.5vw,27px) 'Cormorant Garamond',serif;margin:22px 0 0;opacity:0;animation:fi 2s 3.8s forwards}
+.fb{font:500 10px Cinzel,serif;letter-spacing:.38em;color:var(--mu);margin-top:34px;opacity:0;animation:fi 2s 4.2s forwards}
+.fn{font:700 clamp(17px,3.7vw,25px) Cinzel,serif;margin:4px 0 0;background:linear-gradient(100deg,#e8b95a 30%,#fff3cf 50%,#e8b95a 70%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;animation:tight 2.6s 4.4s both,sweep 7s 7s linear infinite}
+@keyframes tight{from{letter-spacing:.75em;opacity:0}to{letter-spacing:.14em;opacity:1}}@keyframes sweep{to{background-position:-260% 0}}
+.vow{margin-top:18px;color:var(--mu);font-size:14.5px;font-style:italic;line-height:1.8;opacity:0;animation:fi 2s 5.2s forwards}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin-top:34px;opacity:0;animation:fi 2s 5.6s forwards}
+.cta{display:inline-block;padding:13px 32px;border:1px solid var(--gd);border-radius:99px;font:600 12px Cinzel,serif;letter-spacing:.26em;text-decoration:none;color:var(--gd);transition:.35s;animation:br 4.5s ease-in-out infinite}
+.cta:hover{background:var(--gd);color:var(--bg)}@keyframes br{50%{box-shadow:0 0 32px -4px #e8b95a88}}
+.gh{font:500 11px Cinzel,serif;letter-spacing:.2em;color:var(--mu);text-decoration:none;padding:10px 14px;transition:.3s}.gh:hover{color:var(--gd)}
+.cue{position:absolute!important;bottom:26px;left:50%;width:1px;height:46px;background:linear-gradient(var(--gd),transparent);opacity:0;animation:fi 2s 6.2s forwards,cu 2.4s 6.2s ease-in-out infinite}@keyframes cu{50%{transform:scaleY(.4);transform-origin:top}}
+#idea{position:relative;height:300vh}
+.stick{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 24px;overflow:hidden}
+.big{font:600 clamp(26px,5.4vw,56px)/1.55 'Noto Serif Bengali',serif;max-width:880px;text-align:center;margin:0;position:relative;z-index:2}
+.big span{color:#ffffff22;transition:color .7s,text-shadow .7s}.big span.on{color:var(--tx);text-shadow:0 0 30px #e8b95a50}
+.dots{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}.dots.rot{animation:spin 90s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.dots i{grid-area:1/1;width:11px;height:11px;border-radius:50%;opacity:0;will-change:transform,opacity;box-shadow:0 0 14px currentColor}
+.stats{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:24px 44px;justify-content:center;margin-top:44px;opacity:0;transform:translateY(16px);transition:opacity 1s,transform 1s}.stats.on{opacity:1;transform:none}
+.stats div{text-align:center}.stats b{display:block;font:700 clamp(30px,6vw,52px)/1 Cinzel,serif;color:var(--gd)}.stats span{font-size:13px;color:var(--mu)}
+main{max-width:1060px;margin:auto;padding:0 20px}
+section.s{padding:110px 0 30px;position:relative}
+.sec{font:500 11px Cinzel,serif;letter-spacing:.34em;color:var(--gd)}
+h2{font:600 clamp(26px,5vw,40px)/1.35 'Noto Serif Bengali',serif;margin:.25em 0 .6em}h2 small{display:block;font:italic 500 .62em 'Cormorant Garamond',serif;color:var(--mu);margin-top:2px}
+.hd2{display:grid;grid-template-columns:1fr 210px;gap:38px;align-items:center;margin-bottom:34px}
+.pf{margin:0}.pf img{display:block;width:100%;border-radius:3px;border:1px solid var(--gd);padding:6px;background:var(--bg2);box-shadow:0 0 50px -16px var(--gd)}.pf figcaption{font:500 10px Cinzel,serif;letter-spacing:.24em;color:var(--mu);margin-top:8px;text-align:center}
+.cnt{display:inline-block;font:600 11px Cinzel,serif;letter-spacing:.2em;color:var(--gd);border:1px solid var(--ln);border-radius:99px;padding:6px 16px}
+.th{position:relative;padding-left:48px;--p:0}
+.th:before,.th:after{content:"";position:absolute;left:14px;top:8px;width:2px;border-radius:2px}
+.th:before{bottom:8px;background:var(--ln)}.th:after{height:calc((100% - 16px)*var(--p));background:linear-gradient(var(--gd),var(--bl));box-shadow:0 0 12px var(--gd)}
+.en{position:relative;display:flex;gap:26px;align-items:center;padding:20px 0 26px;text-decoration:none}
+.en:before{content:"";position:absolute;left:-41px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--bg);border:2px solid var(--ln);transition:.5s}.en.on:before{border-color:var(--gd);background:var(--gd);box-shadow:0 0 14px var(--gd)}
+.door{position:relative;flex:0 0 76px;height:108px;border:1px dashed var(--gd);border-radius:40px 40px 3px 3px;overflow:hidden;background:#0a0f1c;perspective:300px;opacity:.6;transition:.5s}
+.door:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#fff3cf,#e8b95a 55%,#b9802a);opacity:.35;transition:.6s}
+.door i{position:absolute;inset:0;transform-origin:left center;display:grid;place-items:center;font:700 22px Cinzel,serif;font-style:normal;color:var(--gd);background:linear-gradient(90deg,#161d31,#0c1220);border-right:1px solid var(--gd);transition:transform .9s cubic-bezier(.3,.7,.2,1);z-index:2}
+.en.found .door{opacity:1;border-style:solid;box-shadow:0 0 34px -8px var(--gd)}.en.found .door i{transform:rotateY(-28deg)}
+.en:hover .door{opacity:1}.en:hover .door:before{opacity:1}.en:hover .door i{transform:rotateY(-72deg)}
+.en h3{font:700 13px Cinzel,serif;letter-spacing:.26em;color:var(--gd);margin:0 0 2px}
+.en .q{font:600 clamp(20px,3.8vw,27px)/1.45 'Noto Serif Bengali',serif;margin:0;transition:.3s}.en:hover .q{color:var(--gd)}
+.en p{margin:.2em 0 0;color:var(--mu);font-size:15px;line-height:1.75}
+.en .bd{display:inline-block;font:600 9px Cinzel,serif;letter-spacing:.2em;color:var(--bg);background:var(--gd);border-radius:99px;padding:3px 10px;margin-left:10px;vertical-align:middle}
+.nd{position:relative;display:grid;grid-template-columns:78px 1fr;column-gap:8px;align-items:baseline;padding:16px 0 26px;text-decoration:none;transition:opacity .4s}
+.nd:before{content:"";position:absolute;left:-41px;top:28px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--ln);transition:.5s}.nd.on:before{border-color:var(--gd);background:var(--gd);box-shadow:0 0 14px var(--gd)}
+.nd .no{grid-row:1/3;font:700 44px/1 Cinzel,serif;color:transparent;-webkit-text-stroke:1px color-mix(in srgb,var(--gd) 70%,transparent);transition:.4s}.nd:hover .no{color:#e8b95a22}
+.nd .d{font:500 11px Cinzel,serif;letter-spacing:.24em;color:var(--gd)}.nd h4{font:600 clamp(21px,4vw,27px)/1.4 'Noto Serif Bengali',serif;margin:.1em 0 0;transition:.3s}.nd:hover h4{color:var(--gd);transform:translateX(5px)}
+.nd em{display:block;font:italic 500 19px 'Cormorant Garamond',serif;color:var(--mu)}.nd .tt{grid-column:2}.nd p{margin:.3em 0 0;color:var(--mu);font-size:15.5px;line-height:1.8;grid-column:2}
+.th.hv .nd:not(:hover){opacity:.42}
+@media(min-width:900px){.nd{grid-template-columns:78px minmax(0,1.1fr) minmax(0,.9fr);column-gap:26px;align-items:center}.nd .no{grid-row:auto}.nd p{grid-column:3;margin:0;padding-left:22px;border-left:1px solid var(--ln);font-size:15px}}
+.vl2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;margin-bottom:42px}
+.vl2 img{display:block;width:100%;border-radius:4px;border:1px solid var(--ln);box-shadow:0 30px 60px -30px #000}
+.vl2 .k{font:500 11px Cinzel,serif;letter-spacing:.3em;color:var(--gd)}
+.vl2 .cta{margin-top:22px}
+.fo{display:grid;grid-template-columns:minmax(240px,420px) 1fr;gap:46px;align-items:center}
+.duo{position:relative;padding-bottom:16%}.duo .a{width:82%;display:block;border-radius:4px;border:1px solid var(--ln)}.duo .b{position:absolute;right:0;bottom:0;width:44%;border-radius:4px;border:3px solid var(--bg);box-shadow:0 20px 40px -14px #000}
+.fo h2{background:linear-gradient(100deg,var(--tx) 35%,#fff3cf 50%,var(--tx) 65%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sweep 9s linear infinite}
+.role{font:500 11px Cinzel,serif;letter-spacing:.26em;color:var(--gd)}
+.note{border-left:2px solid var(--gd);padding-left:16px;color:var(--mu);font-style:italic}
+footer{overflow:hidden;text-align:center;color:var(--mu);padding:110px 20px 70px;font-style:italic;font-size:15px}
+.lgw{position:relative;display:grid;place-items:center;width:min(340px,80vw);margin:0 auto 30px}
+.lgw:before{content:"";position:absolute;left:50%;top:50%;width:120%;aspect-ratio:1;border:1px dashed var(--gd);border-radius:50%;opacity:.35;animation:spin2 60s linear infinite}@keyframes spin2{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+.lgw img{position:relative;width:100%;height:auto}
+footer nav{margin-top:26px;font-style:normal}footer nav a{font:500 11px Cinzel,serif;letter-spacing:.22em;text-decoration:none;color:var(--mu);margin:0 12px}footer nav a:hover{color:var(--gd)}
+@media(max-width:800px){.hd2,.vl2,.fo{grid-template-columns:1fr;gap:28px}.pf{max-width:210px}.nd .no{font-size:32px}.door{flex-basis:62px;height:92px}.en{gap:18px}}
+.lite .lb{display:none}.lite body:after{animation:none;display:none}.lite #idea{height:auto;padding:100px 0 40px}.lite .stick{position:static;height:auto}.lite .big span{color:var(--tx)}.lite .dots{display:none}.lite .stats{opacity:1;transform:none}.lite .hero:before,.lite .rg i:nth-child(n+3){display:none}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}h1 span,.orn,.eter,.tg,.fb,.fn,.vow,.cta-row,.cue{opacity:1!important;filter:none!important;transform:none!important}}
 </style></head><body>
-<header class="hero" id="top"><div class="stage"><div class="door" role="img" aria-label="একটা আধখোলা সোনালি দরজা"><i></i></div><div class="tx"><h1>AkD Nexus</h1><p class="sub">The Eternal Convergence</p><p class="vow">Nothing is rewritten. Nothing is forgotten.<br>Every story continues.</p><p class="fb">Founded by<b aria-label="Al-Amin Khan Dipto (AkD)"><span style="display:inline-block;white-space:nowrap"><span style="--i:0">A</span><span style="--i:1">l</span><span style="--i:2">-</span><span style="--i:3">A</span><span style="--i:4">m</span><span style="--i:5">i</span><span style="--i:6">n</span></span> <span style="display:inline-block;white-space:nowrap"><span style="--i:8">K</span><span style="--i:9">h</span><span style="--i:10">a</span><span style="--i:11">n</span></span> <span style="display:inline-block;white-space:nowrap"><span style="--i:13">D</span><span style="--i:14">i</span><span style="--i:15">p</span><span style="--i:16">t</span><span style="--i:17">o</span></span> <span style="display:inline-block;white-space:nowrap"><span style="--i:19">(</span><span style="--i:20">A</span><span style="--i:21">k</span><span style="--i:22">D</span><span style="--i:23">)</span></span></b></p><div class="btns" id="hb"><a class="btn p" href="stories/ch01.html">Volume I শুরু করো</a><a class="btn" href="#stories">সব অধ্যায়</a></div><div class="ql"><a href="#file">Master File</a><a href="#founder">প্রতিষ্ঠাতা</a></div></div><div class="fl"></div></div></header>
+<div class="lb t"></div><div class="lb b"></div>
+<nav class="bar" id="bar"><div><b>AKD NEXUS</b><a href="#codex">CODEX</a><a href="#stories">STORIES</a><a href="#founder">FOUNDER</a></div></nav>
+<header class="hero" id="top"><div class="rg"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="orn">☼ ── ◈ ── ☼</div><h1 id="h1" aria-label="AKD NEXUS">AKD NEXUS</h1>
+<div class="eter">THE ETERNAL CONVERGENCE</div><div class="tg">One Universe. Infinite Legacies.</div>
+<div class="fb">FOUNDED BY</div><div class="fn">Al-Amin Khan Dipto (AkD)</div>
+<div class="vow">Nothing is rewritten. Nothing is forgotten.<br>Every story continues.</div>
+<div class="cta-row"><a class="cta" id="cont" href="stories/ch01.html">CONTINUE ▸</a><a class="gh" href="#codex">NEXUS CODEX</a><a class="gh" href="#founder">FOUNDER</a></div><div class="cue"></div></header>
+<section id="idea"><div class="stick"><div class="dots" id="dots"></div>
+<p class="big" id="big">বিভিন্ন গেমের অসমাপ্ত গল্প এখানে এসে শান্তি পেয়েছে।</p>
+<div class="stats" id="stats"><div><b data-to="28">0</b><span>game-এর জগৎ</span></div><div><b data-to="131">0</b><span>চরিত্র-কার্ড</span></div><div><b data-to="8">0</b><span>Region</span></div><div><b data-to="14" id="nch">0</b><span>অধ্যায়</span></div></div></div></section>
 <main>
-<section id="stories"><div class="wrap"><div class="rv"><h2>গল্প</h2><p class="lead">একটা সুতো ধরে এগোও।</p></div><div class="tlw rv" id="tlw"></div><div id="vols"></div><noscript><p><a href="stories/ch01.html">প্রথম অধ্যায় পড়ো</a></p></noscript></div></section>
-<div class="orn">☼ ── ◈ ── ☼</div>
-<section id="file"><div class="wrap"><div class="rv"><h2>Master File</h2><p class="lead">পুরো জগতের মূল দলিল। চারটা ফাইল, প্রতিটা আলাদা করে পড়া যায়।</p></div>
-<div class="mf rv"><div class="frame"><img src="images/cover.webp" alt="AkD Nexus Master File poster" loading="lazy"></div><div><img class="logo" src="images/logo.webp" alt="AkD Nexus Creative Ecosystem" loading="lazy"><p>AkD Nexus একটা independent creative ecosystem, যেখানে বিভিন্ন জগতের character-রা নিজেদের identity অক্ষুণ্ণ রেখে একসাথে থাকে। মূল গল্প যেমন ছিল তেমনই থাকে। তার পরের জীবন শুরু হয় এখান থেকে।</p><a class="ds" href="core.html" style="--c:#e2b84a"><b>01</b><span><strong>Nexus Core</strong><small>পরিচয়, নীতি, Canon Rules আর শব্দকোষ।</small></span></a><a class="ds" href="atlas.html" style="--c:#3fd1c4"><b>02</b><span><strong>World Atlas</strong><small>Region, জায়গা, পরিবহন আর ভবিষ্যতের Build।</small></span></a><a class="ds" href="residents.html" style="--c:#a47bff"><b>03</b><span><strong>Residents</strong><small>২৮টা game-এর character আর Eco Site।</small></span></a><a class="ds" href="legacy-hall.html" style="--c:#f0a45a"><b>04</b><span><strong>Legacy Hall</strong><small>Honored Spirits, Legendary Relics আর Legacy of Redemption।</small></span></a><dl><dt>Respect Every Story</dt><dd>প্রতিটা গল্পের নিজস্ব মূল্য আছে।</dd><dt>Preserve Every Identity</dt><dd>character যেমন, তেমনই থাকবে: স্বভাব, স্মৃতি আর সম্পর্কসহ।</dd><dt>Build Every Future</dt><dd>নতুন শুরু হবে অতীতের ওপর ভর করে, কিছু মুছে ফেলে নয়।</dd></dl></div></div></div></section>
-<div class="orn">☼ ── ◈ ── ☼</div>
-<section id="founder"><div class="wrap rv"><div class="fd"><div class="phs"><div class="frame"><img src="images/akd-mask.webp" alt="AkD, hooded" loading="lazy"></div><div class="frame"><img src="images/akd-smile.webp" alt="AkD" loading="lazy"></div></div><div class="t"><h2>Al-Amin Khan Dipto</h2><p class="lead" style="margin:0 0 1rem">AkD</p><p>Nexus-এর স্রষ্টা, Creative Director আর Supreme Lead Guardian। Dhaka-র মানুষ, যিনি এমন একটা জগৎ গড়েছেন যেখানে কোনো গল্প হারিয়ে যায় না।</p><p class="note">The past is not a burden. It is the foundation of identity.</p></div></div></div></section>
+<section class="s" id="codex"><div class="hd2"><div><div class="sec">NEXUS CODEX</div><h2>জগৎ চেনার চার ধাপ<small>The Codex of AkD Nexus</small></h2><p style="margin:0 0 16px;color:var(--mu)">চারটা নথি, চারটা প্রশ্ন। প্রথমবার এলে I থেকে শুরু করো।</p><span class="cnt" id="cnt">CODEX · 0/4 আবিষ্কৃত</span></div>
+<figure class="pf"><img src="images/cover.webp" alt="AkD Nexus, প্রথম কভার" loading="lazy"><figcaption>প্রথম কভার</figcaption></figure></div>
+<div class="th" id="cx"><a class="en" href="core.html"><span class="door"><i>I</i></span><div><h3>I · CANON</h3><p class="q">এই জগৎ কী, আর এর নিয়ম কী?</p><p>পরিচয়, মূল নীতি, Canon Rules আর শব্দকোষ</p></div></a><a class="en" href="atlas.html"><span class="door"><i>II</i></span><div><h3>II · ATLAS</h3><p class="q">জগৎটা কোথায়?</p><p>৮টা Region · পরিবহন · সাজানো মানচিত্র</p></div></a><a class="en" href="residents.html"><span class="door"><i>III</i></span><div><h3>III · RESIDENTS</h3><p class="q">এখানে কারা থাকে?</p><p>২৮ game · ১৩১ কার্ড · Eco Site-এর Architect</p></div></a><a class="en" href="legacy-hall.html"><span class="door"><i>IV</i></span><div><h3>IV · LEGACY HALL</h3><p class="q">কাদের মনে রাখা হয়?</p><p>৬ Spirit · ৮ Relic · ৫ Redemption</p></div></a></div></section>
+<section class="s" id="stories"><div class="sec">STORIES</div><h2>সোনালি দরজার আগে<small>Volume I · Before the Golden Gate</small></h2>
+<div class="vl2"><img src="images/bookshelf.webp" alt="AkD, বইয়ের তাকের সামনে" loading="lazy"><div><div class="k" id="vk">VOLUME I · YEAR 01 · DAY 001 – 055</div><p style="margin:.6em 0 0;color:var(--mu)">একটা সুতো ধরে এগোও। প্রতিটা অধ্যায় একটা করে গিঁট।</p><a class="cta" id="cont2" href="stories/ch01.html">প্রথম অধ্যায় পড়ো</a></div></div>
+<div class="th" id="th"><a class="nd" href="stories/ch01.html"><span class="no">01</span><div class="tt"><div class="d">CHAPTER 01 · DAY 001</div><h4>যে আলো কেউ দেখেনি</h4><em>The Light No One Saw</em></div><p>তিনটা একা ঘর। একটাই আলো।</p></a><a class="nd" href="stories/ch02.html"><span class="no">02</span><div class="tt"><div class="d">CHAPTER 02 · DAY 002</div><h4>যে দরজা খোলেনি</h4><em>The Door That Did Not Open</em></div><p>দরজা দেখা গেছে। হাতও। শুধু খোলেনি।</p></a><a class="nd" href="stories/ch03.html"><span class="no">03</span><div class="tt"><div class="d">CHAPTER 03 · DAY 008</div><h4>যে দরজা ঘুমিয়ে ছিল</h4><em>The Sleeping Door</em></div><p>একটা অসমাপ্ত চিঠি। একটা ঘুমন্ত দরজা।</p></a><a class="nd" href="stories/ch04.html"><span class="no">04</span><div class="tt"><div class="d">CHAPTER 04 · DAY 009</div><h4>যা বলা হলো না</h4><em>What Was Left Unsaid</em></div><p>একটা শিশি। একটা চেইন। কুয়াশার আড়ালের দরজা।</p></a><a class="nd" href="stories/ch05.html"><span class="no">05</span><div class="tt"><div class="d">CHAPTER 05 · DAY 011</div><h4>দরজা যে হাত চেনে</h4><em>The Hand the Door Knows</em></div><p>নীরব ঘড়ি। ভারী তালু। চেনা হাত।</p></a><a class="nd" href="stories/ch06.html"><span class="no">06</span><div class="tt"><div class="d">CHAPTER 06 · DAY 012</div><h4>ছয়টা চেয়ার</h4><em>Six Chairs</em></div><p>ছয়টা চেয়ার। একটা কাপ। একটা দৃষ্টি।</p></a><a class="nd" href="stories/ch07.html"><span class="no">07</span><div class="tt"><div class="d">CHAPTER 07 · DAY 013</div><h4>দুটো হাত, একটা দরজা</h4><em>Two Hands, One Door</em></div><p>না-খোলা স্তূপ। একটা আয়না। দুটো হাত।</p></a><a class="nd" href="stories/ch08.html"><span class="no">08</span><div class="tt"><div class="d">CHAPTER 08 · DAY 014</div><h4>থাকার জায়গা</h4><em>A Place to Stay</em></div><p>পাঁচটা ঘর। একটা ফেরা-চিঠি। একটা শব্দ: Guardian।</p></a><a class="nd" href="stories/ch09.html"><span class="no">09</span><div class="tt"><div class="d">CHAPTER 09 · DAY 015 – 028</div><h4>সুতোর এক প্রান্ত</h4><em>One End of the Thread</em></div><p>একটা সুতো। চোদ্দোটা দিন। কেউ গুনছে না।</p></a><a class="nd" href="stories/ch10.html"><span class="no">10</span><div class="tt"><div class="d">CHAPTER 10 · DAY 030 – 034</div><h4>খালি চেয়ারের সামনে</h4><em>Before the Empty Chair</em></div><p>দুটো খালি চেয়ার। একটা চিঠি। একটা সুতো।</p></a><a class="nd" href="stories/ch11.html"><span class="no">11</span><div class="tt"><div class="d">CHAPTER 11 · DAY 034 – 048</div><h4>ডাকের পিয়ন</h4><em>The Postmen</em></div><p>একটা পোড়া সুতো। একটা না-পড়া চিঠি।</p></a><a class="nd" href="stories/ch12.html"><span class="no">12</span><div class="tt"><div class="d">CHAPTER 12 · DAY 049 – 050</div><h4>পৌঁছে গেছে</h4><em>It Has Arrived</em></div><p>একটা চিঠি। একটা টেবিল। একটা দিক।</p></a><a class="nd" href="stories/ch13.html"><span class="no">13</span><div class="tt"><div class="d">CHAPTER 13 · DAY 050</div><h4>প্রথম অক্ষর</h4><em>The First Letter</em></div><p>একটা ইট। একটা অক্ষর। একটা ভার।</p></a><a class="nd" href="stories/ch14.html"><span class="no">14</span><div class="tt"><div class="d">CHAPTER 14 · DAY 051 – 055</div><h4>খালি জমি</h4><em>The Empty Ground</em></div><p>একটা জায়গা খালি থাকবে। কেউ জানে না কেন।</p></a></div></section>
+<section class="s" id="founder"><div class="fo"><div class="duo"><img class="a" src="images/akd-smile.webp" alt="AkD" loading="lazy"><img class="b" src="images/akd-mask.webp" alt="AkD, হুডি পরা" loading="lazy"></div>
+<div><div class="sec">THE FOUNDER</div><h2>Al-Amin Khan Dipto<small>AkD</small></h2><div class="role">FOUNDER · CREATIVE DIRECTOR · SUPREME LEAD GUARDIAN</div><p>Nexus-এর স্রষ্টা। Dhaka-র মানুষ, যিনি এমন একটা জগৎ গড়েছেন যেখানে কোনো গল্প হারিয়ে যায় না।</p><p class="note">The past is not a burden. It is the foundation of identity.</p></div></div></section>
 </main>
-<footer><div class="wrap">Every life leaves a mark. Every memory has meaning.<br>Because within the AkD Nexus, nothing is forgotten.<b>AkD Nexus · The Eternal Convergence</b></div></footer>
+<footer><div class="lgw"><img src="images/logo.webp" alt="AkD Nexus Creative Ecosystem" loading="lazy"></div>
+Nothing is rewritten. Nothing is forgotten.<br>Every story continues.<br><br>Every life leaves a mark. Every memory has meaning.<br>Because within the AkD Nexus, nothing is forgotten.
+<nav><a href="#top">TOP</a><a href="#codex">CODEX</a><a href="#stories">STORIES</a><a href="#founder">FOUNDER</a></nav><br>AkD Nexus · The Eternal Convergence</footer>
 <script src="assets/data.js"></script>
 <script>
-(()=>{const N=window.NX,C=N.ch,pad=n=>String(n).padStart(2,'0'),bn=s=>String(s).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]),rom=['','I','II','III','IV','V','VI','VII','VIII','IX','X'],hu=c=>c[6]!=null?c[6]:(c[0]*47)%360;
-const cards=v=>C.filter(c=>(c[5]||1)==v).map(c=>'<a class="pc" href="stories/ch'+pad(c[0])+'.html" style="--h:'+hu(c)+'"><span class="n">'+bn(pad(c[0]))+'</span><span class="ad">অধ্যায়</span><h3>'+c[1]+'</h3><em>'+c[2]+'</em><p>'+(c[4]||'')+'</p><span class="d">'+c[3]+'</span></a>').join('');
-const vs=[...new Set(C.map(c=>c[5]||1))].sort((a,b)=>a-b);
-document.getElementById('vols').innerHTML=vs.map(v=>{const m=(N.vols&&N.vols[v])||['','']; return '<h3 class="vh rv">Volume '+(rom[v]||v)+'<small>'+m[0]+' · '+m[1]+'</small></h3><div class="pcs rv">'+cards(v)+'</div>'}).join('')+(vs.includes(2)?'':'<div class="v2 rv"><b>Volume II</b>দরজা খুলে গেছে। এরপরের গল্প আসছে।</div>');
-let pe=0,seg='',d0=null;C.forEach((c,i)=>{const n=(c[3].match(/\d+/g)||[1]).map(Number);let a=n[0],b=n[n.length-1];if(d0==null)d0=a;if(a<=pe)a=pe+1;const g=Math.max(a-pe-1,0);if(pe&&g)seg+='<i class="gp" style="flex:'+g+'" title="অকথিত দিন"></i>';seg+='<a style="flex:'+Math.max(b-a+1,2.2)+';--h:'+hu(c)+';--i:'+i+'" href="stories/ch'+pad(c[0])+'.html" data-t="'+bn(pad(c[0]))+' · '+c[1]+'">'+'<b>'+bn(c[0])+'</b></a>';pe=Math.max(b,pe)});
-document.getElementById('tlw').innerHTML='<div class="ln"></div><div class="tl">'+seg+'</div><div class="tlc"><span>Day '+String(d0).padStart(3,'0')+'</span><span id="dc">Day '+String(pe).padStart(3,'0')+'</span></div>';
-const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,h=document.querySelector('.hero');
-if(!rm){const u=()=>{const m=h.offsetHeight-innerHeight;h.style.setProperty('--p',Math.max(0,Math.min(1,scrollY/m)).toFixed(4))};addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()}
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);if(e.target.id=='tlw'&&!rm){const el=document.getElementById('dc'),t0=performance.now(),from=d0;const f=t=>{const k=Math.min(1,(t-t0)/2200);el.textContent='Day '+String(Math.round(from+(pe-from)*(1-Math.pow(1-k,3)))).padStart(3,'0');k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)}}}),{threshold:.12});document.querySelectorAll('.rv').forEach(x=>io.observe(x));
-document.querySelectorAll('.pc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
-try{const l=JSON.parse(localStorage.getItem('nx-last')||'null');if(l&&/^ch\d\d\.html$/.test(l.p)&&l.y>.02){const a=document.createElement('a');a.className='btn';a.href='stories/'+l.p+'?resume=1';a.textContent='যেখান থেকে থেমেছিলে';document.getElementById('hb').prepend(a)}}catch(e){}})();
-</script><script src="assets/nexus.js"></script></body></html>
+(()=>{const $=s=>document.querySelector(s),cl=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const LITE=matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.deviceMemory&&navigator.deviceMemory<=3)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=3);
+const root=document.documentElement;if(LITE)root.classList.add('lite');
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+addEventListener('load',()=>setTimeout(()=>root.classList.add('go'),150));
+const h=$('#h1');h.innerHTML=[...'AKD NEXUS'].map((c,i)=>c===' '?'<span class="sp" style="--i:'+i+'">&nbsp;</span>':'<span style="--i:'+i+'" aria-hidden="true">'+c+'</span>').join('');
+const D=window.AKD||{chapters:[],codex:[]};const CH=D.chapters;
+$('#nch').dataset.to=CH.length;
+const pad=n=>String(n).padStart(2,'0');
+const last=parseInt(ls.get('akd_last')||'0',10);const tgt=CH[last>0&&last<=CH.length?last-1:0];
+if(tgt){$('#cont').href=tgt.url;$('#cont2').href=tgt.url;if(last>0)$('#cont2').textContent='অধ্যায় '+pad(last)+' থেকে চালিয়ে যাও'}
+$('#th').innerHTML=CH.map((c,i)=>`<a class="nd" href="${c.url}" data-i="${i+1}"><span class="no">${pad(i+1)}</span><div class="tt"><div class="d">CHAPTER ${pad(i+1)} · ${c.day}</div><h4>${c.bn}</h4><em>${c.en}</em></div><p>${c.tag}</p></a>`).join('');
+$('#th').addEventListener('click',e=>{const a=e.target.closest('.nd');if(a)ls.set('akd_last',a.dataset.i)});
+const th=$('#th');th.addEventListener('mouseover',e=>{if(e.target.closest('.nd'))th.classList.add('hv')});th.addEventListener('mouseleave',()=>th.classList.remove('hv'));
+const keys=D.codex.map(c=>c.key);const found=keys.filter(k=>ls.get('akd_codex_'+k));
+$('#cnt').textContent='CODEX · '+found.length+'/'+keys.length+' আবিষ্কৃত';
+$('#cx').innerHTML=D.codex.map((c,i)=>`<a class="en${found.includes(c.key)?' found':''}" href="${c.href}" data-k="${c.key}"><span class="door"><i>${c.roman}</i></span><div><h3>${c.roman} · ${c.name.toUpperCase()}${i===0&&!found.includes(c.key)?'<span class="bd">এখান থেকে শুরু</span>':''}</h3><p class="q">${c.q}</p><p>${c.stat}</p></div></a>`).join('');
+$('#cx').addEventListener('click',e=>{const a=e.target.closest('.en');if(a)ls.set('akd_codex_'+a.dataset.k,'1')});
+const words=$('#big').textContent.trim().split(/\s+/);$('#big').innerHTML=words.map(w=>'<span>'+w+'</span>').join(' ');
+const ws=[...document.querySelectorAll('#big span')];const dots=$('#dots');const N=28,SEED=[];
+for(let i=0;i<N;i++){SEED.push({a:(i*2.399)%6.283,r:.55+((i*37)%10)/14});const d=document.createElement('i');const hu=(i*47+25)%360;d.style.color=d.style.background='hsl('+hu+' 62% 62%)';dots.appendChild(d)}
+const ds=[...dots.children];let counted=false;
+function count(){counted=true;document.querySelectorAll('#stats b').forEach(b=>{const to=+b.dataset.to;if(LITE){b.textContent=to;return}const t0=performance.now();(function f(t){const p=cl((t-t0)/1700,0,1);b.textContent=Math.round(to*ease(p));if(p<1)requestAnimationFrame(f)})(t0)})}
+if(LITE){count();$('#stats').classList.add('on')}
+function scene2(){if(LITE)return;const s=$('#idea'),r=s.getBoundingClientRect();const p=cl(-r.top/(r.height-innerHeight),0,1);
+ws.forEach((w,i)=>w.classList.toggle('on',p>.04+.36*i/ws.length));
+const Rx=Math.min(innerWidth*.47,620),Ry=innerHeight*.43,e=ease(cl((p-.36)/.4,0,1));
+ds.forEach((d,i)=>{const a=i/N*6.2832,S=SEED[i],sx=Math.cos(S.a)*S.r*innerWidth*.6,sy=Math.sin(S.a)*S.r*innerHeight*.6;d.style.transform='translate('+(sx+(Math.cos(a)*Rx-sx)*e).toFixed(1)+'px,'+(sy+(Math.sin(a)*Ry-sy)*e).toFixed(1)+'px)';d.style.opacity=(cl((p-.2)/.15,0,1)*(.3+.7*e)).toFixed(2)});
+dots.classList.toggle('rot',p>.8);
+if(p>.74){$('#stats').classList.add('on');if(!counted)count()}}
+function thread(el){const r=el.getBoundingClientRect(),l=innerHeight*.62;el.style.setProperty('--p',cl((l-r.top)/r.height,0,1));[...el.children].forEach(n=>n.classList.toggle('on',n.getBoundingClientRect().top<l))}
+const bar=$('#bar');let ly=0;
+function tick(){scene2();thread($('#cx'));thread($('#th'));const y=scrollY;bar.classList.toggle('h',y>ly&&y>140);ly=y}
+addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+})();
+</script></body></html>

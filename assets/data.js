@@ -1,21 +1,151 @@
-// AkD Nexus chapter list: the ONE place to edit when adding a chapter.
-// Each row: [number, title, English title, days, one-line teaser, volume, hue(0-360)]
-// To add chapter 15: upload stories/ch15.html and add one row at the end, e.g.
-// [15, "অধ্যায়ের নাম", "English Title", "Day 056 – 060", "এক লাইনের টিজার", 1, 200],
-// For Volume II use 2 as the volume and add its name in vols below.
-window.NX={vols:{1:['সোনালি দরজার আগে','Before the Golden Gate'],2:['','']},ch:[
-[1, "যে আলো কেউ দেখেনি", "The Light No One Saw", "Day 001", "তিনটা একা ঘর। একটাই আলো।", 1, 215],
-[2, "যে দরজা খোলেনি", "The Door That Did Not Open", "Day 002", "দরজা দেখা গেছে। হাতও। শুধু খোলেনি।", 1, 205],
-[3, "যে দরজা ঘুমিয়ে ছিল", "The Sleeping Door", "Day 008", "একটা অসমাপ্ত চিঠি। একটা ঘুমন্ত দরজা।", 1, 35],
-[4, "যা বলা হলো না", "What Was Left Unsaid", "Day 009", "একটা শিশি। একটা চেইন। কুয়াশার আড়ালের দরজা।", 1, 25],
-[5, "দরজা যে হাত চেনে", "The Hand the Door Knows", "Day 011", "নীরব ঘড়ি। ভারী তালু। চেনা হাত।", 1, 190],
-[6, "ছয়টা চেয়ার", "Six Chairs", "Day 012", "ছয়টা চেয়ার। একটা কাপ। একটা দৃষ্টি।", 1, 270],
-[7, "দুটো হাত, একটা দরজা", "Two Hands, One Door", "Day 013", "না-খোলা স্তূপ। একটা আয়না। দুটো হাত।", 1, 285],
-[8, "থাকার জায়গা", "A Place to Stay", "Day 014", "পাঁচটা ঘর। একটা ফেরা-চিঠি। একটা শব্দ: Guardian।", 1, 330],
-[9, "সুতোর এক প্রান্ত", "One End of the Thread", "Day 015 – 028", "একটা সুতো। চোদ্দোটা দিন। কেউ গুনছে না।", 1, 150],
-[10, "খালি চেয়ারের সামনে", "Before the Empty Chair", "Day 030 – 034", "দুটো খালি চেয়ার। একটা চিঠি। একটা সুতো।", 1, 230],
-[11, "ডাকের পিয়ন", "The Postmen", "Day 034 – 048", "একটা পোড়া সুতো। একটা না-পড়া চিঠি।", 1, 12],
-[12, "পৌঁছে গেছে", "It Has Arrived", "Day 049 – 050", "একটা চিঠি। একটা টেবিল। একটা দিক।", 1, 45],
-[13, "প্রথম অক্ষর", "The First Letter", "Day 050", "একটা ইট। একটা অক্ষর। একটা ভার।", 1, 48],
-[14, "খালি জমি", "The Empty Ground", "Day 051 – 055", "একটা জায়গা খালি থাকবে। কেউ জানে না কেন।", 1, 260]
-]};
+/* AkD Nexus: সাইটের তালিকা। নতুন অধ্যায় যোগ করতে chapters-এর শেষে একটা লাইন যোগ করো। */
+window.AKD={
+chapters:[
+{
+"n": 1,
+"day": "DAY 001",
+"bn": "যে আলো কেউ দেখেনি",
+"en": "The Light No One Saw",
+"tag": "তিনটা একা ঘর। একটাই আলো।",
+"url": "stories/ch01.html"
+},
+{
+"n": 2,
+"day": "DAY 002",
+"bn": "যে দরজা খোলেনি",
+"en": "The Door That Did Not Open",
+"tag": "দরজা দেখা গেছে। হাতও। শুধু খোলেনি।",
+"url": "stories/ch02.html"
+},
+{
+"n": 3,
+"day": "DAY 008",
+"bn": "যে দরজা ঘুমিয়ে ছিল",
+"en": "The Sleeping Door",
+"tag": "একটা অসমাপ্ত চিঠি। একটা ঘুমন্ত দরজা।",
+"url": "stories/ch03.html"
+},
+{
+"n": 4,
+"day": "DAY 009",
+"bn": "যা বলা হলো না",
+"en": "What Was Left Unsaid",
+"tag": "একটা শিশি। একটা চেইন। কুয়াশার আড়ালের দরজা।",
+"url": "stories/ch04.html"
+},
+{
+"n": 5,
+"day": "DAY 011",
+"bn": "দরজা যে হাত চেনে",
+"en": "The Hand the Door Knows",
+"tag": "নীরব ঘড়ি। ভারী তালু। চেনা হাত।",
+"url": "stories/ch05.html"
+},
+{
+"n": 6,
+"day": "DAY 012",
+"bn": "ছয়টা চেয়ার",
+"en": "Six Chairs",
+"tag": "ছয়টা চেয়ার। একটা কাপ। একটা দৃষ্টি।",
+"url": "stories/ch06.html"
+},
+{
+"n": 7,
+"day": "DAY 013",
+"bn": "দুটো হাত, একটা দরজা",
+"en": "Two Hands, One Door",
+"tag": "না-খোলা স্তূপ। একটা আয়না। দুটো হাত।",
+"url": "stories/ch07.html"
+},
+{
+"n": 8,
+"day": "DAY 014",
+"bn": "থাকার জায়গা",
+"en": "A Place to Stay",
+"tag": "পাঁচটা ঘর। একটা ফেরা-চিঠি। একটা শব্দ: Guardian।",
+"url": "stories/ch08.html"
+},
+{
+"n": 9,
+"day": "DAY 015 – 028",
+"bn": "সুতোর এক প্রান্ত",
+"en": "One End of the Thread",
+"tag": "একটা সুতো। চোদ্দোটা দিন। কেউ গুনছে না।",
+"url": "stories/ch09.html"
+},
+{
+"n": 10,
+"day": "DAY 030 – 034",
+"bn": "খালি চেয়ারের সামনে",
+"en": "Before the Empty Chair",
+"tag": "দুটো খালি চেয়ার। একটা চিঠি। একটা সুতো।",
+"url": "stories/ch10.html"
+},
+{
+"n": 11,
+"day": "DAY 034 – 048",
+"bn": "ডাকের পিয়ন",
+"en": "The Postmen",
+"tag": "একটা পোড়া সুতো। একটা না-পড়া চিঠি।",
+"url": "stories/ch11.html"
+},
+{
+"n": 12,
+"day": "DAY 049 – 050",
+"bn": "পৌঁছে গেছে",
+"en": "It Has Arrived",
+"tag": "একটা চিঠি। একটা টেবিল। একটা দিক।",
+"url": "stories/ch12.html"
+},
+{
+"n": 13,
+"day": "DAY 050",
+"bn": "প্রথম অক্ষর",
+"en": "The First Letter",
+"tag": "একটা ইট। একটা অক্ষর। একটা ভার।",
+"url": "stories/ch13.html"
+},
+{
+"n": 14,
+"day": "DAY 051 – 055",
+"bn": "খালি জমি",
+"en": "The Empty Ground",
+"tag": "একটা জায়গা খালি থাকবে। কেউ জানে না কেন।",
+"url": "stories/ch14.html"
+}
+],
+codex:[
+{
+"key": "core",
+"roman": "I",
+"name": "Canon",
+"href": "core.html",
+"q": "এই জগৎ কী, আর এর নিয়ম কী?",
+"stat": "পরিচয়, মূল নীতি, Canon Rules আর শব্দকোষ"
+},
+{
+"key": "atlas",
+"roman": "II",
+"name": "Atlas",
+"href": "atlas.html",
+"q": "জগৎটা কোথায়?",
+"stat": "৮টা Region · পরিবহন · সাজানো মানচিত্র"
+},
+{
+"key": "residents",
+"roman": "III",
+"name": "Residents",
+"href": "residents.html",
+"q": "এখানে কারা থাকে?",
+"stat": "২৮ game · ১৩১ কার্ড · Eco Site-এর Architect"
+},
+{
+"key": "legacy-hall",
+"roman": "IV",
+"name": "Legacy Hall",
+"href": "legacy-hall.html",
+"q": "কাদের মনে রাখা হয়?",
+"stat": "৬ Spirit · ৮ Relic · ৫ Redemption"
+}
+]
+};
