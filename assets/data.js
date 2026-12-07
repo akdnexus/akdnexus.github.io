@@ -1,8 +1,9 @@
 /* AkD Nexus: সাইটের একমাত্র তালিকা।
-   নতুন অধ্যায়: chapters-এর শেষে একটা লাইন যোগ করো (vol, day, bn, en, tag, url)। yt (ঐচ্ছিক) দিলে ওই অধ্যায়ের নিজস্ব ভিডিও-লিংক।
-   নতুন Volume: volumes-এ একটা লাইন যোগ করো, volume-1.html কপি করে volume-2.html বানাও (ভেতরে data-vol="2")। */
+   নতুন অধ্যায়: chapters-এর শেষে একটা ব্লক যোগ করো (vol, day, bn, en, tag, url)। yt (ঐচ্ছিক) দিলে ওই অধ্যায়ের নিজস্ব ভিডিও-লিংক।
+   নতুন Volume: volumes-এ একটা ব্লক যোগ করো, volume-1.html কপি করে volume-2.html বানাও (ভেতরে data-vol="2")। */
 window.AKD={
  "youtube": "https://www.youtube.com/@a1akd_20",
+ "instagram": "https://www.instagram.com/alamin_dipto",
  "stats": {
   "games": 28,
   "cards": 131,
@@ -15,7 +16,8 @@ window.AKD={
    "bn": "সোনালি দরজার আগে",
    "en": "Before the Golden Gate",
    "tag": "একটা সুতো ধরে এগোও। প্রতিটা অধ্যায় একটা করে গিঁট।",
-   "days": "YEAR 01 · DAY 001 – 055",
+   "days": "YEAR 01 · DAY 001 – 034",
+   "status": "চলমান",
    "page": "volume-1.html"
   }
  ],
@@ -99,38 +101,6 @@ window.AKD={
    "en": "Before the Empty Chair",
    "tag": "দুটো খালি চেয়ার। একটা চিঠি। একটা সুতো।",
    "url": "stories/ch10.html"
-  },
-  {
-   "vol": 1,
-   "day": "DAY 034 – 048",
-   "bn": "ডাকের পিয়ন",
-   "en": "The Postmen",
-   "tag": "একটা পোড়া সুতো। একটা না-পড়া চিঠি।",
-   "url": "stories/ch11.html"
-  },
-  {
-   "vol": 1,
-   "day": "DAY 049 – 050",
-   "bn": "পৌঁছে গেছে",
-   "en": "It Has Arrived",
-   "tag": "একটা চিঠি। একটা টেবিল। একটা দিক।",
-   "url": "stories/ch12.html"
-  },
-  {
-   "vol": 1,
-   "day": "DAY 050",
-   "bn": "প্রথম অক্ষর",
-   "en": "The First Letter",
-   "tag": "একটা ইট। একটা অক্ষর। একটা ভার।",
-   "url": "stories/ch13.html"
-  },
-  {
-   "vol": 1,
-   "day": "DAY 051 – 055",
-   "bn": "খালি জমি",
-   "en": "The Empty Ground",
-   "tag": "একটা জায়গা খালি থাকবে। কেউ জানে না কেন।",
-   "url": "stories/ch14.html"
   }
  ],
  "codex": [

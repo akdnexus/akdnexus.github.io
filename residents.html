@@ -350,4 +350,4 @@ const tile=(id,n,b,i,c)=>`<a class="gtl ${c||''}" href="#${id}" data-g="${id}"><
 document.getElementById('gt').innerHTML=T1.map((x,i)=>{const n=String(i+1).padStart(2,'0');return tile('g'+n,n,x[0],x[1])}).join('');
 document.getElementById('ge').innerHTML=T2.map((x,i)=>tile('e'+(i+1),'E'+(i+1),x[1],x[0],'eco')).join('');
 document.getElementById('xp').addEventListener('click',e=>{const a=e.target.closest('[data-g]');if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.g);if(t){t.closest('.rv').classList.add('on');t.scrollIntoView({behavior:'smooth'})}});
-})();</script><script src="assets/codex.js"></script><script src="assets/data.js"></script><script src="assets/nav.js"></script></body></html>
+})();</script><script src="assets/codex.js"></script><script src="assets/data.js"></script><script src="assets/nav.js"></script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fab6df4f49814191b6fbb675cc3d0ec3"}'></script><!-- End Cloudflare Web Analytics --></body></html>
