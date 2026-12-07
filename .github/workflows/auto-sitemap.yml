@@ -1,0 +1,82 @@
+name: Auto-update sitemap
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-sitemap-main
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate sitemap from published pages and story chapters
+        shell: bash
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          from xml.sax.saxutils import escape
+
+          base_url = "https://akdnexus.github.io"
+          root = Path(".")
+
+          # Main pages: include only files that actually exist in the repository.
+          pages = [
+              "index.html",
+              "volume-1.html",
+              "about.html",
+              "legal.html",
+              "core.html",
+              "atlas.html",
+              "residents.html",
+              "legacy-hall.html",
+          ]
+
+          urls = [base_url + "/"]
+          for page in pages[1:]:
+              if (root / page).is_file():
+                  urls.append(f"{base_url}/{page}")
+
+          # Automatically discover every chapter named stories/chNN.html.
+          stories_dir = root / "stories"
+          if stories_dir.is_dir():
+              chapters = sorted(
+                  stories_dir.glob("ch[0-9][0-9].html"),
+                  key=lambda p: int(p.stem[2:])
+              )
+              for chapter in chapters:
+                  urls.append(f"{base_url}/stories/{chapter.name}")
+
+          # Remove duplicates while preserving order.
+          urls = list(dict.fromkeys(urls))
+          body = [
+              '<?xml version="1.0" encoding="UTF-8"?>',
+              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+          ]
+          body.extend(f"  <url><loc>{escape(url)}</loc></url>" for url in urls)
+          body.append("</urlset>")
+          (root / "sitemap.xml").write_text("\n".join(body) + "\n", encoding="utf-8")
+          print(f"Generated sitemap.xml with {len(urls)} URLs")
+          PYCODE
+
+      - name: Commit sitemap if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Sitemap is already up to date."
+          else
+            git commit -m "chore: automatically update sitemap"
+            git push
+          fi
