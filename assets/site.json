@@ -1,0 +1,23 @@
+{
+  "base": "https://akdnexus.github.io/",
+  "youtube": "https://www.youtube.com/@a1akd_20",
+  "instagram": "https://www.instagram.com/alamin_dipto",
+  "cloudflare_token": "fab6df4f49814191b6fbb675cc3d0ec3",
+  "stats": { "games": 28, "cards": 131, "regions": 8 },
+  "volumes": [
+    {
+      "id": 1,
+      "roman": "I",
+      "bn": "সোনালি দরজার আগে",
+      "en": "Before the Golden Gate",
+      "tag": "একটা সুতো ধরে এগোও। প্রতিটা অধ্যায় একটা করে গিঁট।",
+      "status": "চলমান"
+    }
+  ],
+  "codex": [
+    { "key": "core", "roman": "I", "name": "Canon", "href": "core.html", "q": "এই জগৎ কী, আর এর নিয়ম কী?", "stat": "পরিচয়, মূল নীতি, Canon Rules আর শব্দকোষ" },
+    { "key": "atlas", "roman": "II", "name": "Atlas", "href": "atlas.html", "q": "জগৎটা কোথায়?", "stat": "৮টা Region · পরিবহন · সাজানো মানচিত্র" },
+    { "key": "residents", "roman": "III", "name": "Residents", "href": "residents.html", "q": "এখানে কারা থাকে?", "stat": "২৮ game · ১৩১ কার্ড · Eco Site-এর Architect" },
+    { "key": "legacy-hall", "roman": "IV", "name": "Legacy Hall", "href": "legacy-hall.html", "q": "কাদের মনে রাখা হয়?", "stat": "৬ Spirit · ৮ Relic · ৫ Redemption" }
+  ]
+}

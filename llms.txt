@@ -1,0 +1,36 @@
+# AkD Nexus · The Eternal Convergence
+
+> AkD Nexus is an original Bangla-language creative universe founded by Al-Amin Khan Dipto (AkD). Characters from many games live peaceful lives here after their original stories end. Tagline: One Universe. Infinite Legacies. Nothing is rewritten. Nothing is forgotten. Every story continues. The site is a fan-made, non-profit project; the stories, world structure and design are original.
+
+## Stories
+- [Volume I · Before the Golden Gate (সোনালি দরজার আগে)](https://akdnexus.github.io/volume-1.html): 16 chapters so far, YEAR 01 · DAY 001 – 061.
+- [Chapter 01 · The Light No One Saw (যে আলো কেউ দেখেনি)](https://akdnexus.github.io/stories/ch01.html): তিনটা একা ঘর। একটাই আলো।
+- [Chapter 02 · The Door That Did Not Open (যে দরজা খোলেনি)](https://akdnexus.github.io/stories/ch02.html): দরজা দেখা গেছে। হাতও। শুধু খোলেনি।
+- [Chapter 03 · The Sleeping Door (যে দরজা ঘুমিয়ে ছিল)](https://akdnexus.github.io/stories/ch03.html): একটা অসমাপ্ত চিঠি। একটা ঘুমন্ত দরজা।
+- [Chapter 04 · What Was Left Unsaid (যা বলা হলো না)](https://akdnexus.github.io/stories/ch04.html): একটা শিশি। একটা চেইন। কুয়াশার আড়ালের দরজা।
+- [Chapter 05 · The Hand the Door Knows (দরজা যে হাত চেনে)](https://akdnexus.github.io/stories/ch05.html): নীরব ঘড়ি। ভারী তালু। চেনা হাত।
+- [Chapter 06 · Six Chairs (ছয়টা চেয়ার)](https://akdnexus.github.io/stories/ch06.html): ছয়টা চেয়ার। একটা কাপ। একটা দৃষ্টি।
+- [Chapter 07 · Two Hands, One Door (দুটো হাত, একটা দরজা)](https://akdnexus.github.io/stories/ch07.html): না-খোলা স্তূপ। একটা আয়না। দুটো হাত।
+- [Chapter 08 · A Place to Stay (থাকার জায়গা)](https://akdnexus.github.io/stories/ch08.html): পাঁচটা ঘর। একটা ফেরা-চিঠি। একটা শব্দ: Guardian।
+- [Chapter 09 · One End of the Thread (সুতোর এক প্রান্ত)](https://akdnexus.github.io/stories/ch09.html): একটা সুতো। চোদ্দোটা দিন। কেউ গুনছে না।
+- [Chapter 10 · Before the Empty Chair (খালি চেয়ারের সামনে)](https://akdnexus.github.io/stories/ch10.html): দুটো খালি চেয়ার। একটা চিঠি। একটা সুতো।
+- [Chapter 11 · The Postmen (ডাকের পিয়ন)](https://akdnexus.github.io/stories/ch11.html): একটা পোড়া সুতো। একটা না-পড়া চিঠি।
+- [Chapter 12 · It Has Arrived (পৌঁছে গেছে)](https://akdnexus.github.io/stories/ch12.html): একটা চিঠি। একটা টেবিল। একটা দিক।
+- [Chapter 13 · The First Letter (প্রথম অক্ষর)](https://akdnexus.github.io/stories/ch13.html): একটা ইট। একটা অক্ষর। একটা ভার।
+- [Chapter 14 · The Empty Ground (খালি জমি)](https://akdnexus.github.io/stories/ch14.html): একটা জায়গা খালি থাকবে। কেউ জানে না কেন।
+- [Chapter 15 · In Her Own Name (নিজের নাম)](https://akdnexus.github.io/stories/ch15.html): একজন নিজের নাম বলল। একজন নিজের বাড়ি দেখে নিল।
+- [Chapter 16 · Learning to Say Goodbye (বিদায় বলা শেখা)](https://akdnexus.github.io/stories/ch16.html): কেউ কোথাও যায় না। সবাই শুধু তৈরি হয়।
+
+## Nexus Codex (the world reference)
+- [I · Canon](https://akdnexus.github.io/core.html): পরিচয়, মূল নীতি, Canon Rules আর শব্দকোষ
+- [II · Atlas](https://akdnexus.github.io/atlas.html): ৮টা Region · পরিবহন · সাজানো মানচিত্র
+- [III · Residents](https://akdnexus.github.io/residents.html): ২৮ game · ১৩১ কার্ড · Eco Site-এর Architect
+- [IV · Legacy Hall](https://akdnexus.github.io/legacy-hall.html): ৬ Spirit · ৮ Relic · ৫ Redemption
+
+## About
+- [About and contact](https://akdnexus.github.io/about.html)
+- [Disclaimer and privacy](https://akdnexus.github.io/legal.html)
+
+## Optional
+- [YouTube channel](https://www.youtube.com/@a1akd_20)
+- [Instagram](https://www.instagram.com/alamin_dipto)

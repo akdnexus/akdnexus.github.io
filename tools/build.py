@@ -1,0 +1,193 @@
+#!/usr/bin/env python3
+"""AkD Nexus: অধ্যায় থেকে সাইটের সব তালিকা নিজে বানায়।
+চালাতে: python tools/build.py   (শুধু Python 3 লাগে, আর কিছু না)
+কী করে:
+  1. stories/ফোল্ডারের প্রতিটা অধ্যায় পড়ে (নাম, ইংরেজি নাম, এক লাইন, দিন)
+  2. assets/data.js, sitemap.xml, llms.txt নতুন করে লেখে
+  3. প্রতিটা Volume-এর পেজ (volume-N.html) না থাকলে বানায়
+  4. প্রতিটা অধ্যায়ে আইকন, গল্পের তথ্য, দর্শক গোনা আর নেভিগেশন স্ক্রিপ্ট বসায় (বারবার চালালেও একই ফল)
+"""
+import re, os, sys, json, html, glob, shutil
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def P(*a): return os.path.join(ROOT, *a)
+def read(p): 
+    with open(p, encoding='utf-8') as f: return f.read()
+def write(p, s):
+    with open(p, 'w', encoding='utf-8', newline='\n') as f: f.write(s)
+def tx(x): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', html.unescape(x))).strip()
+ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV']
+def roman_to_int(s):
+    v = {'I': 1, 'V': 5, 'X': 10}; t = 0; s = s.upper()
+    for i, c in enumerate(s):
+        t += -v[c] if i + 1 < len(s) and v[c] < v[s[i + 1]] else v[c]
+    return t
+BN_DIG = str.maketrans('0123456789', '০১২৩৪৫৬৭৮৯')
+def bn(n): return str(n).translate(BN_DIG)
+
+site = json.loads(read(P('assets', 'site.json')))
+BASE = site['base']
+if not BASE.endswith('/'): BASE += '/'
+YT, IG, TOKEN = site['youtube'], site['instagram'], site.get('cloudflare_token', '')
+
+# ------------------------------------------------------------ 1. অধ্যায় পড়া
+def class_text(t, c):
+    m = re.search(r'class="%s"[^>]*>(.*?)</' % c, t, re.S)
+    return tx(m.group(1)) if m else ''
+
+chapters = []
+files = [f for f in os.listdir(P('stories')) if f.endswith('.html')]
+def nat(f):
+    m = re.search(r'(\d+)', f); return (int(m.group(1)) if m else 9999, f)
+for f in sorted(files, key=nat):
+    t = read(P('stories', f))
+    m = re.search(r'<title>(.*?)</title>', t, re.S)
+    title = tx(m.group(1)) if m else f
+    mc = re.search(r'Chapter\s*(\d+)\s*[·\-–:|]\s*(.+)$', title)
+    num = int(mc.group(1)) if mc else nat(f)[0]
+    name = mc.group(2).strip() if mc else (class_text(t, 'bn') or title)
+    mv = re.search(r'Volume\s+([IVX]+|\d+)', title)
+    mm = re.search(r'<meta name="akd-volume" content="(\d+)"', t)
+    vol = int(mm.group(1)) if mm else (roman_to_int(mv.group(1)) if mv and mv.group(1).isalpha() else int(mv.group(1)) if mv else 1)
+    day_raw = class_text(t, 'day')
+    year = ''
+    my = re.search(r'YEAR\s*(\d+)', day_raw)
+    if my: year = my.group(1)
+    day = re.sub(r'^YEAR\s*\d+\s*·\s*', '', day_raw).replace(' – DAY ', ' – ')
+    chapters.append(dict(vol=vol, num=num, day=day, year=year, bn=name, en=class_text(t, 'en'),
+                         tag=class_text(t, 'tag'), url='stories/' + f))
+chapters.sort(key=lambda c: (c['vol'], c['num']))
+for _i, _c in enumerate(chapters):
+    _c['no'] = sum(1 for x in chapters[:_i + 1] if x['vol'] == _c['vol'])
+
+# আগের data.js থেকে ঐচ্ছিক yt (অধ্যায়ের নিজস্ব ভিডিও-লিংক) ধরে রাখা
+old_yt = {}
+try:
+    od = json.loads(read(P('assets', 'data.js')).split('window.AKD=', 1)[1].rstrip().rstrip(';'))
+    old_yt = {c['url']: c['yt'] for c in od.get('chapters', []) if c.get('yt')}
+except Exception:
+    pass
+for c in chapters:
+    if c['url'] in old_yt: c['yt'] = old_yt[c['url']]
+
+# ------------------------------------------------------------ Volume তথ্য (দিন-পরিসর নিজে হিসাব)
+def daynums(s):
+    out = []
+    for a, b in re.findall(r'DAY\s*0*(\d+)|–\s*0*(\d+)', s):
+        out.append(int(a or b))
+    return out
+volumes = []
+for v in site['volumes']:
+    cs = [c for c in chapters if c['vol'] == v['id']]
+    nums = [n for c in cs for n in daynums(c['day'])]
+    yr = next((c['year'] for c in cs if c['year']), '01')
+    days = ('YEAR %s · DAY %03d – %03d' % (yr, min(nums), max(nums)) if min(nums) != max(nums) else 'YEAR %s · DAY %03d' % (yr, min(nums))) if nums else 'YEAR %s' % yr
+    vv = dict(v); vv['days'] = days; vv['page'] = 'volume-%d.html' % v['id']
+    volumes.append(vv)
+known = {v['id'] for v in site['volumes']}
+for vid in sorted({c['vol'] for c in chapters} - known):
+    print('সতর্কতা: অধ্যায়ে Volume %d আছে, কিন্তু assets/site.json-এ নেই। site.json-এ volumes-এ যোগ করো।' % vid)
+
+# ------------------------------------------------------------ 2. data.js
+export = []
+for c in chapters:
+    e_ = {k: c[k] for k in ('vol', 'day', 'bn', 'en', 'tag', 'url')}
+    if c.get('yt'): e_['yt'] = c['yt']
+    export.append(e_)
+data = dict(youtube=YT, instagram=IG, stats=site['stats'], volumes=volumes, chapters=export, codex=site['codex'])
+header = '/* এই ফাইল নিজে তৈরি হয় (tools/build.py)। হাতে বদলিও না। লিংক বদলাতে assets/site.json খোলো। */\n'
+write(P('assets', 'data.js'), header + 'window.AKD=' + json.dumps(data, ensure_ascii=False, indent=1) + ';\n')
+
+# ------------------------------------------------------------ হোমের তালিকা (JS ছাড়া পাঠকের জন্য)
+def rc(c, i, last):
+    return ('<a class="rc" href="%s" data-i="%d">%s<span class="no">%02d</span><div class="d">%s</div><h4>%s</h4><em>%s</em><p>%s</p></a>'
+            % (c['url'], i, '<span class="nw">সর্বশেষ</span>' if last else '', c['no'], html.escape(c['day']), c['bn'], c['en'], c['tag']))
+idx_of = {c['url']: i + 1 for i, c in enumerate(chapters)}
+latest_vol = volumes[-1]
+LC = [c for c in chapters if c['vol'] == latest_vol['id']]
+show = LC if len(LC) <= 12 else LC[-8:]
+rail = ''.join(rc(c, idx_of[c['url']], c is LC[-1]) for c in show)
+rail += '<a class="rc all" href="%s"><span class="no">▸</span><h4>সব অধ্যায়</h4><em>%s অধ্যায়</em><p>%s</p></a>' % (latest_vol['page'], bn(len(LC)), latest_vol['bn'])
+def sub_marker(text, name, new):
+    pat = re.compile(r'<!--akd:%s-->.*?<!--/akd:%s-->' % (name, name), re.S)
+    if pat.search(text): return pat.sub(lambda m: '<!--akd:%s-->%s<!--/akd:%s-->' % (name, new, name), text)
+    return text
+if os.path.exists(P('index.html')):
+    t = read(P('index.html'))
+    t = sub_marker(t, 'rail', rail)
+    t = re.sub(r'data-to="\d+" id="nch"', 'data-to="%d" id="nch"' % len(chapters), t)
+    write(P('index.html'), t)
+
+# ------------------------------------------------------------ Volume পেজ
+def vol_head(v):
+    cs = [c for c in chapters if c['vol'] == v['id']]
+    title = 'AkD Nexus · Volume %s · %s (%s) — সব অধ্যায়' % (v['roman'], v['bn'], v['en'])
+    desc = 'Volume %s: %s। %s%s, %sটা অধ্যায়, একটা সুতো ধরে পড়ো।' % (v['roman'], v['bn'], v['days'], (' · ' + v['status']) if v.get('status') else '', bn(len(cs)))
+    url = BASE + v['page']
+    ld = {"@context": "https://schema.org", "@type": "CreativeWorkSeries", "name": '%s · %s' % (v['bn'], v['en']),
+          "alternateName": 'AkD Nexus · Volume %s' % v['roman'], "inLanguage": "bn", "url": url,
+          "author": {"@type": "Person", "name": "Al-Amin Khan Dipto", "alternateName": "AkD", "sameAs": [YT, IG]},
+          "hasPart": [{"@type": "Chapter", "position": i + 1, "name": c['bn'], "alternateName": c['en'], "url": BASE + c['url']} for i, c in enumerate(cs)]}
+    e = html.escape
+    return ('<title>%s</title><meta name="description" content="%s"><meta property="og:title" content="%s"><meta property="og:description" content="%s">'
+            '<meta property="og:url" content="%s"><link rel="canonical" href="%s"><script type="application/ld+json">%s</script>'
+            % (e(title), e(desc), e(title), e(desc), url, url, json.dumps(ld, ensure_ascii=False)))
+def vol_list(v):
+    cs = [c for c in chapters if c['vol'] == v['id']]
+    return '<div class="th">' + ''.join('<a class="nd" href="%s"><span class="no">%02d</span><div class="tt"><div class="d">CHAPTER %02d · %s</div><h4>%s</h4><em>%s</em></div><p>%s</p></a>'
+            % (c['url'], c['no'], c['no'], html.escape(c['day']), c['bn'], c['en'], c['tag']) for c in cs) + '</div>'
+tpl = P('volume-1.html')
+for v in volumes:
+    pth = P(v['page'])
+    if not os.path.exists(pth) and os.path.exists(tpl):
+        s = read(tpl).replace('data-vol="1"', 'data-vol="%d"' % v['id']); write(pth, s)
+    if os.path.exists(pth):
+        s = read(pth)
+        s = sub_marker(s, 'vhead', vol_head(v)); s = sub_marker(s, 'vlist', vol_list(v))
+        write(pth, s)
+
+# ------------------------------------------------------------ 3. অধ্যায়ের পেজে স্ক্রিপ্ট ও তথ্য বসানো
+ICONS = ('<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">'
+         '<link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">')
+CF = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+      "data-cf-beacon='{\"token\": \"%s\"}'></script><!-- End Cloudflare Web Analytics -->" % TOKEN) if TOKEN else ''
+def strip_block(t, name): return re.sub(r'<!--akd:%s-->.*?<!--/akd:%s-->' % (name, name), '', t, flags=re.S)
+for i, c in enumerate(chapters):
+    p = P(c['url']); t = read(p)
+    t = strip_block(t, 'head'); t = strip_block(t, 'body')
+    v = next(v for v in volumes if v['id'] == c['vol'])
+    url = BASE + c['url']; e = html.escape
+    extra = ''
+    if 'name="description"' not in t: extra += '<meta name="description" content="%s">' % e(c['tag'])
+    if 'rel="canonical"' not in t: extra += '<link rel="canonical" href="%s">' % url
+    if 'og:image' not in t:
+        ttl = 'AkD Nexus · %s · Chapter %02d · %s' % ('Volume ' + v['roman'], c['no'], c['bn'])
+        extra += ('<meta property="og:type" content="article"><meta property="og:site_name" content="AkD Nexus"><meta property="og:title" content="%s">'
+                  '<meta property="og:description" content="%s"><meta property="og:image" content="%sog-image.jpg"><meta property="og:url" content="%s">'
+                  '<meta name="twitter:card" content="summary_large_image">' % (e(ttl), e(c['tag']), BASE, url))
+    ld = {"@context": "https://schema.org", "@type": "Chapter", "name": c['bn'], "alternateName": c['en'], "position": c['no'], "inLanguage": "bn",
+          "url": url, "description": c['tag'],
+          "isPartOf": {"@type": "CreativeWorkSeries", "name": '%s · %s' % (v['bn'], v['en']), "url": BASE + v['page']},
+          "author": {"@type": "Person", "name": "Al-Amin Khan Dipto", "alternateName": "AkD", "sameAs": [YT, IG]}}
+    head = '<!--akd:head-->' + ICONS + '<style>html,body{overflow-x:clip}</style>' + extra + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script><!--/akd:head-->'
+    body = '<!--akd:body--><script src="../assets/data.js"></script><script src="../assets/chapter.js"></script>' + CF + '<!--/akd:body-->'
+    t = t.replace('</head>', head + '</head>', 1).replace('</body>', body + '</body>', 1)
+    write(p, t)
+
+# ------------------------------------------------------------ 4. sitemap, llms.txt
+static = ['', 'about.html', 'legal.html', 'core.html', 'atlas.html', 'residents.html', 'legacy-hall.html'] + [v['page'] for v in volumes]
+urls = [u for u in static if u == '' or os.path.exists(P(u))] + [c['url'] for c in chapters]
+write(P('sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join('<url><loc>%s%s</loc></url>\n' % (BASE, u) for u in urls) + '</urlset>\n')
+L = ['# AkD Nexus · The Eternal Convergence', '',
+     '> AkD Nexus is an original Bangla-language creative universe founded by Al-Amin Khan Dipto (AkD). Characters from many games live peaceful lives here after their original stories end. Tagline: One Universe. Infinite Legacies. Nothing is rewritten. Nothing is forgotten. Every story continues. The site is a fan-made, non-profit project; the stories, world structure and design are original.', '', '## Stories']
+for v in volumes:
+    cs = [c for c in chapters if c['vol'] == v['id']]
+    L.append('- [Volume %s · %s (%s)](%s%s): %d chapters so far, %s.' % (v['roman'], v['en'], v['bn'], BASE, v['page'], len(cs), v['days']))
+for c in chapters:
+    L.append('- [Chapter %02d · %s (%s)](%s%s): %s' % (c['no'], c['en'], c['bn'], BASE, c['url'], c['tag']))
+L += ['', '## Nexus Codex (the world reference)']
+for k in site['codex']:
+    L.append('- [%s · %s](%s%s): %s' % (k['roman'], k['name'], BASE, k['href'], k['stat']))
+L += ['', '## About', '- [About and contact](%sabout.html)' % BASE, '- [Disclaimer and privacy](%slegal.html)' % BASE, '', '## Optional', '- [YouTube channel](%s)' % YT, '- [Instagram](%s)' % IG, '']
+write(P('llms.txt'), '\n'.join(L))
+print('ঠিক আছে: %d অধ্যায়, %d Volume। data.js, sitemap.xml, llms.txt তৈরি।' % (len(chapters), len(volumes)))
