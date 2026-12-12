@@ -116,6 +116,12 @@ if os.path.exists(P('index.html')):
     t = read(P('index.html'))
     t = sub_marker(t, 'rail', rail)
     t = re.sub(r'data-to="\d+" id="nch"', 'data-to="%d" id="nch"' % len(chapters), t)
+    # Keep the no-JavaScript/initial HTML fallback in sync with generated data.
+    t = re.sub(r'(<div class="k" id="vk">).*?(</div>)',
+               lambda m: m.group(1) + 'VOLUME %s · %s <span class="bn">· %s</span>' %
+               (latest_vol['roman'], html.escape(latest_vol.get('days', '')), html.escape(latest_vol.get('status', ''))) + m.group(2), t, count=1, flags=re.S)
+    t = re.sub(r'(<span id="pgt">).*?(</span>)',
+               lambda m: m.group(1) + '০/%s অধ্যায় পড়া হয়েছে' % bn(len(LC)) + m.group(2), t, count=1, flags=re.S)
     write(P('index.html'), t)
 
 # ------------------------------------------------------------ Volume পেজ
@@ -144,6 +150,13 @@ for v in volumes:
     if os.path.exists(pth):
         s = read(pth)
         s = sub_marker(s, 'vhead', vol_head(v)); s = sub_marker(s, 'vlist', vol_list(v))
+        # Correct static fallback values even before the page's data script runs.
+        cs = [c for c in chapters if c['vol'] == v['id']]
+        s = re.sub(r'(<div class="sec" id="vk">).*?(</div>)',
+                   lambda m: m.group(1) + 'VOLUME %s · %s · %s' %
+                   (v['roman'], html.escape(v.get('days', '')), html.escape(v.get('status', ''))) + m.group(2), s, count=1, flags=re.S)
+        s = re.sub(r'(<div class="meta" id="vm">).*?(</div>)',
+                   lambda m: m.group(1) + '%s অধ্যায়' % bn(len(cs)) + m.group(2), s, count=1, flags=re.S)
         write(pth, s)
 
 # ------------------------------------------------------------ 3. অধ্যায়ের পেজে স্ক্রিপ্ট ও তথ্য বসানো
