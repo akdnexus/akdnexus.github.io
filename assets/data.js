@@ -15,7 +15,7 @@ window.AKD={
    "en": "Before the Golden Gate",
    "tag": "একটা সুতো ধরে এগোও। প্রতিটা অধ্যায় একটা করে গিঁট।",
    "status": "চলমান",
-   "days": "YEAR 01 · DAY 001 – 061",
+   "days": "YEAR 01 · DAY 001 – 073",
    "page": "volume-1.html"
   }
  ],
@@ -147,6 +147,30 @@ window.AKD={
    "en": "Learning to Say Goodbye",
    "tag": "কেউ কোথাও যায় না। সবাই শুধু তৈরি হয়।",
    "url": "stories/ch16.html"
+  },
+  {
+   "vol": 1,
+   "day": "DAY 062 – 063",
+   "bn": "যে চাবি হাত বদলায়",
+   "en": "The Key That Changes Hands",
+   "tag": "একটা চাবি। একটা ব্যাগ। একটা বিদায়।",
+   "url": "stories/ch17.html"
+  },
+  {
+   "vol": 1,
+   "day": "DAY 063",
+   "bn": "যে পথ শুধু একজনের",
+   "en": "A Path Only She Can See",
+   "tag": "একটা পথ। একটা নাম। একটা শহর।",
+   "url": "stories/ch18.html"
+  },
+  {
+   "vol": 1,
+   "day": "DAY 064 – 073",
+   "bn": "যেখানে বসার কথা—",
+   "en": "Where She Was Meant to Sit",
+   "tag": "তিনবার কড়া। একটা চেয়ার। একটা অর্ধেক বাক্য।",
+   "url": "stories/ch19.html"
   }
  ],
  "codex": [

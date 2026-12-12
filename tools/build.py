@@ -169,10 +169,28 @@ for i, c in enumerate(chapters):
           "url": url, "description": c['tag'],
           "isPartOf": {"@type": "CreativeWorkSeries", "name": '%s · %s' % (v['bn'], v['en']), "url": BASE + v['page']},
           "author": {"@type": "Person", "name": "Al-Amin Khan Dipto", "alternateName": "AkD", "sameAs": [YT, IG]}}
-    head = '<!--akd:head-->' + ICONS + '<style>html,body{overflow-x:clip}</style>' + extra + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script><!--/akd:head-->'
+    head = '<!--akd:head-->' + ICONS + '<link rel="stylesheet" href="../assets/nexus.css"><style>html,body{overflow-x:clip}</style>' + extra + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script><!--/akd:head-->'
     body = '<!--akd:body--><script src="../assets/data.js"></script><script src="../assets/chapter.js"></script>' + CF + '<!--/akd:body-->'
     t = t.replace('</head>', head + '</head>', 1).replace('</body>', body + '</body>', 1)
     write(p, t)
+
+# ------------------------------------------------------------ 3b. shared design layer (assets/nexus.css)
+CODEX_PAGES = {'core.html', 'atlas.html', 'residents.html', 'legacy-hall.html'}
+for f in sorted(glob.glob(P('*.html'))):
+    n = os.path.basename(f)
+    if n.startswith('google'): continue
+    t = read(f)
+    if 'assets/nexus.css' not in t:
+        t = t.replace('</head>', '<link rel="stylesheet" href="assets/nexus.css"></head>', 1)
+    def _html_tag(m):
+        a = m.group(1)
+        if 'data-nx' not in a:
+            fl = (['home'] if n == 'index.html' else []) + (['grain'] if 'feTurbulence' in t else [])
+            if fl: a += ' data-nx="%s"' % ' '.join(fl)
+        if n in CODEX_PAGES and 'data-theme' not in a: a += ' data-theme="dark"'
+        return '<html' + a + '>'
+    t = re.sub(r'<html\b([^>]*)>', _html_tag, t, count=1)
+    write(f, t)
 
 # ------------------------------------------------------------ 4. sitemap, llms.txt
 static = ['', 'about.html', 'legal.html', 'core.html', 'atlas.html', 'residents.html', 'legacy-hall.html'] + [v['page'] for v in volumes]
