@@ -48,3 +48,14 @@ body>header.hero+*{margin-top:0!important;position:relative}
 .cc{background:#101615;border:1px solid #c9a24b30;padding:10px;transition:.25s;color:#efe9d8;text-decoration:none}.cc:hover{border-color:#e6c477;transform:translateY(-4px)}.cc[hidden],.cg[hidden]{display:none}
 .cc .cp{margin-bottom:8px}.cc .chph span{font-size:44px}.cc img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}.cc b{display:block;font-size:14px;line-height:1.4}.cc small{font-size:11px;letter-spacing:.14em;color:#a9a698}
 @media(max-width:700px){.chg{grid-template-columns:1fr;gap:22px}.chf{max-width:280px}}
+
+/* বাতাসে সোনালি ধুলো + নরম আলো (সব page) */
+#nxd{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 70% 40% at 50% -5%,#c9a24b1f,transparent 70%),radial-gradient(ellipse 50% 35% at 100% 100%,#2a46c418,transparent 70%)}
+
+.cgrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))!important;gap:16px!important}
+.cc{position:relative;overflow:hidden;background:linear-gradient(165deg,#141b1a,#0d1211)!important;padding:20px!important}
+.cc:before{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,#c9a24b30,transparent 70%)}
+.cc .no{display:block;font:700 11px 'Cormorant Garamond',serif;letter-spacing:.28em;color:#c9a24b;margin-bottom:12px}
+.cc b{font:800 18px/1.35 'Noto Serif Bengali',serif!important}.cc small{display:block;margin:4px 0 8px;font:500 11px 'Cormorant Garamond',serif!important;letter-spacing:.2em;color:#c9a24b!important;text-transform:uppercase}
+.cc p{font-size:13.5px;line-height:1.7;color:#a9a698;margin:0}.cc .cp{margin:0 0 12px}.cc .cp img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}

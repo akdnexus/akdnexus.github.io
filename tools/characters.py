@@ -29,8 +29,25 @@ def ph(c, big=False):
         return '<img src="%s%s" alt="%s, %s" loading="lazy" width="600" height="800">' % (pre, im, e(c['name']), e(c['game']))
     return '<div class="chph" aria-hidden="true"><span>%s</span></div>' % e(c['name'][:1].upper())
 
+def snip(c):
+    for l, v, f in c['f']:
+        if l.startswith('ORIGINAL STORY'):
+            return v if len(v) < 96 else v[:94].rsplit(' ', 1)[0] + '…'
+    return ''
+
+def card(c):
+    im = img_of(c['slug'])
+    pic = '<div class="cp"><img src="%s" alt="%s" loading="lazy"></div>' % (im, e(c['name'])) if im else ''
+    return ('<a class="cc%s" href="characters/%s.html"><span class="no">NX-%03d</span>%s<b>%s</b><small>%s</small><p>%s</p></a>'
+            % (' hi' if im else '', c['slug'], c['order'] + 1, pic, e(c['name']), e(c['type']), e(snip(c))))
+
 def run():
     C = json.load(open(os.path.join(R, 'assets', 'characters.json'), encoding='utf-8'))
+    _chg = False
+    for c in C:
+        i = img_of(c['slug']) or ''
+        if c.get('img', None) != i: c['img'] = i; _chg = True
+    if _chg: json.dump(C, open(os.path.join(R, 'assets', 'characters.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     os.makedirs(os.path.join(R, 'characters'), exist_ok=True)
     keep = set()
     by = {}
@@ -66,7 +83,7 @@ def run():
     sec = ''
     for gid, grp in by.items():
         g = grp[0]
-        cards = ''.join('<a class="cc" href="characters/%s.html"><div class="cp">%s</div><b>%s</b><small>%s</small></a>' % (c['slug'], ph(c), e(c['name']), e(c['type'])) for c in grp)
+        cards = ''.join(card(c) for c in grp)
         sec += '<section class="cg" id="%s"><h2>%s <small>%s</small></h2><div class="cgrid">%s</div></section>' % (e(gid), e(g['game']), e(g['main']), cards)
     chips = '<button type="button" class="on" data-t="">সব · %d</button>' % len(C) + ''.join('<button type="button" data-t="%s">%s</button>' % (e(t), e(t.title())) for t in types)
     items = ''.join('<li><a href="characters/%s.html">%s</a> · %s</li>' % (c['slug'], e(c['name']), e(c['game'])) for c in C)

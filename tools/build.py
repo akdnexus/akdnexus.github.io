@@ -227,10 +227,10 @@ _FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=C
 for _f in _g.glob(P('*.html')) + _g.glob(P('stories/*.html')):
     if _o.path.basename(_f) == '404.html' or _o.path.basename(_f).startswith('google'): continue
     _h = open(_f, encoding='utf-8').read()
-    if 'assets/nx.css' in _h: continue
+    if 'assets/nx.css' in _h and 'assets/nx.js' in _h: continue
     _d = '../' if _o.path.basename(_o.path.dirname(_f)) == 'stories' else ''
-    _h = _h.replace('</head>', _FONT + '<link rel="stylesheet" href="%sassets/nx.css"></head>' % _d, 1)
-    _h = _h.replace('</body>', '<script src="%sassets/nx.js"></script></body>' % _d, 1)
+    if 'assets/nx.css' not in _h: _h = _h.replace('</head>', _FONT + '<link rel="stylesheet" href="%sassets/nx.css"></head>' % _d, 1)
+    if 'assets/nx.js' not in _h: _h = _h.replace('</body>', '<script src="%sassets/nx.js"></script></body>' % _d, 1)
     write(_f, _h)
 
 import importlib.util as _iu
