@@ -221,4 +221,19 @@ for k in site['codex']:
     L.append('- [%s · %s](%s%s): %s' % (k['roman'], k['name'], BASE, k['href'], k['stat']))
 L += ['', '## About', '- [About and contact](%sabout.html)' % BASE, '- [Disclaimer and privacy](%slegal.html)' % BASE, '', '## Optional', '- [YouTube channel](%s)' % YT, '- [Instagram](%s)' % IG, '']
 write(P('llms.txt'), '\n'.join(L))
+# সব page-এ একই design: নতুন page বা অধ্যায়েও নিজে থেকে বসবে
+import glob as _g, os as _o
+_FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Noto+Serif+Bengali:wght@400;600;800&display=swap">'
+for _f in _g.glob(P('*.html')) + _g.glob(P('stories/*.html')):
+    if _o.path.basename(_f) == '404.html' or _o.path.basename(_f).startswith('google'): continue
+    _h = open(_f, encoding='utf-8').read()
+    if 'assets/nx.css' in _h: continue
+    _d = '../' if _o.path.basename(_o.path.dirname(_f)) == 'stories' else ''
+    _h = _h.replace('</head>', _FONT + '<link rel="stylesheet" href="%sassets/nx.css"></head>' % _d, 1)
+    _h = _h.replace('</body>', '<script src="%sassets/nx.js"></script></body>' % _d, 1)
+    write(_f, _h)
+
+import importlib.util as _iu
+_s=_iu.spec_from_file_location("chars",P("tools/characters.py"));_m=_iu.module_from_spec(_s);_s.loader.exec_module(_m);_m.run()
+
 print('ঠিক আছে: %d অধ্যায়, %d Volume। data.js, sitemap.xml, llms.txt তৈরি।' % (len(chapters), len(volumes)))

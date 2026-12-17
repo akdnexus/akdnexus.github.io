@@ -1,6 +1,6 @@
 /* এই ফাইল নিজে তৈরি হয় (tools/build.py)। হাতে বদলিও না। লিংক বদলাতে assets/site.json খোলো। */
 window.AKD={
- "youtube": "https://www.youtube.com/@a1akd_20",
+ "youtube": "https://www.youtube.com/@AkDNexus",
  "instagram": "https://www.instagram.com/alamin_dipto",
  "stats": {
   "games": 28,
@@ -15,7 +15,7 @@ window.AKD={
    "en": "Before the Golden Gate",
    "tag": "একটা সুতো ধরে এগোও। প্রতিটা অধ্যায় একটা করে গিঁট।",
    "status": "চলমান",
-   "days": "YEAR 01 · DAY 001 – 073",
+   "days": "YEAR 01 · DAY 001 – 074",
    "page": "volume-1.html"
   }
  ],
@@ -171,6 +171,14 @@ window.AKD={
    "en": "Where She Was Meant to Sit",
    "tag": "তিনবার কড়া। একটা চেয়ার। একটা অর্ধেক বাক্য।",
    "url": "stories/ch19.html"
+  },
+  {
+   "vol": 1,
+   "day": "DAY 073 – 074",
+   "bn": "আর ফাঁকা নয়",
+   "en": "No Longer Empty",
+   "tag": "একটা কাপ। একটা করমর্দন। একটা চাবি।",
+   "url": "stories/ch20.html"
   }
  ],
  "codex": [
