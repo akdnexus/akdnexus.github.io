@@ -233,6 +233,8 @@ for _f in _g.glob(P('*.html')) + _g.glob(P('stories/*.html')):
     if 'assets/nx.js' not in _h: _h = _h.replace('</body>', '<script src="%sassets/nx.js"></script></body>' % _d, 1)
     write(_f, _h)
 
+import importlib.util as _iu0
+_s0=_iu0.spec_from_file_location("cimg",P("tools/images.py"));_m0=_iu0.module_from_spec(_s0);_s0.loader.exec_module(_m0);_m0.run()
 import importlib.util as _iu
 _s=_iu.spec_from_file_location("chars",P("tools/characters.py"));_m=_iu.module_from_spec(_s);_s.loader.exec_module(_m);_m.run()
 
