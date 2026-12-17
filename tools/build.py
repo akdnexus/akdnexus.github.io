@@ -236,4 +236,15 @@ for _f in _g.glob(P('*.html')) + _g.glob(P('stories/*.html')):
 import importlib.util as _iu
 _s=_iu.spec_from_file_location("chars",P("tools/characters.py"));_m=_iu.module_from_spec(_s);_s.loader.exec_module(_m);_m.run()
 
+# হোমপেজে সাধারণ HTML-এ অধ্যায়ের তালিকা (JavaScript ছাড়াও পড়া যায়)
+import json as _j
+_t = open(P('index.html'), encoding='utf-8').read()
+_D = _j.loads(open(P('assets/data.js'), encoding='utf-8').read().split('window.AKD=',1)[1].rsplit(';',1)[0])
+_C = _D['chapters']
+_li = ''.join('<li><a href="stories/ch%02d.html">%s</a></li>' % (k + 1, x['bn']) for k, x in enumerate(_C))
+_hx = ''.join('<li><a href="stories/ch%02d.html"><i>%02d</i><span>%s</span><small>%s</small></a></li>' % (k + 1, k + 1, x['bn'], x['day']) for k, x in enumerate(_C[:5]))
+_t = re.sub(r'<!--hl-->.*?<!--/hl-->', '<!--hl-->' + _li + '<!--/hl-->', _t, flags=re.S)
+_t = re.sub(r'<!--hx-->.*?<!--/hx-->', '<!--hx-->' + _hx + '<!--/hx-->', _t, flags=re.S)
+write(P('index.html'), _t)
+
 print('ঠিক আছে: %d অধ্যায়, %d Volume। data.js, sitemap.xml, llms.txt তৈরি।' % (len(chapters), len(volumes)))
