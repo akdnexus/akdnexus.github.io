@@ -30,10 +30,12 @@ def ph(c, big=False):
     return '<div class="chph" aria-hidden="true"><span>%s</span></div>' % e(c['name'][:1].upper())
 
 def snip(c):
-    for l, v, f in c['f']:
-        if l.startswith('ORIGINAL STORY'):
-            return v if len(v) < 96 else v[:94].rsplit(' ', 1)[0] + '…'
-    return ''
+    def g(k):
+        for l, v, f in c['f']:
+            if l.startswith(k): return v
+        return ''
+    v = g('ORIGINAL STORY') or g('ORIGIN DREAM') or g('NEXUS CAREER') or g('ECO CAREER') or g('ORIGIN LOCATION')
+    return v if len(v) < 96 else v[:94].rsplit(' ', 1)[0] + '…'
 
 def card(c):
     im = img_of(c['slug'])

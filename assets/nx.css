@@ -1,6 +1,6 @@
 /* AkD Nexus · "The Archive" design — সব page */
-:root,:root[data-theme],:root:not([data-theme=light]){--bg:#090c0b;--bg2:#101615;--tx:#efe9d8;--mu:#a9a698;--gd:#c9a24b;--ln:#c9a24b33;--a1:#c9a24b;--a2:#e6c477;--a3:#8fb3a6;color-scheme:dark}
-html body{background:#090c0b!important;color:var(--tx)}
+:root,:root[data-theme],:root:not([data-theme=light]){--bg:#0e1519;--bg2:#18232a;--tx:#f4eedd;--mu:#bdb9aa;--gd:#c9a24b;--ln:#c9a24b33;--a1:#c9a24b;--a2:#e6c477;--a3:#8fb3a6;color-scheme:dark}
+html body{background:linear-gradient(180deg,#101a24 0%,#0d1519 40%,#0b1215 100%) fixed!important;color:var(--tx)}
 nav.bar,.cvg,.orn,body>header.hero>.down,.cmp,.orb,.candle,.fb,.fn,#am,#fx{display:none!important}
 /* header */
 .nxh{position:sticky;top:0;z-index:50;background:#090c0bdb;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #c9a24b2e;transition:transform .35s}
