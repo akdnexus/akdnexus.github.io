@@ -1,0 +1,213 @@
+ছবির নাম-তালিকা (AkD Nexus)
+=========================
+
+কোথায় ছবি রাখবে:   images/characters-src/   ফোল্ডারে  (images/characters ফোল্ডারে নয়)
+
+ছবির ফাইলের নাম:   নিচের বাঁ দিকের নামটা হুবহু লেখো। শেষে .jpg, .png বা .webp, যেকোনোটা চলবে।
+   উদাহরণ:   franklin-clinton.jpg   বা   franklin-clinton.png
+   (ডান দিকের পুরো নামও চলবে, যেমন  "Franklin Clinton.jpg")
+
+ছবির মাপ:   যেকোনো মাপ চলবে। site নিজে ৬০০×৮০০ করে নেবে। মুখ ছবির মাঝখানে, একটু উপরে থাকলে ভালো।
+
+upload করার পর:   GitHub-এর Actions ট্যাবে সবুজ টিক এলে (২-৩ মিনিট) site-এ ছবি দেখা যাবে।
+নাম ভুল হলে ওই ছবি নিজে বাদ পড়ে, বাকিগুলো ঠিকই বসে।
+
+
+## Nexus Core
+al-amin-khan-dipto-akd.jpg         ←  Al-Amin Khan Dipto (AkD)
+lightning-claire-farron.jpg        ←  Lightning (Claire Farron)
+serah-farron.jpg                   ←  Serah Farron
+the-assistant.jpg                  ←  The Assistant
+
+## GTA Vice City
+tommy-vercetti.jpg                 ←  Tommy Vercetti
+mercedes-cortez.jpg                ←  Mercedes Cortez
+lance-vance.jpg                    ←  Lance Vance
+ken-rosenberg.jpg                  ←  Ken Rosenberg
+evelyn-ross.jpg                    ←  Evelyn Ross
+kent-paul.jpg                      ←  Kent Paul
+
+## GTA San Andreas
+carl-cj-johnson.jpg                ←  Carl CJ Johnson
+denise-robinson.jpg                ←  Denise Robinson
+sean-sweet-johnson.jpg             ←  Sean Sweet Johnson
+kendl-johnson.jpg                  ←  Kendl Johnson
+cesar-vialpando.jpg                ←  Cesar Vialpando
+
+## GTA IV
+niko-bellic.jpg                    ←  Niko Bellic
+kate-mcreary.jpg                   ←  Kate McReary
+roman-bellic.jpg                   ←  Roman Bellic
+mallorie-bardas-bellic.jpg         ←  Mallorie Bardas-Bellic
+little-jacob.jpg                   ←  Little Jacob
+
+## GTA V
+michael-de-santa.jpg               ←  Michael De Santa
+amanda-de-santa.jpg                ←  Amanda De Santa
+jimmy-de-santa.jpg                 ←  Jimmy De Santa
+tracey-de-santa.jpg                ←  Tracey De Santa
+franklin-clinton.jpg               ←  Franklin Clinton
+tanisha-jackson.jpg                ←  Tanisha Jackson
+trevor-philips.jpg                 ←  Trevor Philips
+lester-crest.jpg                   ←  Lester Crest
+lamar-davis.jpg                    ←  Lamar Davis
+
+## Red Dead Redemption
+john-marston.jpg                   ←  John Marston
+abigail-marston.jpg                ←  Abigail Marston
+jack-marston.jpg                   ←  Jack Marston
+uncle.jpg                          ←  Uncle
+
+## Red Dead Redemption 2
+arthur-morgan.jpg                  ←  Arthur Morgan
+mary-gillis-morgan.jpg             ←  Mary Gillis-Morgan
+lenny-summers.jpg                  ←  Lenny Summers
+
+## Yakuza
+kazuma-kiryu.jpg                   ←  Kazuma Kiryu
+sayama-kaoru.jpg                   ←  Sayama Kaoru
+goro-majima.jpg                    ←  Goro Majima
+makoto-makimura.jpg                ←  Makoto Makimura
+
+## Sleeping Dogs
+wei-shen.jpg                       ←  Wei Shen
+not-ping.jpg                       ←  Not Ping
+jackie-ma.jpg                      ←  Jackie Ma
+
+## Mafia
+tommy-angelo.jpg                   ←  Tommy Angelo
+sarah-angelo.jpg                   ←  Sarah Angelo
+paulie-lombardo.jpg                ←  Paulie Lombardo
+
+## Mafia II
+vito-scaletta.jpg                  ←  Vito Scaletta
+francesca-scaletta.jpg             ←  Francesca Scaletta
+joe-barbaro.jpg                    ←  Joe Barbaro
+
+## Watch Dogs
+aiden-pearce.jpg                   ←  Aiden Pearce
+clara-lille.jpg                    ←  Clara Lille
+raymond-t-bone-kenney.jpg          ←  Raymond T-Bone Kenney
+
+## Watch Dogs 2
+marcus-holloway.jpg                ←  Marcus Holloway
+sitara-dhawan.jpg                  ←  Sitara Dhawan
+wrench-reginald-blechman.jpg       ←  Wrench (Reginald Blechman)
+
+## Batman: Arkham
+bruce-wayne.jpg                    ←  Bruce Wayne
+selina-kyle.jpg                    ←  Selina Kyle
+alfred-pennyworth.jpg              ←  Alfred Pennyworth
+lucius-fox.jpg                     ←  Lucius Fox
+tiffany-fox.jpg                    ←  Tiffany Fox
+
+## Marvel's Spider-Man
+peter-parker-maguire.jpg           ←  Peter Parker (Maguire)
+mary-jane-watson.jpg               ←  Mary Jane Watson
+peter-parker-garfield.jpg          ←  Peter Parker (Garfield)
+gwen-stacy.jpg                     ←  Gwen Stacy
+peter-parker-holland.jpg           ←  Peter Parker (Holland)
+michelle-mj-jones-watson.jpg       ←  Michelle MJ Jones-Watson
+may-parker-aunt-may.jpg            ←  May Parker (Aunt May)
+
+## Marvel's Iron Man
+tony-stark.jpg                     ←  Tony Stark
+virginia-pepper-potts.jpg          ←  Virginia Pepper Potts
+morgan-stark.jpg                   ←  Morgan Stark
+
+## Assassin's Creed Ezio Trilogy
+ezio-auditore-da-firenze.jpg       ←  Ezio Auditore da Firenze
+sofia-sartor.jpg                   ←  Sofia Sartor
+leonardo-da-vinci.jpg              ←  Leonardo da Vinci
+
+## Assassin's Creed IV: Black Flag
+edward-kenway.jpg                  ←  Edward Kenway
+caroline-scott-kenway.jpg          ←  Caroline Scott-Kenway
+adewale.jpg                        ←  Adéwalé
+
+## Resident Evil
+jill-valentine.jpg                 ←  Jill Valentine
+leon-s-kennedy.jpg                 ←  Leon S. Kennedy
+chris-redfield.jpg                 ←  Chris Redfield
+ada-wong.jpg                       ←  Ada Wong
+sherry-birkin.jpg                  ←  Sherry Birkin
+
+## Hitman
+agent-47.jpg                       ←  Agent 47
+diana-burnwood.jpg                 ←  Diana Burnwood
+victoria.jpg                       ←  Victoria
+
+## Far Cry 3
+jason-brody.jpg                    ←  Jason Brody
+lisa-snow.jpg                      ←  Lisa Snow
+riley-brody.jpg                    ←  Riley Brody
+
+## Far Cry 4
+ajay-ghale.jpg                     ←  Ajay Ghale
+hurk-drubman-jr.jpg                ←  Hurk Drubman Jr.
+
+## Mad Max
+max-rockatansky.jpg                ←  Max Rockatansky
+jessie-rockatansky.jpg             ←  Jessie Rockatansky
+sprog-rockatansky.jpg              ←  Sprog Rockatansky
+hope.jpg                           ←  Hope
+glory.jpg                          ←  Glory
+chumbucket.jpg                     ←  Chumbucket
+
+## The Walking Dead: The Telltale Series
+lee-everett.jpg                    ←  Lee Everett
+clementine.jpg                     ←  Clementine
+alvin-jr-aj.jpg                    ←  Alvin Jr. (AJ)
+
+## The Wolf Among Us
+bigby-wolf.jpg                     ←  Bigby Wolf
+snow-white.jpg                     ←  Snow White
+
+## The Last of Us
+joel-miller.jpg                    ←  Joel Miller
+ellie-williams.jpg                 ←  Ellie Williams
+tess.jpg                           ←  Tess
+dina.jpg                           ←  Dina
+sarah-miller.jpg                   ←  Sarah Miller
+
+## Brothers: A Tale of Two Sons
+naia.jpg                           ←  Naia
+naiee.jpg                          ←  Naiee
+the-father.jpg                     ←  The Father
+
+## Tomb Raider Survivor Trilogy
+lara-croft.jpg                     ←  Lara Croft
+jonah-maiava.jpg                   ←  Jonah Maiava
+
+## Days Gone
+deacon-st-john.jpg                 ←  Deacon St. John
+sarah-whitaker.jpg                 ←  Sarah Whitaker
+william-boozer-gray.jpg            ←  William Boozer Gray
+
+## Foundation & Solar
+gwyn.jpg                           ←  Gwyn
+solaire-of-astora.jpg              ←  Solaire of Astora
+
+## Time & Archive
+ultimecia.jpg                      ←  Ultimecia
+max-caulfield.jpg                  ←  Max Caulfield
+chloe-price.jpg                    ←  Chloe Price
+
+## Synthetic Autonomy & Cybernetic Rights
+arlecchino.jpg                     ←  Arlecchino
+connor.jpg                         ←  Connor
+markus.jpg                         ←  Markus
+north.jpg                          ←  North
+
+## Empathy, Care & Healing
+harley-quinn-dr-harleen-quinzel.jpg ←  Harley Quinn (Dr. Harleen Quinzel)
+aerith-gainsborough.jpg            ←  Aerith Gainsborough
+tifa-lockhart.jpg                  ←  Tifa Lockhart
+dr-angela-mercy-ziegler.jpg        ←  Dr. Angela Mercy Ziegler
+
+## NIOA
+joker.jpg                          ←  Joker
+handsome-jack.jpg                  ←  Handsome Jack
+deadpool-wade-wilson.jpg           ←  Deadpool (Wade Wilson)
+v.jpg                              ←  V
+johnny-silverhand.jpg              ←  Johnny Silverhand
