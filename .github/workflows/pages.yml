@@ -31,13 +31,16 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Build (chapter lists, sitemap, llms.txt)
+      - name: Install Pillow (ছবি ছোট করার জন্য)
+        run: pip install pillow pillow-heif
+
+      - name: Build (chapter lists, sitemap, llms.txt, character pages)
         run: python tools/build.py
 
       - name: Prepare site folder
         run: |
           mkdir _site
-          tar --exclude='./.git' --exclude='./.github' --exclude='./tools' --exclude='./_site' --exclude='./README*' -cf - . | tar -xf - -C _site
+          tar --exclude='./.git' --exclude='./.github' --exclude='./tools' --exclude='./images/characters-src' --exclude='./_site' --exclude='./README*' --exclude='*.zip' -cf - . | tar -xf - -C _site
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
