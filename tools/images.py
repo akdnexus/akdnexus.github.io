@@ -1,31 +1,78 @@
-# images/characters-src/ ফোল্ডারে যেকোনো মাপের ছবি ফেললেই এখানে ৬০০×৮০০ ছোট webp হয়ে images/characters/-এ যায়।
-# ছবির নাম: চরিত্রের slug (franklin-clinton) বা পুরো নাম ("Franklin Clinton") — বড়/ছোট হাতের অক্ষর, space, _ কিছুই ধরে না।
-import os, re, json, unicodedata
+# চরিত্রের ছবি নিজে ঠিক করে নেয়: যেকোনো মাপ, যেকোনো ধরনের ফাইল (JPG, PNG, WEBP, HEIC, JFIF, AVIF, GIF, BMP, TIFF ...)।
+# ছবি রাখো  images/characters/  বা  images/characters-src/  যেকোনো একটায়। শেষে সবই ৬০০×৮০০ ছোট webp হয়ে images/characters/-এ যায়।
+# ফাইলের নাম = চরিত্রের নাম বা slug। বড়/ছোট হাতের অক্ষর, space, _, (1), -copy ইত্যাদি ধরে না।
+import os, re, json, unicodedata, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(R, 'images', 'characters-src'); OUT = os.path.join(R, 'images', 'characters')
+OUT = os.path.join(R, 'images', 'characters')
+DIRS = [os.path.join(R, 'images', 'characters-src'), OUT]
+SKIP = ('.txt', '.md', '.json', '.html', '.py', '.db', '.ini')
+W, H = 600, 800
+
 def norm(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+def clean(stem):
+    s = norm(stem)
+    s = re.sub(r'-(copy|final|edit|edited|new|img|image|photo|\d{1,3})$', '', s)
+    s = re.sub(r'^(img|image|photo)-', '', s)
+    return s
+
 def run():
-    if not os.path.isdir(SRC): return 0
     try:
-        from PIL import Image, ImageOps
+        from PIL import Image, ImageOps, ImageFilter
     except ImportError:
-        print('! Pillow নেই: ছবি ছোট করা গেল না (pip install pillow)'); return 0
+        print('! Pillow নেই: ছবি ঠিক করা গেল না'); return 0
+    try:
+        import pillow_heif; pillow_heif.register_heif_opener()
+    except Exception: pass
+    Image.MAX_IMAGE_PIXELS = None
     C = json.load(open(os.path.join(R, 'assets', 'characters.json'), encoding='utf-8'))
-    names = {}
-    for c in C: names[c['slug']] = c['slug']; names[norm(c['name'])] = c['slug']
-    os.makedirs(OUT, exist_ok=True); n = 0
-    for f in sorted(os.listdir(SRC)):
-        stem, ext = os.path.splitext(f)
-        if ext.lower() not in ('.jpg', '.jpeg', '.png', '.webp', '.avif', '.bmp', '.tif', '.tiff'): continue
-        slug = names.get(norm(stem))
-        if not slug: print('! নাম মেলেনি, বাদ গেল:', f, '(নাম-তালিকা.txt দেখো)'); continue
-        o = os.path.join(OUT, slug + '.webp')
-        if os.path.exists(o) and os.path.getmtime(o) >= os.path.getmtime(os.path.join(SRC, f)): continue
-        im = ImageOps.exif_transpose(Image.open(os.path.join(SRC, f))).convert('RGB')
-        im = ImageOps.fit(im, (600, 800), Image.LANCZOS, centering=(0.5, 0.25))  # মুখ ধরে রাখতে একটু উপরের দিক
-        im.save(o, 'WEBP', quality=82, method=6); n += 1
-    if n: print(n, 'টা ছবি ছোট করে বসানো হলো')
+    exact = {}
+    for c in C: exact[c['slug']] = c['slug']; exact[norm(c['name'])] = c['slug']
+    slugs = [c['slug'] for c in C]
+    def find(stem):
+        for k in (norm(stem), clean(stem)):
+            if k in exact: return exact[k]
+        k = clean(stem)
+        if len(k) >= 4:
+            hit = [s for s in slugs if s.startswith(k + '-') or s == k]
+            if len(hit) == 1: return hit[0]
+        return None
+    ci = bool(os.environ.get('GITHUB_ACTIONS'))
+    n = 0; done = set()
+    for d in DIRS:
+        if not os.path.isdir(d): continue
+        for f in sorted(os.listdir(d)):
+            fp = os.path.join(d, f); stem, ext = os.path.splitext(f)
+            if not os.path.isfile(fp) or f.startswith('.') or ext.lower() in SKIP: continue
+            slug = find(stem)
+            if not slug:
+                print('! নাম মেলেনি, বাদ গেল:', f, '(নাম-তালিকা.txt দেখো)'); continue
+            if slug in done and not (d == OUT and f == slug + '.webp'): continue
+            out = os.path.join(OUT, slug + '.webp'); same = os.path.abspath(fp) == os.path.abspath(out)
+            try:
+                im = Image.open(fp)
+                if same and im.size == (W, H): done.add(slug); continue
+                if (not same) and os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(fp) and Image.open(out).size == (W, H): done.add(slug); continue
+                im.seek(0) if getattr(im, 'is_animated', False) else None
+                im = ImageOps.exif_transpose(im)
+                if im.mode in ('RGBA', 'LA', 'P'):
+                    im = im.convert('RGBA'); bg = Image.new('RGBA', im.size, (13, 18, 17, 255)); bg.alpha_composite(im); im = bg
+                im = im.convert('RGB')
+                r = im.width / im.height
+                if 0.55 <= r <= 1.15:
+                    res = ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(0.5, 0.2))
+                else:  # মাপ অনেক আলাদা: কিছু না কেটে পুরোটা বসাই, পেছনে ঝাপসা ছায়া
+                    res = ImageOps.fit(im, (W, H), Image.BILINEAR).filter(ImageFilter.GaussianBlur(24))
+                    res = Image.eval(res, lambda v: int(v * 0.45))
+                    fit = ImageOps.contain(im, (W, H), Image.LANCZOS)
+                    res.paste(fit, ((W - fit.width) // 2, (H - fit.height) // 2))
+                os.makedirs(OUT, exist_ok=True)
+                res.save(out, 'WEBP', quality=82, method=6); n += 1; done.add(slug)
+                if ci and not same and d == OUT: os.remove(fp)  # build-এর কপি থেকে বড় আসল ছবি বাদ (repo-তে থাকে)
+            except Exception as e:
+                print('! এই ফাইল খোলা গেল না:', f, '-', str(e)[:80])
+    if n: print(n, 'টা ছবি ঠিক করে বসানো হলো')
     return n
 if __name__ == '__main__': run()
