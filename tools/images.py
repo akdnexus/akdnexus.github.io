@@ -61,9 +61,9 @@ def run():
                     im = im.convert('RGBA'); bg = Image.new('RGBA', im.size, (13, 18, 17, 255)); bg.alpha_composite(im); im = bg
                 im = im.convert('RGB')
                 r = im.width / im.height
-                if 0.55 <= r <= 1.15:
+                if abs(r - W / H) <= 0.05:  # প্রায় ৩:৪ হলে সামান্য (৬%-এর কম) কেটে ফ্রেম ভরে
                     res = ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(0.5, 0.2))
-                else:  # মাপ অনেক আলাদা: কিছু না কেটে পুরোটা বসাই, পেছনে ঝাপসা ছায়া
+                else:  # অন্য যেকোনো মাপ: কিছুই না কেটে পুরো ছবি বসাই, পেছনে ছবিরই ঝাপসা ছায়া
                     res = ImageOps.fit(im, (W, H), Image.BILINEAR).filter(ImageFilter.GaussianBlur(24))
                     res = Image.eval(res, lambda v: int(v * 0.45))
                     fit = ImageOps.contain(im, (W, H), Image.LANCZOS)
