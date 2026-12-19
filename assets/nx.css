@@ -1,0 +1,61 @@
+/* AkD Nexus · "The Archive" design — সব page */
+:root,:root[data-theme],:root:not([data-theme=light]){--bg:#0e1519;--bg2:#18232a;--tx:#f4eedd;--mu:#bdb9aa;--gd:#c9a24b;--ln:#c9a24b33;--a1:#c9a24b;--a2:#e6c477;--a3:#8fb3a6;color-scheme:dark}
+html body{background:linear-gradient(180deg,#101a24 0%,#0d1519 40%,#0b1215 100%) fixed!important;color:var(--tx)}
+nav.bar,.cvg,.orn,body>header.hero>.down,.cmp,.orb,.candle,.fb,.fn,#am,#fx{display:none!important}
+/* header */
+.nxh{position:sticky;top:0;z-index:50;background:#090c0bdb;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #c9a24b2e;transition:transform .35s}
+.nxh.hide{transform:translateY(-100%)}.st .nxh{position:fixed;left:0;right:0}
+.nxh .in{max-width:1120px;margin:0 auto;padding:0 18px;height:58px;display:flex;align-items:center;gap:6px}
+.nxh a,.nxh button{color:#efe9d8;text-decoration:none;font:500 14px 'Noto Serif Bengali',serif}
+.nxh .br{display:flex;align-items:center;gap:10px;margin-right:auto;font:700 15px 'Cormorant Garamond',serif;letter-spacing:.24em;color:#e6c477}.nxh .br img{height:24px;width:auto}
+.nxh .ln a{padding:8px 11px;border-radius:6px}.nxh .ln a:hover,.nxh .ln a[aria-current]{color:#e6c477}
+.nxh .ic{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:none;border:0;cursor:pointer;color:#c9a24b}.nxh .ic:hover{background:#c9a24b22;color:#e6c477}
+.nxh svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nxh .mb{display:none}.nxs{display:none}
+@media(max-width:760px){.nxh .ln{display:none}.nxh .mb{display:inline-grid}
+.nxs.o{display:flex;flex-direction:column;position:fixed;inset:58px 0 0;background:#090c0bf5;z-index:49;padding:18px 22px;overflow:auto}
+.nxs a{color:#efe9d8;text-decoration:none;font:600 22px 'Noto Serif Bengali',serif;padding:15px 0;border-bottom:1px solid #c9a24b30}.nxs small{display:block;font:500 13px 'Cormorant Garamond',serif;letter-spacing:.2em;color:#c9a24b}}
+/* footer */
+.nxf{margin-top:80px;border-top:1px solid #c9a24b30;padding:36px 18px 48px;background:#090c0b;color:#a9a698;font:400 14px/1.8 'Noto Serif Bengali',serif;text-align:center}
+.nxf img{height:60px;width:auto;margin-bottom:12px}.nxf .q{font:italic 500 19px 'Cormorant Garamond',serif;color:#e6c477;margin-bottom:16px}
+.nxf nav{display:flex;gap:6px 18px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}.nxf a{color:#cfc9b7;text-decoration:none}.nxf a:hover{color:#e6c477}
+/* Codex master files */
+body>header.hero{min-height:0!important;padding:84px 22px 40px!important;text-align:left;max-width:1120px;margin:0 auto;display:block!important}
+body>header.hero h1{font:700 clamp(34px,5.4vw,60px)/1.15 'Cormorant Garamond',serif!important;letter-spacing:.14em!important;color:#e6c477!important;text-shadow:none!important;margin:0 0 6px!important;animation:none!important}
+body>header.hero .sub{font:600 12px 'Cormorant Garamond',serif!important;letter-spacing:.32em!important;color:#c9a24b!important;margin-bottom:18px!important}
+body>header.hero>div[style]{display:none!important}
+body>header.hero .pt,body>header.hero .ver{display:inline-block;font:600 12px "Cormorant Garamond",serif;letter-spacing:.2em;color:#c9a24b;border:1px solid #c9a24b55;padding:6px 14px;margin-top:10px}
+body>header.hero p{font:500 20px/1.7 'Noto Serif Bengali',serif!important;color:#efe9d8!important;margin:0 0 14px!important}
+body>header.hero .tag{font:italic 500 19px/1.6 'Cormorant Garamond',serif!important;color:#a9a698!important}
+@media(prefers-reduced-motion:reduce){.nxh{transition:none}}
+body>header.hero svg,body>header.hero [class*=wave],body>header.hero [class*=wv]{display:none!important}
+body>header.hero+*{margin-top:0!important;position:relative}
+/* চরিত্রের নথি */
+.chp{max-width:1040px;margin:0 auto;padding:44px 20px 20px;font:400 17px/1.8 'Noto Serif Bengali',serif;color:#efe9d8}
+.chp h1{font:800 clamp(30px,5vw,52px)/1.2 'Noto Serif Bengali',serif;margin:8px 0 6px}.chp .eb{font:600 12px 'Cormorant Garamond',serif;letter-spacing:.3em;text-transform:uppercase;color:#c9a24b}
+.chp a{color:#e6c477;text-decoration:none}.chp a:hover{text-decoration:underline}
+.chp .gm{color:#a9a698;margin-bottom:22px}.chp .gm a{color:#e6c477}.bc{font-size:13px;color:#a9a698;margin-bottom:22px}.bc a:hover{color:#e6c477}
+.chg{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:42px;align-items:start}
+.chf{margin:0;border:1px solid #c9a24b55;padding:8px;background:#101615}.chf img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.chph{aspect-ratio:3/4;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#c9a24b40,transparent 62%),#101615}.chph span{font:700 clamp(64px,12vw,120px) 'Cormorant Garamond',serif;color:#c9a24b66}
+.kv{padding:12px 0;border-bottom:1px solid #c9a24b26}.kv dt{font:600 11px 'Cormorant Garamond',serif;letter-spacing:.24em;color:#c9a24b;text-transform:uppercase}.kv dd{margin:2px 0 0}.fut{font-size:11px;border:1px solid #c9a24b66;padding:0 6px;color:#c9a24b}
+.chn{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;margin-top:40px;font-size:15px}.chn a{color:#e6c477;border:1px solid #c9a24b44;padding:9px 16px}.chn a:hover{background:#c9a24b22}.chn .c{margin:0 auto}
+.chs{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 10px;position:sticky;top:58px;z-index:5;background:#090c0bee;padding:12px 0}
+.chs input{flex:1 1 220px;background:#101615;border:1px solid #c9a24b44;color:#efe9d8;padding:11px 14px;font:inherit;font-size:15px}
+.chs button{background:none;border:1px solid #c9a24b44;color:#cfc9b7;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer;border-radius:99px}.chs button.on{background:#c9a24b;color:#16110a;border-color:#c9a24b}
+.cg{padding-top:34px}.cg h2{font:800 24px/1.3 'Noto Serif Bengali',serif}.cg h2 small{font:500 13px 'Noto Serif Bengali',serif;color:#a9a698;margin-left:8px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:14px}
+.cc{background:#101615;border:1px solid #c9a24b30;padding:10px;transition:.25s;color:#efe9d8;text-decoration:none}.cc:hover{border-color:#e6c477;transform:translateY(-4px)}.cc[hidden],.cg[hidden]{display:none}
+.cc .cp{margin-bottom:8px}.cc .chph span{font-size:44px}.cc img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}.cc b{display:block;font-size:14px;line-height:1.4}.cc small{font-size:11px;letter-spacing:.14em;color:#a9a698}
+@media(max-width:700px){.chg{grid-template-columns:1fr;gap:22px}.chf{max-width:280px}}
+
+/* বাতাসে সোনালি ধুলো + নরম আলো (সব page) */
+#nxd{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 70% 40% at 50% -5%,#c9a24b1f,transparent 70%),radial-gradient(ellipse 50% 35% at 100% 100%,#2a46c418,transparent 70%)}
+
+.cgrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))!important;gap:16px!important}
+.cc{position:relative;overflow:hidden;background:linear-gradient(165deg,#141b1a,#0d1211)!important;padding:20px!important}
+.cc:before{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,#c9a24b30,transparent 70%)}
+.cc .no{display:block;font:700 11px 'Cormorant Garamond',serif;letter-spacing:.28em;color:#c9a24b;margin-bottom:12px}
+.cc b{font:800 18px/1.35 'Noto Serif Bengali',serif!important}.cc small{display:block;margin:4px 0 8px;font:500 11px 'Cormorant Garamond',serif!important;letter-spacing:.2em;color:#c9a24b!important;text-transform:uppercase}
+.cc p{font-size:13.5px;line-height:1.7;color:#a9a698;margin:0}.cc .cp{margin:0 0 12px}.cc .cp img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
