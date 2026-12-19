@@ -182,8 +182,8 @@ for i, c in enumerate(chapters):
           "url": url, "description": c['tag'],
           "isPartOf": {"@type": "CreativeWorkSeries", "name": '%s · %s' % (v['bn'], v['en']), "url": BASE + v['page']},
           "author": {"@type": "Person", "name": "Al-Amin Khan Dipto", "alternateName": "AkD", "sameAs": [YT, IG]}}
-    head = '<!--akd:head-->' + ICONS + '<link rel="stylesheet" href="../assets/nexus.css"><style>html,body{overflow-x:clip}</style>' + extra + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script><!--/akd:head-->'
-    body = '<!--akd:body--><script src="../assets/data.js"></script><script src="../assets/chapter.js"></script>' + CF + '<!--/akd:body-->'
+    head = '<!--akd:head-->' + ICONS + '<link rel="stylesheet" href="../assets/nexus.css"><link rel="stylesheet" href="../assets/premium.css"><style>html,body{overflow-x:clip}</style>' + extra + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script><!--/akd:head-->'
+    body = '<!--akd:body--><script src="../assets/data.js"></script><script src="../assets/chapter.js"></script><script src="../assets/premium.js"></script>' + CF + '<!--/akd:body-->'
     t = t.replace('</head>', head + '</head>', 1).replace('</body>', body + '</body>', 1)
     write(p, t)
 
@@ -233,6 +233,15 @@ for _f in _g.glob(P('*.html')) + _g.glob(P('stories/*.html')):
     if 'assets/nx.js' not in _h: _h = _h.replace('</body>', '<script src="%sassets/nx.js"></script></body>' % _d, 1)
     write(_f, _h)
 
+# premium layer (search, video, cursor light): nx.css / nx.js-র পরে, সব root পেজে। অধ্যায়ে এটা akd:head/akd:body ব্লক বসায়।
+for _f in _g.glob(P('*.html')):
+    _n = _o.path.basename(_f)
+    if _n == '404.html' or _n.startswith('google'): continue
+    _h = open(_f, encoding='utf-8').read()
+    if 'assets/premium.css' not in _h: _h = _h.replace('</head>', '<link rel="stylesheet" href="assets/premium.css"></head>', 1)
+    if 'assets/premium.js' not in _h: _h = _h.replace('</body>', '<script src="assets/premium.js"></script></body>', 1)
+    write(_f, _h)
+
 import importlib.util as _iu0
 _s0=_iu0.spec_from_file_location("cimg",P("tools/images.py"));_m0=_iu0.module_from_spec(_s0);_s0.loader.exec_module(_m0);_m0.run()
 import importlib.util as _iu
@@ -247,9 +256,19 @@ _V = _D['volumes']
 _li = ''
 for _v in _V:
     _cs = [x for x in _C if x['vol'] == _v['id']]
-    _li += '<li class="vh"><a href="%s">Volume %s · %s</a></li>' % (_v['page'], _v['roman'], _v['bn'])
+    _li += '<h3><a href="%s">Volume %s · %s</a></h3><ol>' % (_v['page'], _v['roman'], _v['bn'])
     _li += ''.join('<li><a href="%s">%s</a></li>' % (x['url'], x['bn']) for x in _cs) if _cs else '<li>শীঘ্রই আসছে</li>'
+    _li += '</ol>'
 _hx = ''.join('<li><a href="%s"><i>%02d</i><span>%s</span><small>%s</small></a></li>' % (x['url'], k + 1, x['bn'], x['day']) for k, x in enumerate(_C[:5]))
+_c0 = _C[0] if _C else None
+_v0 = next((v for v in _V if _c0 and v['id'] == _c0['vol']), _V[-1] if _V else None)
+if _c0 and _v0:
+    _n0 = len([x for x in _C if x['vol'] == _v0['id']])
+    _t = re.sub(r'(<p class="cn" id="cn">).*?(</p>)', lambda m: m.group(1) + '<b>০১</b> / %s · %s' % (bn(_n0), html.escape(_c0['day'])) + m.group(2), _t, count=1, flags=re.S)
+    _t = re.sub(r'(<h2 class="ct" id="ct">).*?(</h2>)', lambda m: m.group(1) + html.escape(_c0['bn']) + m.group(2), _t, count=1, flags=re.S)
+    _t = re.sub(r'(<p class="ce" id="ce">).*?(</p>)', lambda m: m.group(1) + html.escape(_c0['en']) + m.group(2), _t, count=1, flags=re.S)
+    _t = re.sub(r'(<p class="cq" id="cq">).*?(</p>)', lambda m: m.group(1) + html.escape(_c0['tag']) + m.group(2), _t, count=1, flags=re.S)
+    _t = re.sub(r'(<p class="vt" id="vt">).*?(</p>)', lambda m: m.group(1) + html.escape(_v0.get('tag', '')) + m.group(2), _t, count=1, flags=re.S)
 _t = re.sub(r'<!--hl-->.*?<!--/hl-->', '<!--hl-->' + _li + '<!--/hl-->', _t, flags=re.S)
 _t = re.sub(r'<!--hx-->.*?<!--/hx-->', '<!--hx-->' + _hx + '<!--/hx-->', _t, flags=re.S)
 write(P('index.html'), _t)

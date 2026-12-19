@@ -19,8 +19,8 @@ def head(title, desc, url, img, pre, extra=''):
             '<title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">'
             '<meta property="og:type" content="website"><meta property="og:title" content="%s"><meta property="og:description" content="%s">'
             '<meta property="og:image" content="%s"><meta property="og:url" content="%s"><meta name="twitter:card" content="summary_large_image">'
-            '%s%s<link rel="stylesheet" href="%sassets/nexus.css"><link rel="stylesheet" href="%sassets/nx.css"></head><body>'
-            % (e(title), e(desc), url, e(title), e(desc), og, url, FONT, extra, pre, pre))
+            '%s%s<link rel="stylesheet" href="%sassets/nexus.css"><link rel="stylesheet" href="%sassets/nx.css"><link rel="stylesheet" href="%sassets/premium.css"></head><body>'
+            % (e(title), e(desc), url, e(title), e(desc), og, url, FONT, extra, pre, pre, pre))
 
 def ph(c, big=False):
     im = img_of(c['slug'])
@@ -74,7 +74,7 @@ def run():
                 '<nav class="chn" aria-label="পাশের চরিত্র">%s<a class="c" href="../characters.html">সব চরিত্র</a></nav></main></body></html>'
                 % (e(c['name']), ph(c, True), e(c['type']), e(TYPE_BN.get(c['type'], '')), e(c['name']), e(c['gid']), e(c['game']),
                    (' · ' + e(c['main'])) if c['main'] else '', rows, nav))
-        page = page.replace('</body>', '<script src="../assets/nx.js"></script></body>')
+        page = page.replace('</body>', '<script src="../assets/nx.js"></script><script src="../assets/premium.js"></script></body>')
         fn = os.path.join(R, 'characters', c['slug'] + '.html'); keep.add(fn)
         open(fn, 'w', encoding='utf-8').write(page)
     for f in os.listdir(os.path.join(R, 'characters')):
@@ -96,7 +96,7 @@ def run():
     lst += ('<script>(function(){var q=document.getElementById("q"),t="",cs=[].slice.call(document.querySelectorAll(".cc"));'
             'function f(){var v=q.value.trim().toLowerCase();cs.forEach(function(c){var ok=(!t||c.querySelector("small").textContent==t)&&(!v||c.textContent.toLowerCase().indexOf(v)>-1||c.closest("section").querySelector("h2").textContent.toLowerCase().indexOf(v)>-1);c.hidden=!ok});'
             '[].forEach.call(document.querySelectorAll(".cg"),function(s){s.hidden=!s.querySelector(".cc:not([hidden])")})}'
-            'q.oninput=f;document.getElementById("ch").onclick=function(e){var b=e.target.closest("button");if(!b)return;t=b.dataset.t;[].forEach.call(this.children,function(x){x.classList.toggle("on",x==b)});f()}})()</script><script src="assets/nx.js"></script></body></html>')
+            'q.oninput=f;document.getElementById("ch").onclick=function(e){var b=e.target.closest("button");if(!b)return;t=b.dataset.t;[].forEach.call(this.children,function(x){x.classList.toggle("on",x==b)});f()}})()</script><script src="assets/nx.js"></script><script src="assets/premium.js"></script></body></html>')
     open(os.path.join(R, 'characters.html'), 'w', encoding='utf-8').write(lst.replace('</body></html>', '', 1) if False else lst)
     # sitemap + llms
     sm = os.path.join(R, 'sitemap.xml')
