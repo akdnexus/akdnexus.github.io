@@ -76,6 +76,16 @@ def daynums(s):
     for a, b in re.findall(r'DAY\s*0*(\d+)|–\s*0*(\d+)', s):
         out.append(int(a or b))
     return out
+# Volume site.json-এ যোগ করতে ভুলে গেলেও site যেন না ভাঙে: অধ্যায়ের লেখা থেকে নিজে বানাই (_auto_vol)
+for _vid in sorted({c['vol'] for c in chapters} - {v['id'] for v in site['volumes']}):
+    _lab = ''
+    for _c in chapters:
+        if _c['vol'] == _vid:
+            _lab = class_text(read(P(_c['url'])), 'vol'); break
+    _en = (_lab.split('·', 1)[1].strip() if '·' in _lab else '').title()
+    site['volumes'].append({'id': _vid, 'roman': ROMAN[_vid] if _vid < len(ROMAN) else str(_vid), 'bn': _en or ('Volume %d' % _vid), 'en': _en,
+                            'tag': 'নতুন Volume-এর গল্প চলছে।', 'status': 'চলমান', '_auto_vol': True})
+    print('নোট: Volume %d site.json-এ ছিল না, নিজে বানানো হলো। assets/site.json-এ নাম-বর্ণনা ঠিক করে দিও।' % _vid)
 volumes = []
 for v in site['volumes']:
     cs = [c for c in chapters if c['vol'] == v['id']]
