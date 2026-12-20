@@ -59,3 +59,5 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .cc .no{display:block;font:700 11px 'Cormorant Garamond',serif;letter-spacing:.28em;color:#c9a24b;margin-bottom:12px}
 .cc b{font:800 18px/1.35 'Noto Serif Bengali',serif!important}.cc small{display:block;margin:4px 0 8px;font:500 11px 'Cormorant Garamond',serif!important;letter-spacing:.2em;color:#c9a24b!important;text-transform:uppercase}
 .cc p{font-size:13.5px;line-height:1.7;color:#a9a698;margin:0}.cc .cp{margin:0 0 12px}.cc .cp img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+
+html,body{overflow-x:clip}
