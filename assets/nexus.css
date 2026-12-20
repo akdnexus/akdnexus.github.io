@@ -1,0 +1,37 @@
+/* AkD Nexus · shared design layer. Loaded last on every page, so it can refine without rewriting any page. */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.55s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+::selection{background:#e8b95a;color:#070a12}
+html{scrollbar-width:thin;scrollbar-color:#e8b95a66 transparent;-webkit-text-size-adjust:100%}
+body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+:focus-visible{outline:2px solid var(--gd,var(--gold,#e8b95a));outline-offset:3px;border-radius:4px}
+a,button{-webkit-tap-highlight-color:transparent}
+.bar{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+
+/* Film grain: still instead of flickering, and off on phones (saves battery). */
+html[data-nx~=grain] body:after{animation:none}
+@media(max-width:700px){html[data-nx~=grain] body:after{display:none}}
+
+/* Home: one calm sequence (about 3.5s, was 7s+). Convergence rings stay, they are the identity. */
+html[data-nx~=home] .lb{transition-duration:1.4s;transition-delay:.25s}
+html[data-nx~=home] h1 span{animation-delay:calc(.9s + var(--i)*60ms)}
+html[data-nx~=home] .orn{animation:fi 1.4s .8s forwards}
+html[data-nx~=home] .eter{animation:fi 1.4s 2.1s forwards}
+html[data-nx~=home] .tg{animation:fi 1.4s 2.4s forwards}
+html[data-nx~=home] .fb{animation:fi 1.4s 2.7s forwards}
+html[data-nx~=home] .fn{animation:tight 2.2s 2.7s both}
+html[data-nx~=home] .vow{animation:fi 1.4s 3.2s forwards}
+html[data-nx~=home] .cta-row{animation:fi 1.4s 3.5s forwards}
+html[data-nx~=home] .cta{animation:none}
+html[data-nx~=home] .rg i{animation-duration:12s}
+html[data-nx~=home] .rg i:nth-child(2){animation-delay:-4s}
+html[data-nx~=home] .rg i:nth-child(3){animation-delay:-8s}
+html[data-nx~=home] .rg i:nth-child(n+4){display:none}
+
+/* Respect "reduce motion": everything lands in its final state at once. */
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+ ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}

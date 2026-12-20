@@ -1,0 +1,109 @@
+/* AkD Nexus · premium layer
+   Loaded after nx.css on every page. Everything here is additive:
+   Ctrl+K search, in-site video, cursor light, card polish, reader extras. */
+
+html.nxlock{overflow:hidden}
+
+/* ---------- Cursor light (desktop mouse only, never on story pages) ---------- */
+.nxsp{position:fixed;inset:0;z-index:40;pointer-events:none;opacity:0;transition:opacity .7s;
+ background:radial-gradient(440px circle at var(--mx,50%) var(--my,30%),rgba(230,196,119,.085),transparent 64%)}
+.nxsp.on{opacity:1}
+
+/* ---------- Command palette (Ctrl+K) ---------- */
+.nxp{position:fixed;inset:0;z-index:300;display:flex;justify-content:center;align-items:flex-start;padding:13vh 14px 14px;font-family:'Noto Serif Bengali',serif}
+.nxp[hidden]{display:none}
+.nxp-bd{position:absolute;inset:0;background:rgba(4,7,6,.74);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);animation:nxfade .22s ease-out}
+.nxp-box{position:relative;width:min(660px,100%);max-height:min(560px,76vh);display:flex;flex-direction:column;background:#0b1110;border:1px solid #c9a24b55;border-radius:10px;
+ box-shadow:0 40px 90px -24px #000,0 0 0 1px #000,0 0 60px -20px rgba(201,162,75,.35);overflow:hidden;animation:nxrise .26s cubic-bezier(.2,.8,.2,1)}
+@keyframes nxfade{from{opacity:0}}
+@keyframes nxrise{from{opacity:0;transform:translateY(-10px) scale(.985)}}
+.nxp-in{display:flex;align-items:center;gap:12px;padding:0 14px 0 18px;border-bottom:1px solid #c9a24b30}
+.nxp-in svg{flex:none;width:20px;height:20px;fill:none;stroke:#c9a24b;stroke-width:1.7;stroke-linecap:round}
+.nxp-in input{flex:1;min-width:0;height:60px;background:none;border:0;outline:0;color:#f3ecd9;font:500 18px 'Noto Serif Bengali',serif}
+.nxp-in input::placeholder{color:#8f8c80}
+.nxp-x{flex:none;font:600 11px 'Cormorant Garamond',serif;letter-spacing:.12em;color:#bdb9aa;background:none;border:1px solid #c9a24b44;border-radius:5px;padding:5px 9px;cursor:pointer}
+.nxp-x:hover{color:#e6c477;border-color:#c9a24b}
+.nxp-l{overflow-y:auto;padding:6px 8px 10px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c9a24b55 transparent}
+.nxp-g{padding:14px 12px 6px;font:600 13px 'Noto Serif Bengali',serif;color:#c9a24b}
+.nxp-o{display:grid;grid-template-columns:1fr;gap:1px;padding:9px 12px;border-radius:6px;border-left:2px solid transparent;color:#efe9d8;text-decoration:none}
+.nxp-o b{font:600 16px/1.45 'Noto Serif Bengali',serif;color:#f3ecd9}
+.nxp-o small{font:400 12.5px/1.5 'Noto Serif Bengali','Cormorant Garamond',serif;color:#9b988b}
+.nxp-o mark{background:none;color:#e6c477;text-decoration:underline;text-decoration-color:#c9a24b88;text-underline-offset:3px}
+.nxp-o[aria-selected=true]{background:rgba(201,162,75,.12);border-left-color:#e6c477}
+.nxp-e{padding:28px 14px 30px;text-align:center;color:#a9a698;font-size:14.5px;line-height:1.8}
+.nxp-ft{display:flex;gap:18px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid #c9a24b26;background:#090d0c;font:400 12px 'Noto Serif Bengali',serif;color:#8f8c80}
+.nxp-ft kbd{font:600 11px 'Cormorant Garamond',serif;color:#cfc9b7;border:1px solid #c9a24b44;border-radius:4px;padding:1px 6px;margin-right:4px}
+@media(max-width:700px){.nxp{padding:0}.nxp-box{width:100%;max-height:100svh;height:100svh;border-radius:0;border-width:0}.nxp-ft{display:none}.nxp-in input{height:64px}}
+
+/* ---------- In-site video ---------- */
+.nxv{position:fixed;inset:0;z-index:310;display:flex;align-items:center;justify-content:center;padding:18px}
+.nxv[hidden]{display:none}
+.nxv-bd{position:absolute;inset:0;background:rgba(3,5,5,.92);animation:nxfade .25s ease-out}
+.nxv-box{position:relative;width:min(1040px,100%);animation:nxrise .3s cubic-bezier(.2,.8,.2,1)}
+.nxv-fr{position:relative;aspect-ratio:16/9;background:#000;border:1px solid #c9a24b66;box-shadow:0 30px 100px -20px #000,0 0 70px -22px rgba(201,162,75,.5)}
+.nxv-fr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.nxv-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;font:400 14px 'Noto Serif Bengali',serif}
+.nxv-bar a{color:#cfc9b7;text-decoration:none;border-bottom:1px solid #c9a24b55}
+.nxv-bar a:hover{color:#e6c477}
+.nxv-c{font:600 14px 'Noto Serif Bengali',serif;color:#16110a;background:#c9a24b;border:0;border-radius:99px;padding:9px 20px;cursor:pointer}
+.nxv-c:hover{background:#e6c477}
+
+/* ---------- Gold light on the character files ---------- */
+.dz,.cc{isolation:isolate}
+.dz:after,.cc:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+ background:linear-gradient(105deg,transparent 36%,rgba(230,196,119,.17) 50%,transparent 64%);transform:translateX(-125%);transition:transform .95s cubic-bezier(.2,.7,.2,1)}
+.dz:hover:after,.cc:hover:after{transform:translateX(125%)}
+.dz:hover,.cc:hover{box-shadow:0 18px 44px -14px #000,0 0 36px -16px rgba(201,162,75,.55)}
+
+/* ledger grid behind the files, fades out at the edges */
+#files,.chp{position:relative}
+#files:before,.chp:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background-image:linear-gradient(rgba(201,162,75,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(201,162,75,.05) 1px,transparent 1px);background-size:46px 46px;
+ -webkit-mask-image:radial-gradient(ellipse 70% 62% at 50% 38%,#000,transparent 100%);mask-image:radial-gradient(ellipse 70% 62% at 50% 38%,#000,transparent 100%)}
+.chp:before{inset:0 -40px}
+
+/* ---------- Buttons ---------- */
+.btn.f{background:linear-gradient(180deg,#e0b95e,#c9a24b);box-shadow:inset 0 1px 0 rgba(255,244,205,.5),0 12px 30px -14px rgba(201,162,75,.8)}
+.btn.f:hover{background:linear-gradient(180deg,#f0d28a,#e6c477);box-shadow:inset 0 1px 0 rgba(255,244,205,.6),0 16px 36px -12px rgba(230,196,119,.85)}
+
+/* ---------- Home details ---------- */
+.vt{font:italic 500 clamp(18px,2.4vw,22px)/1.6 'Cormorant Garamond','Noto Serif Bengali',serif;color:#e6c477;margin:10px 0 0;max-width:34ch}
+.vt:empty{display:none}
+.all .alo{columns:1;margin:14px 0 0;padding:0;list-style:none;color:#a9a698;font-size:15px}
+.all .alo h3{font:600 15.5px/1.5 'Noto Serif Bengali',serif;margin:18px 0 6px}
+.all .alo h3 a{color:#e6c477}
+.all .alo ol{columns:2 280px;margin:0 0 6px 22px;padding:0}
+.all .alo li{break-inside:avoid;padding:1px 0}
+
+/* ---------- Reader extras (story pages) ---------- */
+/* Story pages: the site header used to sit on top of the reader controls. Keep them clear of it. */
+.st .ctl,.st .sn{top:calc(64px + env(safe-area-inset-top,0px))}
+.st .sn{padding-top:.2rem}
+
+.rt{margin:.9rem 0 0;font-size:.8rem;letter-spacing:.1em;color:var(--mute,#8d887c);opacity:0;animation:fi 2s 2.7s forwards}
+.cv .rt{position:relative}
+#nxo{min-width:2.1rem}
+html.nxo{--bg:#000}
+html.nxo body{background:#000}
+html.nxo body:before{opacity:.07}
+html.nxo body:after{background:linear-gradient(#000 40%,#0000)}
+html.nxo .ctl button{background:#000}
+html.nxo .akdbar{background:rgba(0,0,0,.94)!important}
+html.nxo #amb{opacity:.55}
+
+.nxc{display:block;max-width:27rem;margin:2.6rem auto 0;padding:1.5rem 1.6rem 1.4rem;text-align:center;text-decoration:none;color:var(--ink,#ece6d8);
+ border:1px solid rgba(232,185,90,.4);border-radius:.9rem;background:linear-gradient(160deg,rgba(232,185,90,.1),rgba(9,9,12,.25));
+ transition:border-color .45s,transform .45s,box-shadow .45s}
+.nxc:hover,.nxc:focus-visible{border-color:var(--gold,#e8b95a);transform:translateY(-3px);box-shadow:0 18px 40px -22px var(--gold,#e8b95a)}
+.nxc small{display:block;font-size:.76rem;letter-spacing:.12em;color:var(--gold,#e8b95a);margin-bottom:.7rem}
+.nxc strong{display:block;font-weight:600;font-size:1.35rem;line-height:1.5}
+.nxc em{display:block;font:italic 500 1.15rem 'Cormorant Garamond',Georgia,serif;color:var(--mute,#8d887c);margin-top:.15rem}
+.nxc span{display:block;margin-top:.9rem;font-size:.9rem;line-height:1.8;color:var(--ink,#ece6d8);opacity:.85}
+.nv.hc a.nx{display:none}
+
+@media(prefers-reduced-motion:reduce){
+ .nxp-bd,.nxp-box,.nxv-bd,.nxv-box{animation:none}
+ .dz:after,.cc:after{display:none}
+ .rt{opacity:1;animation:none}
+ .nxc{transition:none}
+}

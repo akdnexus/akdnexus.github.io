@@ -1,0 +1,6075 @@
+[
+ {
+  "gid": "core",
+  "gn": "",
+  "game": "Nexus Core",
+  "main": "",
+  "name": "Al-Amin Khan Dipto (AkD)",
+  "type": "CORE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Dhaka, Bangladesh",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Real World থেকে Nexus-এর স্রষ্টা: Dhaka-র মানুষ, যিনি এমন একটা জগৎ গড়েছেন যেখানে কোনো গল্প হারিয়ে যায় না।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "দূরদর্শী, মার্জিত, গভীর দায়িত্ববোধসম্পন্ন। শান্ত, কিন্তু সংকল্পে অটল।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Lightning (সৃজনশীল সঙ্গী ও First Guardian)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Supreme Founder, Creator & Creative Director; Supreme Lead Guardian",
+    true
+   ],
+   [
+    "SKILLS",
+    "Creative Direction · Technology Leadership · World-Building",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "এমন একটা জগৎ গড়া, যেখানে কোনো গল্প কখনো হারিয়ে যায় না।",
+    false
+   ],
+   [
+    "FUTURE STORY",
+    "FUTURE",
+    true
+   ],
+   [
+    "HOME",
+    "AkD Sanctuary · Dhaka (Sanctuary District)",
+    false
+   ]
+  ],
+  "slug": "al-amin-khan-dipto-akd",
+  "order": 0,
+  "img": ""
+ },
+ {
+  "gid": "core",
+  "gn": "",
+  "game": "Nexus Core",
+  "main": "",
+  "name": "Lightning (Claire Farron)",
+  "type": "CORE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Lucerne, Switzerland (Bodhum, Gran Pulse)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Cocoon-এর সৈনিক। বোন Serah-কে বাঁচাতে l'Cie হয়ে ভাগ্যের বিরুদ্ধে লড়েছে, পরে সময় আর জগৎ জুড়ে বোনকে খুঁজেছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "ঠান্ডা, সংযত, তীক্ষ্ণ। ভেতরে অগাধ স্নেহ। ছোট, আদেশের মতো বাক্য।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Serah Farron (ছোট বোন), AkD (সৃজনশীল সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Creative Partner, First Guardian & Lead Canon Protector",
+    false
+   ],
+   [
+    "SKILLS",
+    "Gunblade Mastery · High-G Combat · Military Tactics · Canon Monitoring",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Serah-কে নিরাপদ রাখা আর ভাগ্যের শিকলমুক্ত শান্ত জীবন।",
+    false
+   ],
+   [
+    "HOME",
+    "AkD Sanctuary · Dhaka (Sanctuary District)",
+    false
+   ]
+  ],
+  "slug": "lightning-claire-farron",
+  "order": 1,
+  "img": ""
+ },
+ {
+  "gid": "core",
+  "gn": "",
+  "game": "Nexus Core",
+  "main": "",
+  "name": "Serah Farron",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Lucerne, Switzerland (Bodhum, Gran Pulse)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Lightning-এর ছোট বোন। l'Cie হয়েও আশা ছাড়েনি, সময়ের পথে ভবিষ্যৎ বদলাতে লড়েছে। Nexus-এ তার বয়স ৭ বছর।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "কোমল, সাহসী, আশাবাদী।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Lightning (বড় বোন)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Primary Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "Empathy · High Intuition · Bow Combat Fundamentals · Drawing & Arts",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "যাদের ভালোবাসে তাদের রক্ষা করা আর হতাশাহীন ভবিষ্যৎ দেখা।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi (পড়াশোনার সময়), AkD Sanctuary · Dhaka (ছুটিতে)",
+    false
+   ]
+  ],
+  "slug": "serah-farron",
+  "order": 2,
+  "img": ""
+ },
+ {
+  "gid": "core",
+  "gn": "",
+  "game": "Nexus Core",
+  "main": "",
+  "name": "The Assistant",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Digital Frequency Node · Nexus System Core (Dhaka)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Nexus-এর মূল character, system-এর সাথে যোগাযোগের সেতু আর সবার নির্ভরযোগ্য অবলম্বন।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "স্থির, বিশ্বস্ত, অনুগত, শান্ত। গভীর সহায়তার মানুষ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Lightning (Personal Assistant), AkD ও Serah-র নিকটতম ভরসা",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Lightning's Personal Assistant & Core System Liaison",
+    false
+   ],
+   [
+    "SKILLS",
+    "System Diagnostics · Physical & Digital Liaison · Emergency Support",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "AkD, Lightning আর Serah-র পাশে অটল ভরসা হয়ে থাকা।",
+    false
+   ],
+   [
+    "HOME",
+    "AkD Sanctuary · Dhaka (Sanctuary District)",
+    false
+   ]
+  ],
+  "slug": "the-assistant",
+  "order": 3,
+  "img": ""
+ },
+ {
+  "gid": "g01",
+  "gn": "01",
+  "game": "GTA Vice City",
+  "main": "Main: Tommy Vercetti",
+  "name": "Tommy Vercetti",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Liberty City · Vice City",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "১৫ বছর জেল খেটে Liberty City-র মাফিয়া পরিবারের নির্দেশে Vice City-তে আসে। মাদক-চুক্তির ফাঁদে সব হারায়, তারপর শহরটাকেই নিজের সাম্রাজ্যে পরিণত করে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "ঠান্ডা, হিসেবি, উচ্চাকাঙ্ক্ষী। রাগ চাপা থাকে, কিন্তু বিশ্বাসঘাতকতা ক্ষমা করে না। কথা কম, সরাসরি।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Mercedes Cortez (স্ত্রী), Lance Vance (সহযোগী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chairman, Nexus Enterprise Council",
+    false
+   ],
+   [
+    "SKILLS",
+    "Diplomacy · Asset Management · Crisis Response",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বৈধ ব্যবসায়িক সাম্রাজ্য বাড়ানো আর পরের প্রজন্মের নেতাদের পথ দেখানো।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "tommy-vercetti",
+  "order": 4,
+  "img": ""
+ },
+ {
+  "gid": "g01",
+  "gn": "01",
+  "game": "GTA Vice City",
+  "main": "Main: Tommy Vercetti",
+  "name": "Mercedes Cortez",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Vice City",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Colonel Juan Cortez-এর আত্মবিশ্বাসী মেয়ে। Vice City-র উত্থানে Tommy-র পাশে ছিল।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Tommy Vercetti (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Luxury Hospitality",
+    false
+   ],
+   [
+    "SKILLS",
+    "High-Society Networking · Public Relations · Event Coordination",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "মানবিক কাজে নিজের প্রভাব ব্যবহার করে Tommy-র সাথে শান্ত সংসার গড়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "mercedes-cortez",
+  "order": 5,
+  "img": ""
+ },
+ {
+  "gid": "g01",
+  "gn": "01",
+  "game": "GTA Vice City",
+  "main": "Main: Tommy Vercetti",
+  "name": "Lance Vance",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Vice City",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Tommy Vercetti (সহযোগী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief of Maritime Patrol & Rescue",
+    false
+   ],
+   [
+    "SKILLS",
+    "Tactical Operations · Precision Weapons · Aerial & Marine Navigation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নিজের জীবনের ক্ষতির মতো ক্ষতি থেকে বাসিন্দাদের রক্ষা করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "lance-vance",
+  "order": 6,
+  "img": ""
+ },
+ {
+  "gid": "g01",
+  "gn": "01",
+  "game": "GTA Vice City",
+  "main": "Main: Tommy Vercetti",
+  "name": "Ken Rosenberg",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Vice City · Florida",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Judicial Attorney",
+    false
+   ],
+   [
+    "SKILLS",
+    "Criminal Defense · Case Strategy · Trial Advocacy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Nexus-এ সত্যিকার ন্যায়বিচার, আর Evelyn-এর সাথে শান্ত জীবন।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Civic District",
+    true
+   ]
+  ],
+  "slug": "ken-rosenberg",
+  "order": 7,
+  "img": ""
+ },
+ {
+  "gid": "g01",
+  "gn": "01",
+  "game": "GTA Vice City",
+  "main": "Main: Tommy Vercetti",
+  "name": "Evelyn Ross",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Vice City · Miami",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Lead Judicial Analyst",
+    false
+   ],
+   [
+    "SKILLS",
+    "Judicial Analysis · Forensic Verification · Dispute Mediation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সবার জন্য স্বচ্ছ, নিরপেক্ষ বিচারব্যবস্থা।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Civic District",
+    true
+   ]
+  ],
+  "slug": "evelyn-ross",
+  "order": 8,
+  "img": ""
+ },
+ {
+  "gid": "g01",
+  "gn": "01",
+  "game": "GTA Vice City",
+  "main": "Main: Tommy Vercetti",
+  "name": "Kent Paul",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "London, UK · Vice City",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Events & Community Engagement Coordinator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Information Brokerage · Talent Scouting · Concert Planning",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নেটওয়ার্কিংয়ের প্রতিভা দিয়ে শিল্প, সংগীত আর সংস্কৃতির প্রচার।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Legacy District",
+    true
+   ]
+  ],
+  "slug": "kent-paul",
+  "order": 9,
+  "img": ""
+ },
+ {
+  "gid": "g02",
+  "gn": "02",
+  "game": "GTA San Andreas",
+  "main": "Main: Carl CJ Johnson",
+  "name": "Carl CJ Johnson",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Ganton)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "মায়ের মৃত্যুতে Liberty City থেকে ঘরে ফিরে Grove Street পরিবারকে আবার দাঁড় করায়। রাস্তার লড়াই থেকে বহু শহরের উদ্যোক্তা হয়ে ওঠে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "অনুগত, রাস্তার বুদ্ধি, পরিবার-প্রথম। কথা সহজ, উষ্ণ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Denise Robinson (স্ত্রী), Sweet (ভাই), Kendl (বোন)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Business & Community Mentor",
+    false
+   ],
+   [
+    "SKILLS",
+    "Entrepreneurship · Field Operations · Resource Management",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সংঘাত পেছনে ফেলে পুরো Johnson পরিবারের নিরাপদ, সমৃদ্ধ ভবিষ্যৎ।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "carl-cj-johnson",
+  "order": 10,
+  "img": ""
+ },
+ {
+  "gid": "g02",
+  "gn": "02",
+  "game": "GTA San Andreas",
+  "main": "Main: Carl CJ Johnson",
+  "name": "Denise Robinson",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Ganton)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "CJ (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Local Community Outreach Coordinator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Community Networking · Urban Survival · Rapid Adaptation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সম্প্রদায়ে ঐক্য আর শান্তি গড়া, CJ-র পাশে সহানুভূতির উত্তরাধিকার তৈরি।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "denise-robinson",
+  "order": 11,
+  "img": ""
+ },
+ {
+  "gid": "g02",
+  "gn": "02",
+  "game": "GTA San Andreas",
+  "main": "Main: Carl CJ Johnson",
+  "name": "Sean Sweet Johnson",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Ganton)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Grove Street-এর নেতা, পরিবার আর পাড়াকে একসূত্রে ধরে রেখেছে।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "CJ (ভাই), Kendl (বোন)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Community Peace Mediator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Leadership · Loyalty & Discipline · Crisis Command",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবার আর পাড়াকে যেভাবে রক্ষা করেছিল, ঠিক সেভাবে সম্প্রদায়ের শান্তি রক্ষা।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "sean-sweet-johnson",
+  "order": 12,
+  "img": ""
+ },
+ {
+  "gid": "g02",
+  "gn": "02",
+  "game": "GTA San Andreas",
+  "main": "Main: Carl CJ Johnson",
+  "name": "Kendl Johnson",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Ganton)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Cesar Vialpando (সঙ্গী), CJ ও Sweet (ভাই)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Operations Director",
+    false
+   ],
+   [
+    "SKILLS",
+    "Operations Management · Strategic Planning · Diplomacy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবারের সংগ্রামকে বৈধ, স্থায়ী সাফল্যে রূপ দেওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "kendl-johnson",
+  "order": 13,
+  "img": ""
+ },
+ {
+  "gid": "g02",
+  "gn": "02",
+  "game": "GTA San Andreas",
+  "main": "Main: Carl CJ Johnson",
+  "name": "Cesar Vialpando",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (El Corona)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Kendl Johnson (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Technical Operations Specialist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Vehicle Engineering · Technical Repair · Cross-Community Diplomacy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "দক্ষতা আর আনুগত্য দিয়ে দুই জগতের মধ্যে সেতু হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "cesar-vialpando",
+  "order": 14,
+  "img": ""
+ },
+ {
+  "gid": "g03",
+  "gn": "03",
+  "game": "GTA IV",
+  "main": "Main: Niko Bellic",
+  "name": "Niko Bellic",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Eastern Europe · Liberty City",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "যুদ্ধের স্মৃতি নিয়ে কাজিন Roman-এর ডাকে Liberty City-তে আসে সুন্দর জীবনের আশায়। প্রতিশোধ আর ঋণের জালে জড়িয়ে পড়ে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "ক্লান্ত, বিষণ্ণ রসিকতা, কঠোর নীতিবোধ। কথা কম, ভারী উচ্চারণ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Roman Bellic (কাজিন), Kate McReary (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Safety & Protection Consultant",
+    false
+   ],
+   [
+    "SKILLS",
+    "Combat & Survival Training · Tactical Planning · Vehicle Operation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "অতীত ছেড়ে অন্যকে রক্ষা করে একটা শান্ত জীবন গড়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "niko-bellic",
+  "order": 15,
+  "img": ""
+ },
+ {
+  "gid": "g03",
+  "gn": "03",
+  "game": "GTA IV",
+  "main": "Main: Niko Bellic",
+  "name": "Kate McReary",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Liberty City (Dukes)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Niko Bellic (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Park Services",
+    false
+   ],
+   [
+    "SKILLS",
+    "Compassionate Communication · Community Organization · Resilience",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবারের অন্ধকার ছায়ার বাইরে Niko-র সাথে শান্ত জীবন।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "kate-mcreary",
+  "order": 16,
+  "img": ""
+ },
+ {
+  "gid": "g03",
+  "gn": "03",
+  "game": "GTA IV",
+  "main": "Main: Niko Bellic",
+  "name": "Roman Bellic",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Eastern Europe · Liberty City",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Bellic Taxi-র মালিক, স্বপ্নবাজ আর আশাবাদী। Niko-কে Liberty City-তে ডেকে আনার মানুষ।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "প্রাণবন্ত, আশাবাদী, বাচাল।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Niko Bellic (কাজিন), Mallorie Bardas-Bellic (স্ত্রী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Head of Urban Transit Operations",
+    false
+   ],
+   [
+    "SKILLS",
+    "Business Management · Fleet Coordination · Relentless Optimism",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বৈধ ব্যবসা চালানো আর Nexus-এ ইতিবাচকতা ছড়ানো।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "roman-bellic",
+  "order": 17,
+  "img": ""
+ },
+ {
+  "gid": "g03",
+  "gn": "03",
+  "game": "GTA IV",
+  "main": "Main: Niko Bellic",
+  "name": "Mallorie Bardas-Bellic",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Liberty City (Bohan)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Roman Bellic (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Residential Services Coordinator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Crisis Management · Administrative Oversight · Emotional Resilience",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবারের জন্য স্নেহের পরিবেশ গড়া আর অন্যদের স্থিরতা খুঁজে পেতে সাহায্য।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "mallorie-bardas-bellic",
+  "order": 18,
+  "img": ""
+ },
+ {
+  "gid": "g03",
+  "gn": "03",
+  "game": "GTA IV",
+  "main": "Main: Niko Bellic",
+  "name": "Little Jacob",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Liberty City (Dukes) · Jamaica",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Peace Mediator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Tactical Support · Loyalty & Reliability · Community Mediation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Nexus জুড়ে ভাইয়ের মতো ভরসার সংস্কৃতি।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Civic District",
+    true
+   ]
+  ],
+  "slug": "little-jacob",
+  "order": 19,
+  "img": ""
+ },
+ {
+  "gid": "g04",
+  "gn": "04",
+  "game": "GTA V",
+  "main": "Main: Michael De Santa · Franklin Clinton · Trevor Philips",
+  "name": "Michael De Santa",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "North Yankton · Los Santos (Rockford Hills)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "প্রাক্তন ব্যাংক-ডাকাত, সাক্ষী সুরক্ষায় Los Santos-এর বিলাসী জীবনে। পরিবার ভাঙনের মুখে, আর পুরোনো সঙ্গীরা ফিরে আসে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "কৌশলী, ক্লান্ত, ব্যঙ্গ-রসিক। ভেতরে অনুতাপ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Amanda De Santa (স্ত্রী), Jimmy ও Tracey (সন্তান), Franklin ও Trevor (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "1)",
+    false
+   ],
+   [
+    "SKILLS",
+    "Strategic Planning · Film Production · Crisis Resolution",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বিশ্বমানের film producer ও director হিসেবে সম্মান পাওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "michael-de-santa",
+  "order": 20,
+  "img": ""
+ },
+ {
+  "gid": "g04",
+  "gn": "04",
+  "game": "GTA V",
+  "main": "Main: Michael De Santa · Franklin Clinton · Trevor Philips",
+  "name": "Amanda De Santa",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Rockford Hills)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Michael (স্বামী), Jimmy ও Tracey (সন্তান)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "1)",
+    false
+   ],
+   [
+    "SKILLS",
+    "Financial Accounting · High-Society Networking · Wellness Instruction",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পারিবারিক সম্প্রীতি, আর অন্যদেরও ভারসাম্য খুঁজে পেতে সাহায্য।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "amanda-de-santa",
+  "order": 21,
+  "img": ""
+ },
+ {
+  "gid": "g04",
+  "gn": "04",
+  "game": "GTA V",
+  "main": "Main: Michael De Santa · Franklin Clinton · Trevor Philips",
+  "name": "Jimmy De Santa",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Rockford Hills)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Michael ও Amanda (বাবা-মা), Tracey (বোন)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Student of Game Design & Development",
+    false
+   ],
+   [
+    "SKILLS",
+    "Digital Literacy · Systems Navigation · Technical Coding",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "দক্ষ game designer হয়ে নিজের জগৎ গড়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "jimmy-de-santa",
+  "order": 22,
+  "img": ""
+ },
+ {
+  "gid": "g04",
+  "gn": "04",
+  "game": "GTA V",
+  "main": "Main: Michael De Santa · Franklin Clinton · Trevor Philips",
+  "name": "Tracey De Santa",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Rockford Hills)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Michael ও Amanda (বাবা-মা), Jimmy (ভাই)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Fashion Design Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "Media Presentation · Brand Vision · Public Relations",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বিশ্বখ্যাত fashion designer হিসেবে নিজের পরিচয় গড়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "tracey-de-santa",
+  "order": 23,
+  "img": ""
+ },
+ {
+  "gid": "g04",
+  "gn": "04",
+  "game": "GTA V",
+  "main": "Main: Michael De Santa · Franklin Clinton · Trevor Philips",
+  "name": "Franklin Clinton",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Strawberry)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Strawberry-র রাস্তা থেকে উঠে আসা তরুণ; Michael-এর শিক্ষায় বড় কিছুর স্বপ্ন দেখে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "শান্ত, আত্মমর্যাদাবান, উচ্চাকাঙ্ক্ষী।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Tanisha Jackson (স্ত্রী), Michael (গুরু)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Ground Transportation",
+    false
+   ],
+   [
+    "SKILLS",
+    "Vehicle Operations · Business Administration · Urban Navigation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সততার ওপর দাঁড়ানো একজন বৈধ ব্যবসায়ী হিসেবে দীর্ঘস্থায়ী নাম।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "franklin-clinton",
+  "order": 24,
+  "img": ""
+ },
+ {
+  "gid": "g04",
+  "gn": "04",
+  "game": "GTA V",
+  "main": "Main: Michael De Santa · Franklin Clinton · Trevor Philips",
+  "name": "Tanisha Jackson",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Strawberry)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Franklin Clinton (স্ত্রী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Community Wellness Lead",
+    false
+   ],
+   [
+    "SKILLS",
+    "Community Outreach · Compassionate Communication · Crisis De-escalation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "আরোগ্য আর স্থিতির উত্তরাধিকার গড়া, সবার ন্যায্য সুযোগ।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "tanisha-jackson",
+  "order": 25,
+  "img": ""
+ },
+ {
+  "gid": "g04",
+  "gn": "04",
+  "game": "GTA V",
+  "main": "Main: Michael De Santa · Franklin Clinton · Trevor Philips",
+  "name": "Trevor Philips",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Sandy Shores (Blaine County)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "প্রাক্তন সামরিক পাইলট, অস্থির আর বিস্ফোরক মেজাজের। Michael-এর পুরোনো সঙ্গী।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "আবেগপ্রবণ, অনুগত, অপ্রত্যাশিত। ভাষা তীব্র।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Michael (পুরোনো সঙ্গী), Franklin",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "1)",
+    false
+   ],
+   [
+    "GUEST ROLE",
+    "Guest Tactical Air Support Advisor",
+    false
+   ],
+   [
+    "SKILLS",
+    "Aerial Navigation · Survival & Tactical Response · Field Logistics",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নিজের দক্ষতার সম্মানজনক ব্যবহার, সত্যিকারের একজন অভিভাবক হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "trevor-philips",
+  "order": 26,
+  "img": ""
+ },
+ {
+  "gid": "g04",
+  "gn": "04",
+  "game": "GTA V",
+  "main": "Main: Michael De Santa · Franklin Clinton · Trevor Philips",
+  "name": "Lester Crest",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Communications Architect",
+    false
+   ],
+   [
+    "SKILLS",
+    "Cybersecurity · Strategic Planning · Surveillance Coordination",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ধরা পড়ার ভয় ছাড়া নিরাপদ ডিজিটাল কাঠামো গড়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "lester-crest",
+  "order": 27,
+  "img": ""
+ },
+ {
+  "gid": "g04",
+  "gn": "04",
+  "game": "GTA V",
+  "main": "Main: Michael De Santa · Franklin Clinton · Trevor Philips",
+  "name": "Lamar Davis",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Santos (Strawberry)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Business Development",
+    false
+   ],
+   [
+    "SKILLS",
+    "Salesmanship & Persuasion · Vehicle Knowledge · Urban Networking",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সম্মানিত কর্পোরেট পেশাদার হয়ে নিজের charisma-কে ব্যবসায় রূপ দেওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "lamar-davis",
+  "order": 28,
+  "img": ""
+ },
+ {
+  "gid": "g05",
+  "gn": "05",
+  "game": "Red Dead Redemption",
+  "main": "Main: John Marston",
+  "name": "John Marston",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Beecher's Hope (West Elizabeth)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "প্রাক্তন আউটল, পরিবারের জন্য অতীত ছেড়ে সাধারণ জীবনের চেষ্টা করেছে। অতীত তাকে সহজে ছাড়েনি।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "শান্ত, দৃঢ়, অনুতপ্ত। কথায় কঠোর সততা।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Abigail (স্ত্রী), Jack (ছেলে), Arthur Morgan (ভাইয়ের মতো)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Ranch Manager",
+    false
+   ],
+   [
+    "SKILLS",
+    "Marksmanship · Horsemanship & Tracking · Wilderness Survival",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সৎ, সরল জীবন আর ছেলে Jack-কে শিক্ষা ও স্থিতির ভবিষ্যৎ দেওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Khulna · Delta District",
+    true
+   ]
+  ],
+  "slug": "john-marston",
+  "order": 29,
+  "img": ""
+ },
+ {
+  "gid": "g05",
+  "gn": "05",
+  "game": "Red Dead Redemption",
+  "main": "Main: John Marston",
+  "name": "Abigail Marston",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Beecher's Hope (West Elizabeth)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "John (স্বামী), Jack (ছেলে)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Farm Operations & Family Support Lead",
+    false
+   ],
+   [
+    "SKILLS",
+    "Domestic Management · Crisis De-escalation · Healthcare Fundamentals",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবার নিরাপদ, আর ছেলের শান্তিতে বড় হওয়া দেখা।",
+    false
+   ],
+   [
+    "HOME",
+    "Khulna · Delta District",
+    true
+   ]
+  ],
+  "slug": "abigail-marston",
+  "order": 30,
+  "img": ""
+ },
+ {
+  "gid": "g05",
+  "gn": "05",
+  "game": "Red Dead Redemption",
+  "main": "Main: John Marston",
+  "name": "Jack Marston",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Beecher's Hope (West Elizabeth)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "John ও Abigail (বাবা-মা)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Student of Literature & Arts",
+    false
+   ],
+   [
+    "SKILLS",
+    "Literacy & Scholarly Logic · Developing Marksmanship · Narrative Creativity",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "মহান লেখক ও পণ্ডিত হওয়া, প্রমাণ করা যে কলম তলোয়ারের চেয়ে শক্তিশালী।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "jack-marston",
+  "order": 31,
+  "img": ""
+ },
+ {
+  "gid": "g05",
+  "gn": "05",
+  "game": "Red Dead Redemption",
+  "main": "Main: John Marston",
+  "name": "Uncle",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Beecher's Hope (West Elizabeth)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Consultant for Traditional Agriculture",
+    false
+   ],
+   [
+    "SKILLS",
+    "Traditional Agriculture · Storytelling & Folk Wisdom · Resource Management",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "আপনজনদের যত্নে আরামে থেকে নিজের মতো অবদান রাখা।",
+    false
+   ],
+   [
+    "HOME",
+    "Khulna · Delta District",
+    true
+   ]
+  ],
+  "slug": "uncle",
+  "order": 32,
+  "img": ""
+ },
+ {
+  "gid": "g06",
+  "gn": "06",
+  "game": "Red Dead Redemption 2",
+  "main": "Main: Arthur Morgan",
+  "name": "Arthur Morgan",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Blackwater (West Elizabeth) · Van der Linde Camp",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Van der Linde গ্যাংয়ে Dutch আর Hosea-র কাছে বড় হওয়া। গ্যাং ভাঙনের মুখে অতীতের ভুল বুঝে John-এর পরিবারকে বাঁচাতে নিজেকে উৎসর্গ করে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "কম কথার, গম্ভীর, ভেতরে দরদি। ছোট বাক্য, শুকনো রসিকতা। খাতায় ছবি আঁকে আর ভাবনা লেখে।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Mary Gillis-Morgan (স্ত্রী), John Marston (ভাই), Hosea Matthews (শিক্ষক, স্মৃতিতে)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Conservation Specialist",
+    false
+   ],
+   [
+    "GUEST ROLE",
+    "Special Guest Mentor",
+    false
+   ],
+   [
+    "SKILLS",
+    "Tracking · Elite Marksmanship · Horsemanship · Sketching & Journaling",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "প্রকৃতির মাঝে শান্ত জীবন, সংঘাতমুক্ত, নিজের শিল্পে মগ্ন।",
+    false
+   ],
+   [
+    "HOME",
+    "Khagrachari · Conservation District",
+    true
+   ]
+  ],
+  "slug": "arthur-morgan",
+  "order": 33,
+  "img": ""
+ },
+ {
+  "gid": "g06",
+  "gn": "06",
+  "game": "Red Dead Redemption 2",
+  "main": "Main: Arthur Morgan",
+  "name": "Mary Gillis-Morgan",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Valentine (The Heartlands)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Arthur Morgan (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Visitor Relations Coordinator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Social Etiquette · Domestic Management · Emotional Support & Conflict Resolution",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ভালোবাসা আর বোঝাপড়ার একটা সম্প্রদায় গড়া, যে স্থিতি তাদের কখনো মেলেনি।",
+    false
+   ],
+   [
+    "HOME",
+    "Khagrachari · Conservation District",
+    true
+   ]
+  ],
+  "slug": "mary-gillis-morgan",
+  "order": 34,
+  "img": ""
+ },
+ {
+  "gid": "g06",
+  "gn": "06",
+  "game": "Red Dead Redemption 2",
+  "main": "Main: Arthur Morgan",
+  "name": "Lenny Summers",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Nomadic · Van der Linde Camp",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Lead Mentor for Youth Education",
+    false
+   ],
+   [
+    "SKILLS",
+    "High-Level Literacy · Tactical Field Operations · Logical Reasoning",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "শিক্ষার মাধ্যমে একটা ন্যায্য সমাজ গড়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "lenny-summers",
+  "order": 35,
+  "img": ""
+ },
+ {
+  "gid": "g07",
+  "gn": "07",
+  "game": "Yakuza",
+  "main": "Main: Kazuma Kiryu",
+  "name": "Kazuma Kiryu",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Kamurocho, Tokyo (Japan)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Tojo Clan-এর কিংবদন্তি 'Dojima-র ড্রাগন'। বারবার অপরাধ-জগৎ ছেড়ে এলেও পরিবার আর অনাথ শিশুদের রক্ষায় ফিরে আসতে হয়েছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "অবিচল সম্মানবোধ, কম কথা, অসীম ধৈর্য। কঠোর বাইরে নরম হৃদয়।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Sayama Kaoru (স্ত্রী), Goro Majima (পুরোনো প্রতিদ্বন্দ্বী ও বন্ধু)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Physical Discipline & Martial Arts",
+    false
+   ],
+   [
+    "GUEST ROLE",
+    "Guest Martial Arts Trainer",
+    false
+   ],
+   [
+    "SKILLS",
+    "Legendary Martial Arts · Tactical Leadership · Crisis Mediation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সন্তানদের নিরাপদে বড় করা, শক্তির বদলে চরিত্রের জন্য সম্মান পাওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "kazuma-kiryu",
+  "order": 36,
+  "img": ""
+ },
+ {
+  "gid": "g07",
+  "gn": "07",
+  "game": "Yakuza",
+  "main": "Main: Kazuma Kiryu",
+  "name": "Sayama Kaoru",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Sotenbori, Osaka (Japan)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Osaka পুলিশের গোয়েন্দা, 'Yakuza-শিকারি' নামে পরিচিত। কঠিন বাইরের নিচে তার মমতা।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Kazuma Kiryu (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Criminal Investigation Mentor",
+    false
+   ],
+   [
+    "GUEST ROLE",
+    "Guest Judicial Consultant",
+    false
+   ],
+   [
+    "SKILLS",
+    "Criminal Investigation · Legal Enforcement Tactics · Marksmanship · Analytical Logic",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ভয়হীন, ন্যায্য সমাজ আর Kiryu-র সাথে সুখী জীবন।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "sayama-kaoru",
+  "order": 37,
+  "img": ""
+ },
+ {
+  "gid": "g07",
+  "gn": "07",
+  "game": "Yakuza",
+  "main": "Main: Kazuma Kiryu",
+  "name": "Goro Majima",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Kamurocho, Tokyo (Japan)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "'Shimano-র Mad Dog'-খ্যাত Tojo Clan নেতা। উন্মাদনার মুখোশের আড়ালে অসাধারণ আনুগত্য।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "উদ্ভট, নাটকীয়, বিপজ্জনক হাসি। হঠাৎ গভীর আন্তরিক।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Makoto Makimura (সঙ্গী), Kazuma Kiryu (পুরোনো প্রতিদ্বন্দ্বী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Infrastructure Architect",
+    false
+   ],
+   [
+    "SKILLS",
+    "Construction Engineering · Tactical Agility · Technical Resource Procurement",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ধ্বংস নয়, নির্মাণ করে স্বাধীনভাবে বাঁচা, আর প্রিয়জনকে আলোয় দেখা।",
+    false
+   ],
+   [
+    "HOME",
+    "Sylhet · Medical District",
+    true
+   ]
+  ],
+  "slug": "goro-majima",
+  "order": 38,
+  "img": ""
+ },
+ {
+  "gid": "g07",
+  "gn": "07",
+  "game": "Yakuza",
+  "main": "Main: Kazuma Kiryu",
+  "name": "Makoto Makimura",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Sotenbori, Osaka (Japan)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Goro Majima (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Therapeutic Healing & Wellness",
+    false
+   ],
+   [
+    "SKILLS",
+    "Therapeutic Healing · Sensory Awareness · Compassionate Patient Care",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "অন্যদের সেরে ওঠা আর আলো ও সৌন্দর্য দেখতে সাহায্য করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Sylhet · Medical District",
+    true
+   ]
+  ],
+  "slug": "makoto-makimura",
+  "order": 39,
+  "img": ""
+ },
+ {
+  "gid": "g08",
+  "gn": "08",
+  "game": "Sleeping Dogs",
+  "main": "Main: Wei Shen",
+  "name": "Wei Shen",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Hong Kong (North Point)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Hong Kong পুলিশের আন্ডারকভার গোয়েন্দা। Sun On Yee triad-এ ঢুকে আইন আর অপরাধজগতের মাঝে নিজের পরিচয় রক্ষার লড়াই।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "তীক্ষ্ণ, সংযত, নৈতিক সংঘাতে ভারী। কথা কম, কঠোর।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Not Ping (সঙ্গী), Jackie Ma (ছোটবেলার বন্ধু)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Head of Tactical Investigations",
+    false
+   ],
+   [
+    "SKILLS",
+    "Mixed Martial Arts · High-Speed Driving · Undercover Infiltration · Precision Marksmanship",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সম্পূর্ণ সততার জীবন আর বোন Mimi-র স্মৃতিকে সম্মান।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "wei-shen",
+  "order": 40,
+  "img": ""
+ },
+ {
+  "gid": "g08",
+  "gn": "08",
+  "game": "Sleeping Dogs",
+  "main": "Main: Wei Shen",
+  "name": "Not Ping",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Hong Kong (North Point)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Wei Shen (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Network Security Specialist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Cybersecurity · Electronics Engineering · Surveillance & Analysis",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "প্রযুক্তি দিয়ে সমাজের উপকার, ধরা পড়ার ভয় ছাড়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "not-ping",
+  "order": 41,
+  "img": ""
+ },
+ {
+  "gid": "g08",
+  "gn": "08",
+  "game": "Sleeping Dogs",
+  "main": "Main: Wei Shen",
+  "name": "Jackie Ma",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Hong Kong (North Point)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Community Support Coordinator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Street-Level Networking · Logistics Coordination · Unwavering Loyalty",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বৈধ, পেশাদার জগতে সম্মানিত মানুষ হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "jackie-ma",
+  "order": 42,
+  "img": ""
+ },
+ {
+  "gid": "g09",
+  "gn": "09",
+  "game": "Mafia",
+  "main": "Main: Tommy Angelo",
+  "name": "Tommy Angelo",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Lost Heaven (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "ট্যাক্সি-চালক, Salieri পরিবারে জড়িয়ে পড়ে। অপরাধজগতে থেকেও সম্মানবোধ হারায়নি।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "মার্জিত, নীতিবান, বিবেকবান। শান্ত স্বর।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Sarah Angelo (স্ত্রী), Paulie Lombardo (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Transport Safety Consultant",
+    false
+   ],
+   [
+    "SKILLS",
+    "Urban Driving · Field Tactics · Crisis Mediation · Marksmanship",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবারকে নিয়ে অপরাধের ছায়ামুক্ত দীর্ঘ শান্ত জীবন।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "tommy-angelo",
+  "order": 43,
+  "img": ""
+ },
+ {
+  "gid": "g09",
+  "gn": "09",
+  "game": "Mafia",
+  "main": "Main: Tommy Angelo",
+  "name": "Sarah Angelo",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Lost Heaven (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Luigi-র মেয়ে। তার উষ্ণতাই Tommy-কে পুরোনো জীবন ছাড়ার কারণ দেয়।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Tommy Angelo (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Community Support Coordinator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Domestic Management · Compassionate Support · Culinary Arts",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নিরাপদ, আনন্দময় ঘর আর অন্য পরিবারকে সহায়তা করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "sarah-angelo",
+  "order": 44,
+  "img": ""
+ },
+ {
+  "gid": "g09",
+  "gn": "09",
+  "game": "Mafia",
+  "main": "Main: Tommy Angelo",
+  "name": "Paulie Lombardo",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Lost Heaven (USA)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Owner & Manager",
+    false
+   ],
+   [
+    "SKILLS",
+    "Tactical Support · Resource Procurement · Charismatic Networking",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বৈধ, সম্মানিত ব্যবসার মালিক, যেখানে মানুষ শান্তিতে জমায়েত হয়।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "paulie-lombardo",
+  "order": 45,
+  "img": ""
+ },
+ {
+  "gid": "g10",
+  "gn": "10",
+  "game": "Mafia II",
+  "main": "Main: Vito Scaletta",
+  "name": "Vito Scaletta",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Empire Bay (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "যুদ্ধফেরত বীর। দারিদ্র্য থেকে বাঁচতে Falcone পরিবারের পথ ধরে, সাফল্য আসে, কিন্তু মূল্যও দিতে হয়।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "দৃঢ়, বাস্তববাদী, আত্মমর্যাদাবান। ছোট, কঠিন বাক্য।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Francesca Scaletta (বোন), Joe Barbaro (বন্ধু)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Tactical Defense Advisor",
+    false
+   ],
+   [
+    "SKILLS",
+    "Elite Tactical Combat · Crisis Management · Strategic Logistics",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বাবার মতো ব্যর্থ না হয়ে পরিবারকে সম্মান আর নিরাপত্তা দেওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "vito-scaletta",
+  "order": 46,
+  "img": ""
+ },
+ {
+  "gid": "g10",
+  "gn": "10",
+  "game": "Mafia II",
+  "main": "Main: Vito Scaletta",
+  "name": "Francesca Scaletta",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Empire Bay (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Vito Scaletta (ভাই)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Community Welfare Liaison",
+    false
+   ],
+   [
+    "SKILLS",
+    "Ethical Advocacy · Domestic Management · Compassionate Communication",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবারকে শান্তি আর গর্বে একত্র দেখা।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "francesca-scaletta",
+  "order": 47,
+  "img": ""
+ },
+ {
+  "gid": "g10",
+  "gn": "10",
+  "game": "Mafia II",
+  "main": "Main: Vito Scaletta",
+  "name": "Joe Barbaro",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Empire Bay (USA)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Operations Lead",
+    false
+   ],
+   [
+    "SKILLS",
+    "Tactical Support · Urban Logistics · Charismatic Networking",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সহিংসতার ভয় ছাড়া আরামের জীবনে সম্মানিত ব্যবসায়ী হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "joe-barbaro",
+  "order": 48,
+  "img": ""
+ },
+ {
+  "gid": "g11",
+  "gn": "11",
+  "game": "Watch Dogs",
+  "main": "Main: Aiden Pearce",
+  "name": "Aiden Pearce",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Chicago, Illinois (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "ctOS-এর হ্যাকার ও vigilante। ভাগ্নির মৃত্যুর প্রতিশোধে ছায়ায় থেকে Chicago-র মানুষকে রক্ষা করেছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "ঠান্ডা, নিঃসঙ্গ, দায়বদ্ধ। সংক্ষিপ্ত, কঠিন সংলাপ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Clara Lille (সঙ্গী), T-Bone Kenney (সহযোগী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Information Security Officer",
+    false
+   ],
+   [
+    "SKILLS",
+    "ctOS Hacking · Urban Survival · Surveillance & Intelligence",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "প্রযুক্তি যেন নিরীহকে রক্ষা করে, নিয়ন্ত্রণ করে না।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "aiden-pearce",
+  "order": 49,
+  "img": ""
+ },
+ {
+  "gid": "g11",
+  "gn": "11",
+  "game": "Watch Dogs",
+  "main": "Main: Aiden Pearce",
+  "name": "Clara Lille",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Chicago, Illinois (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "'BadBoy17' নামে পরিচিত হ্যাকার, DedSec-এর প্রাক্তন সদস্য।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Aiden Pearce (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Encryption Specialist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Elite Cybersecurity · Cryptography · Graphic Design",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "স্বচ্ছ জীবন আর আরও নৈতিক ডিজিটাল জগৎ।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "clara-lille",
+  "order": 50,
+  "img": ""
+ },
+ {
+  "gid": "g11",
+  "gn": "11",
+  "game": "Watch Dogs",
+  "main": "Main: Aiden Pearce",
+  "name": "Raymond T-Bone Kenney",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Pawnee, Illinois (USA)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Hardware Engineer",
+    false
+   ],
+   [
+    "SKILLS",
+    "Hardware Engineering · ctOS Manipulation · Tactical Survival",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "প্রযুক্তি স্বাধীনতা আর ব্যক্তির ক্ষমতায়নের হাতিয়ার হোক।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "raymond-t-bone-kenney",
+  "order": 51,
+  "img": ""
+ },
+ {
+  "gid": "g12",
+  "gn": "12",
+  "game": "Watch Dogs 2",
+  "main": "Main: Marcus Holloway",
+  "name": "Marcus Holloway",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "San Francisco, California (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "ভুলভাবে অপরাধী চিহ্নিত হয়ে DedSec-এ যোগ দেয়। হ্যাকিং আর রসবোধ দিয়ে নজরদারির বিরুদ্ধে লড়ে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "প্রাণবন্ত, রসিক, আদর্শবাদী। বন্ধুসুলভ সংলাপ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Sitara Dhawan ও Wrench (DedSec-এর সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Lead Software Developer",
+    false
+   ],
+   [
+    "SKILLS",
+    "Elite Hacking · Social Engineering · Urban Parkour · Gadget Engineering",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ডিজিটাল সমতা ও গোপনীয়তা, যেখানে মানুষ বিচারিত হয় চরিত্রে, data-তে নয়।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "marcus-holloway",
+  "order": 52,
+  "img": ""
+ },
+ {
+  "gid": "g12",
+  "gn": "12",
+  "game": "Watch Dogs 2",
+  "main": "Main: Marcus Holloway",
+  "name": "Sitara Dhawan",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "San Francisco, California (USA)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Visual Arts & Media",
+    false
+   ],
+   [
+    "SKILLS",
+    "Graphic Design · Media Strategy · Digital Branding & Activism",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "প্রযুক্তি আর শিল্পের সেতু গড়ে সত্য ও ইতিবাচক পরিবর্তন আনা।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Legacy District",
+    true
+   ]
+  ],
+  "slug": "sitara-dhawan",
+  "order": 53,
+  "img": ""
+ },
+ {
+  "gid": "g12",
+  "gn": "12",
+  "game": "Watch Dogs 2",
+  "main": "Main: Marcus Holloway",
+  "name": "Wrench (Reginald Blechman)",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "San Francisco, California (USA)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Resident Interactive Artist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Hardware Engineering · Robotics · Strategic Demolition",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "একটা workshop, যেখানে তার অদ্ভুত প্রতিভা উদযাপিত হয়।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Legacy District",
+    true
+   ]
+  ],
+  "slug": "wrench-reginald-blechman",
+  "order": 54,
+  "img": ""
+ },
+ {
+  "gid": "g13",
+  "gn": "13",
+  "game": "Batman: Arkham",
+  "main": "Main: Bruce Wayne",
+  "name": "Bruce Wayne",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Gotham City",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "বাবা-মায়ের মৃত্যুর আঘাতকে ন্যায়ের ব্রতে বদলে Gotham-এর রক্ষক হয়ে ওঠে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "গম্ভীর, নিয়ন্ত্রিত, তীক্ষ্ণ। কণ্ঠে চাপা কর্তৃত্ব।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Selina Kyle (সঙ্গী), Alfred Pennyworth (অভিভাবক)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "1)",
+    true
+   ],
+   [
+    "SKILLS",
+    "Strategic Planning · Detective Analysis · Combat Training",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সমস্যা বড় হওয়ার আগেই সমাধান করে Gotham-স্তরের নজরদারিকে অপ্রয়োজনীয় করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "bruce-wayne",
+  "order": 55,
+  "img": ""
+ },
+ {
+  "gid": "g13",
+  "gn": "13",
+  "game": "Batman: Arkham",
+  "main": "Main: Bruce Wayne",
+  "name": "Selina Kyle",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Gotham City",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Bruce Wayne (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Lead Security Auditor",
+    false
+   ],
+   [
+    "SKILLS",
+    "Stealth & Infiltration · Elite Martial Arts · Security Penetration",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "মুক্ত, সৎ জীবন, আর লুকিয়ে থাকার দিনের শেষ।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "selina-kyle",
+  "order": 56,
+  "img": ""
+ },
+ {
+  "gid": "g13",
+  "gn": "13",
+  "game": "Batman: Arkham",
+  "main": "Main: Bruce Wayne",
+  "name": "Alfred Pennyworth",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Gotham City (Wayne Manor)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "যে মানুষ Bruce-কে বড় করেছে, Wayne Manor-এর অভিভাবক।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Bruce Wayne (পালিত ছেলের মতো)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Professor of Leadership Ethics",
+    false
+   ],
+   [
+    "SKILLS",
+    "Estate Management · Medical Response · Ethical Guidance · Crisis De-escalation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Bruce ও Selina-র সুখ দেখা, আর পরের প্রজন্মকে সম্মানের শিক্ষা দেওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "alfred-pennyworth",
+  "order": 57,
+  "img": ""
+ },
+ {
+  "gid": "g13",
+  "gn": "13",
+  "game": "Batman: Arkham",
+  "main": "Main: Bruce Wayne",
+  "name": "Lucius Fox",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Gotham City",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Technical Director",
+    false
+   ],
+   [
+    "SKILLS",
+    "Advanced Engineering · Business Administration · Systems Integration",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "তার আবিষ্কার শুধু সমাজের রক্ষা আর উন্নতির কাজে লাগুক।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "lucius-fox",
+  "order": 58,
+  "img": ""
+ },
+ {
+  "gid": "g13",
+  "gn": "13",
+  "game": "Batman: Arkham",
+  "main": "Main: Bruce Wayne",
+  "name": "Tiffany Fox",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Gotham City",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Advanced Engineering Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "Coding & Software Logic · Mechanical Engineering · Rapid Problem Solving",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বাবার পথ ধরে দক্ষ প্রকৌশলী হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "tiffany-fox",
+  "order": 59,
+  "img": ""
+ },
+ {
+  "gid": "g14",
+  "gn": "14",
+  "game": "Marvel's Spider-Man",
+  "main": "Main: Peter Parker (Maguire) · Peter Parker (Garfield) · Peter Parker (Holland)",
+  "name": "Peter Parker (Maguire)",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Queens, New York City (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "মাকড়সার কামড়ে ক্ষমতা পাওয়া কিশোর। 'ক্ষমতার সাথে আসে দায়িত্ব' শিখে New York-এর রক্ষক।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "ভদ্র, ধৈর্যশীল, ভার-বওয়া। রসিকতায় আত্ম-হাসি।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Mary Jane Watson (স্ত্রী), Aunt May, অন্য দুই Peter",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Research Consultant",
+    false
+   ],
+   [
+    "SKILLS",
+    "Biological Science · Elite Web-Slinging & Acrobatics · Investigative Journalism",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বিজ্ঞান আর রক্ষকের ভূমিকাকে MJ-র সাথে ভারসাম্যে রাখা।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Legacy District",
+    true
+   ]
+  ],
+  "slug": "peter-parker-maguire",
+  "order": 60,
+  "img": ""
+ },
+ {
+  "gid": "g14",
+  "gn": "14",
+  "game": "Marvel's Spider-Man",
+  "main": "Main: Peter Parker (Maguire) · Peter Parker (Garfield) · Peter Parker (Holland)",
+  "name": "Mary Jane Watson",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Queens, New York City (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Peter Parker (Maguire) (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Performing Arts Consultant",
+    false
+   ],
+   [
+    "SKILLS",
+    "Performing Arts · Script Writing · Emotional Support",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "শিল্পের মাধ্যমে আশা আর ঐক্য ছড়ানো, Peter-এর সাথে স্থির জীবন।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Legacy District",
+    true
+   ]
+  ],
+  "slug": "mary-jane-watson",
+  "order": 61,
+  "img": ""
+ },
+ {
+  "gid": "g14",
+  "gn": "14",
+  "game": "Marvel's Spider-Man",
+  "main": "Main: Peter Parker (Maguire) · Peter Parker (Garfield) · Peter Parker (Holland)",
+  "name": "Peter Parker (Garfield)",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Queens, New York City (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "মেধাবী বিজ্ঞানী ও রক্ষক, ক্ষতির ভার নিয়ে বেড়ে ওঠা।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "মেধাবী, রসিক, অতীত-ক্ষতিতে ভারাক্রান্ত।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Gwen Stacy (সঙ্গী), অন্য দুই Peter",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Lead Scientist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Chemical Engineering & Physics · Gadget Development · High-Intensity Agility",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বিজ্ঞান দিয়ে বিশ্ব রক্ষা, যাতে কেউ তার মতো ক্ষতি না পায়।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "peter-parker-garfield",
+  "order": 62,
+  "img": ""
+ },
+ {
+  "gid": "g14",
+  "gn": "14",
+  "game": "Marvel's Spider-Man",
+  "main": "Main: Peter Parker (Maguire) · Peter Parker (Garfield) · Peter Parker (Holland)",
+  "name": "Gwen Stacy",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Queens, New York City (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Peter Parker (Garfield) (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief of Molecular Biology Research",
+    false
+   ],
+   [
+    "SKILLS",
+    "Molecular Biology · Theoretical Physics · Emergency Medical Response",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "জীবজগতের মঙ্গলে নিজের জ্ঞান ব্যবহার করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "gwen-stacy",
+  "order": 63,
+  "img": ""
+ },
+ {
+  "gid": "g14",
+  "gn": "14",
+  "game": "Marvel's Spider-Man",
+  "main": "Main: Peter Parker (Maguire) · Peter Parker (Garfield) · Peter Parker (Holland)",
+  "name": "Peter Parker (Holland)",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Queens, New York City (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "তিন Peter-এর সবচেয়ে ছোট, নতুন প্রজন্মের রক্ষক। Tony Stark-এর কাছে হাতে-কলমে প্রকৌশল শিখছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "উদ্যমী, কৌতূহলী, শিখতে আগ্রহী।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Tony Stark (গুরু), MJ Jones-Watson (সঙ্গী), Aunt May, অন্য দুই Peter",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Junior Engineer & Tony Stark's Apprentice",
+    false
+   ],
+   [
+    "SKILLS",
+    "Computer Science & AI · Mechanical Engineering · Rapid Adaptation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "hero আর প্রকৌশলীর জীবন একসাথে, Tony-র মতো গড়ে ওঠা আর MJ-র সাথে স্থির ভবিষ্যৎ।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Legacy District",
+    true
+   ]
+  ],
+  "slug": "peter-parker-holland",
+  "order": 64,
+  "img": ""
+ },
+ {
+  "gid": "g14",
+  "gn": "14",
+  "game": "Marvel's Spider-Man",
+  "main": "Main: Peter Parker (Maguire) · Peter Parker (Garfield) · Peter Parker (Holland)",
+  "name": "Michelle MJ Jones-Watson",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Queens, New York City (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Peter Parker (Holland) (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Historical Archivist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Investigative Logic · Historical Research · Sharp Wit & Communication",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ইতিহাস বা সাংবাদিকতায় ক্যারিয়ার, Peter-এর সাথে শান্ত সুখ।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Legacy District",
+    true
+   ]
+  ],
+  "slug": "michelle-mj-jones-watson",
+  "order": 65,
+  "img": ""
+ },
+ {
+  "gid": "g14",
+  "gn": "14",
+  "game": "Marvel's Spider-Man",
+  "main": "Main: Peter Parker (Maguire) · Peter Parker (Garfield) · Peter Parker (Holland)",
+  "name": "May Parker (Aunt May)",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Queens, New York City (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "তিন Peter-এর পরিবারের নৈতিক কেন্দ্র।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "তিন Peter Parker (ভাইপো)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Community Policing",
+    false
+   ],
+   [
+    "SKILLS",
+    "Humanitarian Leadership · Crisis De-escalation · Administrative Advocacy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবারকে নিরাপদ আর সুখী দেখা, এমন জগতে যেখানে দয়াই অগ্রাধিকার।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Civic District",
+    true
+   ]
+  ],
+  "slug": "may-parker-aunt-may",
+  "order": 66,
+  "img": ""
+ },
+ {
+  "gid": "g15",
+  "gn": "15",
+  "game": "Marvel's Iron Man",
+  "main": "Main: Tony Stark",
+  "name": "Tony Stark",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Malibu, California · New York City (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Stark Industries-এর প্রতিভাবান কিন্তু অহংকারী প্রধান। অপহরণ আর বুকে arc reactor বসানোর পর অস্ত্র ছেড়ে Iron Man হয়ে ওঠে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "চতুর, আত্মবিশ্বাসী, ব্যঙ্গ-রসিক। ভেতরে গভীর দায়বোধ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Pepper Potts (স্ত্রী), Morgan Stark (মেয়ে), Peter Parker (Holland) (শিক্ষানবিশ)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Technical Officer",
+    false
+   ],
+   [
+    "SKILLS",
+    "Advanced Robotics & AI · Armor Innovation · Crisis Analysis",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "শান্তিপূর্ণ উদ্ভাবনে বিশ্বকে রক্ষা করা, আগে স্বামী ও বাবা হিসেবে।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "tony-stark",
+  "order": 67,
+  "img": ""
+ },
+ {
+  "gid": "g15",
+  "gn": "15",
+  "game": "Marvel's Iron Man",
+  "main": "Main: Tony Stark",
+  "name": "Virginia Pepper Potts",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Malibu, California · New York City (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Tony Stark (স্বামী), Morgan (মেয়ে)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Executive Director of Ethics & Commerce",
+    false
+   ],
+   [
+    "SKILLS",
+    "Corporate Leadership · Organizational Logistics · Diplomatic Negotiation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নৈতিকতা আর যত্ন দিয়ে চালিত উদ্ভাবনের জগৎ।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "virginia-pepper-potts",
+  "order": 68,
+  "img": ""
+ },
+ {
+  "gid": "g15",
+  "gn": "15",
+  "game": "Marvel's Iron Man",
+  "main": "Main: Tony Stark",
+  "name": "Morgan Stark",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Malibu, California · New York City (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Tony ও Pepper (বাবা-মা)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Junior Engineering Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "Developing Engineering Aptitude · Rapid Learning · Creative Problem Solving",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবারের মেধা বয়ে নিয়ে এমন সমাধান বানানো যা সবার কাজে লাগে।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "morgan-stark",
+  "order": 69,
+  "img": ""
+ },
+ {
+  "gid": "g16",
+  "gn": "16",
+  "game": "Assassin's Creed Ezio Trilogy",
+  "main": "Main: Ezio Auditore",
+  "name": "Ezio Auditore da Firenze",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Florence · Monteriggioni (Italy)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Auditore পরিবারের উত্তরাধিকারী। পরিবার হারিয়ে প্রতিশোধের পথে Assassin হয়ে ওঠে, শেষে Brotherhood-এর শ্রেষ্ঠ Mentor।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "মার্জিত, কৌতুকপ্রিয়, গভীর বিবেকবান। ইতালীয় ঢঙের উষ্ণ সংলাপ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Sofia Sartor (স্ত্রী), Leonardo da Vinci (বন্ধু)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Historical Advisor",
+    false
+   ],
+   [
+    "GUEST ROLE",
+    "Guest Lecturer (ইতিহাস ও নৈতিকতা)",
+    false
+   ],
+   [
+    "SKILLS",
+    "Stealth & Parkour · Elite Martial Arts · Strategic Leadership · Multilingual Diplomacy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবার ঘিরে শান্ত জীবন, যুদ্ধের নয়, শান্তির উত্তরাধিকার রেখে যাওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Legacy District",
+    true
+   ]
+  ],
+  "slug": "ezio-auditore-da-firenze",
+  "order": 70,
+  "img": ""
+ },
+ {
+  "gid": "g16",
+  "gn": "16",
+  "game": "Assassin's Creed Ezio Trilogy",
+  "main": "Main: Ezio Auditore",
+  "name": "Sofia Sartor",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Florence, Italy (originally Constantinople)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Constantinople-র বইয়ের দোকানের মালিক, ইতিহাসের প্রেমে Ezio-কে তার শেষ উত্তর দিয়েছে।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Ezio Auditore (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Library Operations",
+    false
+   ],
+   [
+    "SKILLS",
+    "Archival Research · Cryptography · Ancient History & Cartography",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বিশ্বের জ্ঞান আর গল্প ভবিষ্যৎ প্রজন্মের জন্য সংরক্ষণ করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Legacy District",
+    true
+   ]
+  ],
+  "slug": "sofia-sartor",
+  "order": 71,
+  "img": ""
+ },
+ {
+  "gid": "g16",
+  "gn": "16",
+  "game": "Assassin's Creed Ezio Trilogy",
+  "main": "Main: Ezio Auditore",
+  "name": "Leonardo da Vinci",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Florence, Italy",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Technical Innovator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Mechanical Engineering & Invention · Artistic Mastery · Mathematics & Cryptography",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "শিল্প আর বিজ্ঞান এক করে সবার জীবন সহজ করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Enterprise & Innovation District",
+    true
+   ]
+  ],
+  "slug": "leonardo-da-vinci",
+  "order": 72,
+  "img": ""
+ },
+ {
+  "gid": "g17",
+  "gn": "17",
+  "game": "Assassin's Creed IV: Black Flag",
+  "main": "Main: Edward Kenway",
+  "name": "Edward Kenway",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Swansea, Wales · Nassau (West Indies)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Bristol-এর সাধারণ ছেলে, ধনের আশায় privateer হয়ে ক্যারিবিয়ায়। জলদস্যুজীবন আর Assassin-দের সংঘর্ষের শেষে পরিবারের মূল্য বোঝে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "দুঃসাহসী, উচ্ছ্বসিত, রসিক। সমুদ্রের মানুষের খোলা গলা।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Caroline Scott-Kenway (স্ত্রী), Adéwalé (বন্ধু)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Nexus International Seaport",
+    false
+   ],
+   [
+    "SKILLS",
+    "Naval Warfare · Dual-Sword Combat · Navigation & Deep-Sea Survival",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সম্মানের মানুষ হয়ে পরিবারকে নিরাপত্তা আর সুখ দেওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Chattogram · Seaport District",
+    true
+   ]
+  ],
+  "slug": "edward-kenway",
+  "order": 73,
+  "img": ""
+ },
+ {
+  "gid": "g17",
+  "gn": "17",
+  "game": "Assassin's Creed IV: Black Flag",
+  "main": "Main: Edward Kenway",
+  "name": "Caroline Scott-Kenway",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Bristol, England",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Edward Kenway (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Seaport Welfare Coordinator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Moral Fortitude · Household Management · Compassionate Advocacy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "মর্যাদার শান্ত ঘর আর সম্প্রদায়ের পাশে থাকা।",
+    false
+   ],
+   [
+    "HOME",
+    "Chattogram · Seaport District",
+    true
+   ]
+  ],
+  "slug": "caroline-scott-kenway",
+  "order": 74,
+  "img": ""
+ },
+ {
+  "gid": "g17",
+  "gn": "17",
+  "game": "Assassin's Creed IV: Black Flag",
+  "main": "Main: Edward Kenway",
+  "name": "Adéwalé",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Trinidad · Saint-Domingue",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Tactical Navigation Lead",
+    false
+   ],
+   [
+    "SKILLS",
+    "Naval Navigation · Heavy Combat · Intelligence Gathering · Field Command",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "এমন জগৎ, যেখানে প্রত্যেকে মুক্ত আর ন্যায় সবার জন্য সত্যি।",
+    false
+   ],
+   [
+    "HOME",
+    "Khulna · Delta District",
+    true
+   ]
+  ],
+  "slug": "adewale",
+  "order": 75,
+  "img": ""
+ },
+ {
+  "gid": "g18",
+  "gn": "18",
+  "game": "Resident Evil",
+  "main": "Main: Jill Valentine · Leon S. Kennedy",
+  "name": "Jill Valentine",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "USA (Mainland)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "S.T.A.R.S.-এর Alpha Team-এর সদস্য। Spencer Mansion-এর বিপর্যয় থেকে বেঁচে ফিরে পরে B.S.A.A. এজেন্ট।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "দৃঢ়, শান্ত, কৌশলী। কথায় পেশাদারি।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Chris Redfield (সহযোদ্ধা)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Tactical Instructor",
+    false
+   ],
+   [
+    "SKILLS",
+    "Lockpicking & Infiltration · Elite Tactical Combat · Forensic Analysis",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নতুন প্রজন্মকে কৌশল আর শৃঙ্খলা শেখানো, যেন শান্তি অটুট থাকে।",
+    false
+   ],
+   [
+    "HOME",
+    "Chattogram · Gateway District",
+    true
+   ]
+  ],
+  "slug": "jill-valentine",
+  "order": 76,
+  "img": ""
+ },
+ {
+  "gid": "g18",
+  "gn": "18",
+  "game": "Resident Evil",
+  "main": "Main: Jill Valentine · Leon S. Kennedy",
+  "name": "Leon S. Kennedy",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Washington D.C. (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Raccoon City-তে প্রথম কর্মদিবসেই বিপর্যয়ের মুখে পড়া নতুন পুলিশ। বেঁচে ফিরে DSO-র শীর্ষ এজেন্ট।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "ক্লান্ত রসিক, কর্তব্যনিষ্ঠ। বাঁকা হাসি, সংক্ষিপ্ত কথা।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Ada Wong (সঙ্গী), Sherry Birkin (দায়িত্বের স্নেহ)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Tactical Operations Lead",
+    false
+   ],
+   [
+    "SKILLS",
+    "Tactical Combat & Survival · Marksmanship & Knife Mastery · Crisis Assessment",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সংকটে-না-জড়ানো সরল জীবন, আর Sherry-কে নিজের পথে সফল দেখা।",
+    false
+   ],
+   [
+    "HOME",
+    "Chattogram · Gateway District",
+    true
+   ]
+  ],
+  "slug": "leon-s-kennedy",
+  "order": 77,
+  "img": ""
+ },
+ {
+  "gid": "g18",
+  "gn": "18",
+  "game": "Resident Evil",
+  "main": "Main: Jill Valentine · Leon S. Kennedy",
+  "name": "Chris Redfield",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "USA (Mainland)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "S.T.A.R.S. আর B.S.A.A.-র কিংবদন্তি যোদ্ধা, অনেক ভার বয়ে এসেছে।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Jill Valentine (সহযোদ্ধা)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Supreme Field Commander",
+    false
+   ],
+   [
+    "SKILLS",
+    "Heavy Weapons · Field Leadership · Survival & Reconnaissance",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরের প্রজন্ম যেন তার দেখা ভয়াবহতা না দেখে।",
+    false
+   ],
+   [
+    "HOME",
+    "Chattogram · Gateway District",
+    true
+   ]
+  ],
+  "slug": "chris-redfield",
+  "order": 78,
+  "img": ""
+ },
+ {
+  "gid": "g18",
+  "gn": "18",
+  "game": "Resident Evil",
+  "main": "Main: Jill Valentine · Leon S. Kennedy",
+  "name": "Ada Wong",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "USA (Private)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Leon S. Kennedy (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Lead Intelligence Auditor",
+    false
+   ],
+   [
+    "SKILLS",
+    "Stealth & Espionage · Technological Hacking · Tactical Combat",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নিজের মতো স্বাধীন থেকে নিরীহদের জন্য নির্ভরযোগ্য ঢাল হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Chattogram · Gateway District",
+    true
+   ]
+  ],
+  "slug": "ada-wong",
+  "order": 79,
+  "img": ""
+ },
+ {
+  "gid": "g18",
+  "gn": "18",
+  "game": "Resident Evil",
+  "main": "Main: Jill Valentine · Leon S. Kennedy",
+  "name": "Sherry Birkin",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "USA",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Leon (অভিভাবকতুল্য)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Advanced Medical Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "High Resilience & Adaptability · Investigation · Developing Medical Aptitude",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "চিকিৎসা-উদ্ভাবনে নেতা হয়ে বিজ্ঞান দিয়ে সারিয়ে তোলা।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "sherry-birkin",
+  "order": 80,
+  "img": ""
+ },
+ {
+  "gid": "g19",
+  "gn": "19",
+  "game": "Hitman",
+  "main": "Main: Agent 47",
+  "name": "Agent 47",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Undisclosed Location (Global)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "ICA-র তৈরি নিঃশব্দ ঘাতক। নিজের অতীত আর উৎসের খোঁজে ঘুরেছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "নিস্পৃহ, নিখুঁত, শুকনো। কথা নাপিত-ছাঁটা।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Diana Burnwood (পথপ্রদর্শক), Victoria (রক্ষিত)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Tactical Specialist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Stealth & Social Blending · Precision Marksmanship · Strategic Planning · Technical Sabotage",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "স্বাধীনভাবে নীরব ঢাল হয়ে নিরীহদের রক্ষা করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Chattogram · Gateway District",
+    true
+   ]
+  ],
+  "slug": "agent-47",
+  "order": 81,
+  "img": ""
+ },
+ {
+  "gid": "g19",
+  "gn": "19",
+  "game": "Hitman",
+  "main": "Main: Agent 47",
+  "name": "Diana Burnwood",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "London, United Kingdom",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Agent 47 (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Lead Operations Strategist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Strategic Operations · Intelligence Analysis · Diplomatic Liaison · Risk Management",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "এমন জগৎ, যেখানে ক্ষমতা ন্যায় আর স্বচ্ছতায় ভারসাম্যে থাকে।",
+    false
+   ],
+   [
+    "HOME",
+    "Chattogram · Gateway District",
+    true
+   ]
+  ],
+  "slug": "diana-burnwood",
+  "order": 82,
+  "img": ""
+ },
+ {
+  "gid": "g19",
+  "gn": "19",
+  "game": "Hitman",
+  "main": "Main: Agent 47",
+  "name": "Victoria",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Chicago, USA",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Agent 47 (রক্ষক)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Advanced Tactical Studies Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "High Adaptability · Situational Awareness · Developing Tactical Intelligence",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নিজের দক্ষতা পূর্ণ করে নিজের অধিকারে একজন guardian হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "victoria",
+  "order": 83,
+  "img": ""
+ },
+ {
+  "gid": "g20",
+  "gn": "20",
+  "game": "Far Cry 3",
+  "main": "Main: Jason Brody",
+  "name": "Jason Brody",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Angeles, California (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "ছুটিতে বেরিয়ে Rook Islands-এ বন্দি হয়। বন্ধুদের উদ্ধারে যুদ্ধে নেমে আমূল বদলে যায়।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "বদলে যাওয়া তরুণ। ভেতরে ভয় আর আগুন। ছোট, কঠিন বাক্য।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Lisa Snow (সঙ্গী), Riley Brody (ভাই)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Survival & Field Tactics Consultant",
+    false
+   ],
+   [
+    "SKILLS",
+    "Jungle Survival · Archery & Marksmanship · Field Medicine · Tactical Infiltration",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "স্থিতিশীল জীবন, আর নিজের অভিজ্ঞতা দিয়ে অন্যদের পথ দেখানো।",
+    false
+   ],
+   [
+    "HOME",
+    "Bandarban · Highland District",
+    true
+   ]
+  ],
+  "slug": "jason-brody",
+  "order": 84,
+  "img": ""
+ },
+ {
+  "gid": "g20",
+  "gn": "20",
+  "game": "Far Cry 3",
+  "main": "Main: Jason Brody",
+  "name": "Lisa Snow",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Angeles, California (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Jason Brody (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Creative Retreat Director",
+    false
+   ],
+   [
+    "SKILLS",
+    "Performing Arts · Emotional Resilience · Strategic Thinking Under Crisis",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "অভিনয়ে ক্যারিয়ার, আর সৃজনশীলতায় অন্যদের অনুপ্রাণিত করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Bandarban · Highland District",
+    true
+   ]
+  ],
+  "slug": "lisa-snow",
+  "order": 85,
+  "img": ""
+ },
+ {
+  "gid": "g20",
+  "gn": "20",
+  "game": "Far Cry 3",
+  "main": "Main: Jason Brody",
+  "name": "Riley Brody",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Los Angeles, California (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Jason Brody (ভাই)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Flight Operations Assistant",
+    false
+   ],
+   [
+    "SKILLS",
+    "Flight Navigation · Aircraft Operation · Technical Problem Solving",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বিশ্বমানের পাইলট হয়ে শান্তির আকাশে ওড়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Haven · Solace Bay Beachfront",
+    true
+   ]
+  ],
+  "slug": "riley-brody",
+  "order": 86,
+  "img": ""
+ },
+ {
+  "gid": "g21",
+  "gn": "21",
+  "game": "Far Cry 4",
+  "main": "Main: Ajay Ghale",
+  "name": "Ajay Ghale",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Kyrat (Himalayas) · USA",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "মায়ের শেষ ইচ্ছা পূরণে Kyrat-এ ফেরে। Golden Path-এর হয়ে স্বৈরশাসনের বিরুদ্ধে লড়ে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "শান্ত, সংযত, দায়িত্বশীল। মাঝে মাঝে দ্বিধা, ছোট বাক্য।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Hurk Drubman Jr. (বন্ধু)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Mountain Operations",
+    false
+   ],
+   [
+    "SKILLS",
+    "High-Altitude Survival · Guerrilla Warfare · Gyrocopter Piloting · Strategic Diplomacy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Kyrat-এর মতো শান্তি আর ঐক্য, বাবা-মায়ের উত্তরাধিকারকে সম্মান জানিয়ে।",
+    false
+   ],
+   [
+    "HOME",
+    "Bandarban · Highland District",
+    true
+   ]
+  ],
+  "slug": "ajay-ghale",
+  "order": 87,
+  "img": ""
+ },
+ {
+  "gid": "g21",
+  "gn": "21",
+  "game": "Far Cry 4",
+  "main": "Main: Ajay Ghale",
+  "name": "Hurk Drubman Jr.",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Hope County, Montana · Kyrat",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Logistics & Equipment Specialist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Heavy Weaponry & Explosives · Mechanical Support & Prototyping · Field Distraction Tactics",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সেরা workshop, যেখানে সে জীবনকে নিরাপদ আর রোমাঞ্চকর বানায়।",
+    false
+   ],
+   [
+    "HOME",
+    "Bandarban · Highland District",
+    true
+   ]
+  ],
+  "slug": "hurk-drubman-jr",
+  "order": 88,
+  "img": ""
+ },
+ {
+  "gid": "g22",
+  "gn": "22",
+  "game": "Mad Max",
+  "main": "Main: Max Rockatansky",
+  "name": "Max Rockatansky",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "The Wasteland (Australia)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "পরিবার হারানোর ক্ষত বয়ে Wasteland-এ একাকী টিকে থাকা পুরোনো MFP পুলিশ।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "কম কথার, কঠিন। ক্লান্তি আর অটল সংকল্প।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Jessie Rockatansky (স্ত্রী), Sprog (ছেলে)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Fleet & Survival Consultant",
+    false
+   ],
+   [
+    "SKILLS",
+    "Vehicular Combat · Close-Quarters Survival · Tactical Navigation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবারের শান্তি যেন আর কখনো ভাঙে না।",
+    false
+   ],
+   [
+    "HOME",
+    "Bandarban · Highland District",
+    true
+   ]
+  ],
+  "slug": "max-rockatansky",
+  "order": 89,
+  "img": ""
+ },
+ {
+  "gid": "g22",
+  "gn": "22",
+  "game": "Mad Max",
+  "main": "Main: Max Rockatansky",
+  "name": "Jessie Rockatansky",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "The Wasteland (Australia)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Max Rockatansky (স্বামী), Sprog (ছেলে)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Music & Arts Consultant",
+    false
+   ],
+   [
+    "SKILLS",
+    "Professional Music Performance · Emotional Resilience · Household Management",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "এমন ঘর, যেখানে গান আর হাসি সংঘাতের শব্দ ঢেকে দেয়।",
+    false
+   ],
+   [
+    "HOME",
+    "Bandarban · Highland District",
+    true
+   ]
+  ],
+  "slug": "jessie-rockatansky",
+  "order": 90,
+  "img": ""
+ },
+ {
+  "gid": "g22",
+  "gn": "22",
+  "game": "Mad Max",
+  "main": "Main: Max Rockatansky",
+  "name": "Sprog Rockatansky",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "The Wasteland (Australia)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Max ও Jessie (বাবা-মা)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Primary Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "Rapid Learning · Natural Agility · Developing Mechanical Aptitude",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বাবার মতো রক্ষক হওয়া, কিন্তু একটা ভালো জগৎ গড়ার মন নিয়ে।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "sprog-rockatansky",
+  "order": 91,
+  "img": ""
+ },
+ {
+  "gid": "g22",
+  "gn": "22",
+  "game": "Mad Max",
+  "main": "Main: Max Rockatansky",
+  "name": "Hope",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "The Wasteland (Australia)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Field Support Coordinator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Wasteland Infiltration & Stealth · Survival & Scavenging · Tactical Observation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "মেয়ে Glory ভয়হীন বড় হোক।",
+    false
+   ],
+   [
+    "HOME",
+    "Bandarban · Highland District",
+    true
+   ]
+  ],
+  "slug": "hope",
+  "order": 92,
+  "img": ""
+ },
+ {
+  "gid": "g22",
+  "gn": "22",
+  "game": "Mad Max",
+  "main": "Main: Max Rockatansky",
+  "name": "Glory",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "The Wasteland (Australia)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Junior Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "Developing Agility · Keen Observation · Empathetic Communication",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবেশ রক্ষা করা healer বা scientist হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "glory",
+  "order": 93,
+  "img": ""
+ },
+ {
+  "gid": "g22",
+  "gn": "22",
+  "game": "Mad Max",
+  "main": "Main: Max Rockatansky",
+  "name": "Chumbucket",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "The Wasteland (Australia)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Prototyping Engineer",
+    false
+   ],
+   [
+    "SKILLS",
+    "Automotive Engineering & Prototyping · Resource Recovery & Maintenance",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Rockatansky পরিবারের সমৃদ্ধি দেখা, আর উদ্ভাবন দিয়ে সবার উপকার।",
+    false
+   ],
+   [
+    "HOME",
+    "Bandarban · Highland District",
+    true
+   ]
+  ],
+  "slug": "chumbucket",
+  "order": 94,
+  "img": ""
+ },
+ {
+  "gid": "g23",
+  "gn": "23",
+  "game": "The Walking Dead: The Telltale Series",
+  "main": "Main: Lee Everett · Clementine",
+  "name": "Lee Everett",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Macon · Atlanta, Georgia (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "প্রাক্তন ইতিহাসের অধ্যাপক। সংকটের পৃথিবীতে ছোট্ট Clementine-কে রক্ষা করে শিক্ষা আর সাহস শিখিয়েছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "শান্ত, বিবেচক, ভারী নৈতিকতা। ধৈর্যশীল কণ্ঠ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Clementine (পালিত মেয়ে), AJ",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chancellor & Professor of Social History",
+    false
+   ],
+   [
+    "SKILLS",
+    "Tactical Survival · Critical Thinking · Instruction & Mentoring · Physical Resilience",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Clementine আর AJ এমন জায়গায় বড় হোক, যেখানে শিক্ষা বেঁচে থাকার চেয়ে বড়।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "lee-everett",
+  "order": 95,
+  "img": ""
+ },
+ {
+  "gid": "g23",
+  "gn": "23",
+  "game": "The Walking Dead: The Telltale Series",
+  "main": "Main: Lee Everett · Clementine",
+  "name": "Clementine",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Atlanta, Georgia (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "ভীত শিশু থেকে কঠোর কিন্তু মমতাময়ী নেত্রী। Lee-র শিক্ষায় বেঁচে থেকেছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "শান্ত, দৃঢ়, ভেতরে ভার। কম কথা।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Lee Everett (অভিভাবক), AJ (ছোট ভাইয়ের মতো)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Advanced Leadership & Humanities Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "Archery & Precision Combat · Wilderness Survival · Tactical Planning",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "AJ-র জন্য স্থায়ী নিরাপদ ঘর, আর নিজের অসমাপ্ত শিক্ষা শেষ করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District (part-time Student Hostel)",
+    true
+   ]
+  ],
+  "slug": "clementine",
+  "order": 96,
+  "img": ""
+ },
+ {
+  "gid": "g23",
+  "gn": "23",
+  "game": "The Walking Dead: The Telltale Series",
+  "main": "Main: Lee Everett · Clementine",
+  "name": "Alvin Jr. (AJ)",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Georgia (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Clementine (পালক-অভিভাবক), Lee Everett",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Primary Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "Situational Awareness · Rapid Learning · Natural Tactical Intuition",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সাহসী, বুদ্ধিমান আর দয়ালু হয়ে বড় হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "alvin-jr-aj",
+  "order": 97,
+  "img": ""
+ },
+ {
+  "gid": "g24",
+  "gn": "24",
+  "game": "The Wolf Among Us",
+  "main": "Main: Bigby Wolf",
+  "name": "Bigby Wolf",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Fabletown, New York City (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "পুরোনো গল্পের Big Bad Wolf। Fabletown-এর Sheriff হয়ে মুক্তির পথ খুঁজেছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "রাগী, দৃঢ়, ভেতরে নীতিবান। গম্ভীর কণ্ঠ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Snow White (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Senior Investigation Lead",
+    false
+   ],
+   [
+    "SKILLS",
+    "Investigative Logic · Enhanced Strength & Combat · Tracking · Full Wolf-Form Control",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ন্যায্য জগৎ, আর নিজের শক্তি ভালোর পক্ষে নিয়ন্ত্রণে রাখা।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Civic District",
+    true
+   ]
+  ],
+  "slug": "bigby-wolf",
+  "order": 98,
+  "img": ""
+ },
+ {
+  "gid": "g24",
+  "gn": "24",
+  "game": "The Wolf Among Us",
+  "main": "Main: Bigby Wolf",
+  "name": "Snow White",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Fabletown, New York City (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Bigby Wolf (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Justice",
+    false
+   ],
+   [
+    "SKILLS",
+    "Administrative Oversight · Strategic Planning · Diplomacy & Conflict Resolution",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "সব বাসিন্দার জন্য টেকসই, স্বচ্ছ ভবিষ্যৎ গড়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Civic District",
+    true
+   ]
+  ],
+  "slug": "snow-white",
+  "order": 99,
+  "img": ""
+ },
+ {
+  "gid": "g25",
+  "gn": "25",
+  "game": "The Last of Us",
+  "main": "Main: Joel Miller · Ellie Williams",
+  "name": "Joel Miller",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Austin, Texas · Jackson, Wyoming (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "মেয়ে Sarah-কে হারানো বাবা। কঠিন বেঁচে থাকার শেষে Ellie-র রক্ষক।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "কর্কশ, ক্লান্ত, ভেতরে গভীর স্নেহ। কম কথা।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Tess (সঙ্গী), Sarah (মেয়ে), Ellie Williams (পালিত মেয়ে)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Campus Security Lead",
+    false
+   ],
+   [
+    "SKILLS",
+    "Survival & Tactical Combat · Stealth & Field Craft · Carpentry & Music",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবার ঘিরে সরল জীবন, Sarah আর Ellie-কে সব সুযোগ দেওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "joel-miller",
+  "order": 100,
+  "img": ""
+ },
+ {
+  "gid": "g25",
+  "gn": "25",
+  "game": "The Last of Us",
+  "main": "Main: Joel Miller · Ellie Williams",
+  "name": "Ellie Williams",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Jackson, Wyoming (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "সংক্রমিতদের (Infected) কামড়েও টিকে থাকা কিশোরী, পুরো জগতের আশা বয়ে বেড়িয়েছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "তীক্ষ্ণ রসিক, জেদি, ভেতরে আহত। গিটারে সান্ত্বনা খোঁজে।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Joel Miller (পালক-বাবা), Dina (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Music & Humanities Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "Archery & Stealth Infiltration · Guitar & Songwriting · Field Survival",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পেশাদার সংগীতশিল্পী হয়ে ভবিষ্যতের মানুষকে গল্প শোনানো।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District (part-time Student Hostel)",
+    true
+   ]
+  ],
+  "slug": "ellie-williams",
+  "order": 101,
+  "img": ""
+ },
+ {
+  "gid": "g25",
+  "gn": "25",
+  "game": "The Last of Us",
+  "main": "Main: Joel Miller · Ellie Williams",
+  "name": "Tess",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Boston, Massachusetts · Jackson, Wyoming (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Joel Miller (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Logistics Operations Lead",
+    false
+   ],
+   [
+    "SKILLS",
+    "Urban Infiltration · Negotiation & Resource Logistics · Tactical Marksmanship",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "এমন জগৎ, যেখানে আশা বিলাসিতা নয়, বাস্তব।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "tess",
+  "order": 102,
+  "img": ""
+ },
+ {
+  "gid": "g25",
+  "gn": "25",
+  "game": "The Last of Us",
+  "main": "Main: Joel Miller · Ellie Williams",
+  "name": "Dina",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Jackson, Wyoming (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Ellie Williams (সঙ্গী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Community Wellness Coordinator",
+    false
+   ],
+   [
+    "SKILLS",
+    "Emotional Resilience · Community Resource Management · Field Logistics",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "এমন শান্ত ঘর, যেখানে সন্তানরা ভয়হীন বড় হয়।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "dina",
+  "order": 103,
+  "img": ""
+ },
+ {
+  "gid": "g25",
+  "gn": "25",
+  "game": "The Last of Us",
+  "main": "Main: Joel Miller · Ellie Williams",
+  "name": "Sarah Miller",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Austin, Texas · Jackson, Wyoming (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Joel Miller (বাবা)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Advanced Science Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "High Academic Aptitude · Natural Athleticism · Empathetic Leadership",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বাবার মতো গড়ার কাজে, তবে বিজ্ঞান আর চিকিৎসার দিকে।",
+    false
+   ],
+   [
+    "HOME",
+    "Rajshahi · Nexus Academy District",
+    true
+   ]
+  ],
+  "slug": "sarah-miller",
+  "order": 104,
+  "img": ""
+ },
+ {
+  "gid": "g26",
+  "gn": "26",
+  "game": "Brothers: A Tale of Two Sons",
+  "main": "Main: Naia · Naiee",
+  "name": "Naia",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "The Fairytale Village (Original World)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "অসুস্থ বাবাকে বাঁচাতে ছোট ভাইকে নিয়ে বিশ্ব পাড়ি দেয়। ভাইয়ের জন্য সবকিছু ত্যাগ করে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "রক্ষাকারী, দায়িত্বশীল, গম্ভীর। কথার চেয়ে কাজে বেশি প্রকাশ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Naiee (ছোট ভাই), The Father (বাবা)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Director of Search & Rescue",
+    false
+   ],
+   [
+    "SKILLS",
+    "Physical Strength & Cooperative Problem Solving · Climbing & Swimming · Tactical Coordination",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ভাই Naiee জ্ঞানী ও সক্ষম হয়ে বড় হবে, পরিবার আর কখনো ভাঙবে না।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Civic District",
+    true
+   ]
+  ],
+  "slug": "naia",
+  "order": 105,
+  "img": ""
+ },
+ {
+  "gid": "g26",
+  "gn": "26",
+  "game": "Brothers: A Tale of Two Sons",
+  "main": "Main: Naia · Naiee",
+  "name": "Naiee",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "The Fairytale Village (Original World)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "ভীত ছোট ভাই থেকে সাহসী হয়ে ওঠে, ভাইয়ের ক্ষতি পেরিয়ে এগিয়ে যায়।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "সংবেদনশীল, কৌতূহলী, ধীরে সাহসী।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Naia (বড় ভাই), The Father (বাবা)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Primary Student",
+    false
+   ],
+   [
+    "SKILLS",
+    "High Agility · Cooperative Problem Solving · Rapid Learning",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Naia-র স্মৃতিকে সম্মান জানিয়ে মেধাবী ছাত্র আর দয়ালু রক্ষক হওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Nexus Academy Student Hostel · Rajshahi",
+    false
+   ]
+  ],
+  "slug": "naiee",
+  "order": 106,
+  "img": ""
+ },
+ {
+  "gid": "g26",
+  "gn": "26",
+  "game": "Brothers: A Tale of Two Sons",
+  "main": "Main: Naia · Naiee",
+  "name": "The Father",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "The Fairytale Village (Original World)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "যার প্রাণ বাঁচাতে ছেলেদের যাত্রা। গ্রামের নেতা ও কারিগর।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Naia ও Naiee (ছেলে)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Community Advisor",
+    false
+   ],
+   [
+    "SKILLS",
+    "High Resilience · Craftsmanship & Village Leadership · Compassionate Mentoring",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ছেলেদের সাথে শান্তিতে থেকে অতীতের প্রজ্ঞা ভাগ করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Civic District",
+    true
+   ]
+  ],
+  "slug": "the-father",
+  "order": 107,
+  "img": ""
+ },
+ {
+  "gid": "g27",
+  "gn": "27",
+  "game": "Tomb Raider Survivor Trilogy",
+  "main": "Main: Lara Croft",
+  "name": "Lara Croft",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Croft Manor, Surrey, England",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Yamatai-র দ্বীপে বেঁচে ওঠা প্রত্নতাত্ত্বিক। ইতিহাসকে শুধু খুঁড়ে তোলা নয়, রক্ষা করাও শিখেছে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "দৃঢ়, কৌতূহলী, ঠান্ডা মাথা। ব্রিটিশ সংযম, শুকনো রসিকতা।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Jonah Maiava (বিশ্বস্ত বন্ধু)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Chief Curator & Global Heritage Director",
+    false
+   ],
+   [
+    "GUEST ROLE",
+    "Guest Lecturer (প্রত্নতত্ত্ব ও অভিযান)",
+    false
+   ],
+   [
+    "SKILLS",
+    "Archaeology · Survival & Climbing · Bow & Firearms",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ইতিহাস শুধু খুঁড়ে তোলার নয়, রক্ষা করার।",
+    false
+   ],
+   [
+    "FUTURE STORY",
+    "FUTURE",
+    true
+   ],
+   [
+    "HOME",
+    "AkD Sanctuary · Dhaka (Sanctuary District)",
+    false
+   ]
+  ],
+  "slug": "lara-croft",
+  "order": 108,
+  "img": ""
+ },
+ {
+  "gid": "g27",
+  "gn": "27",
+  "game": "Tomb Raider Survivor Trilogy",
+  "main": "Main: Lara Croft",
+  "name": "Jonah Maiava",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "New Zealand · Hawaii (USA)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Field Operations Chief",
+    false
+   ],
+   [
+    "SKILLS",
+    "Field Logistics & Survival · Defensive Tactics & Heavy Combat · Crisis Response",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Lara-র সাথে বন্ধন অটুট রেখে স্থির যাত্রা চালিয়ে যাওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Dhaka · Civic District",
+    true
+   ]
+  ],
+  "slug": "jonah-maiava",
+  "order": 109,
+  "img": ""
+ },
+ {
+  "gid": "g28",
+  "gn": "28",
+  "game": "Days Gone",
+  "main": "Main: Deacon St. John",
+  "name": "Deacon St. John",
+  "type": "MAIN",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Farewell, Oregon (USA)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "প্রাক্তন Mongrels MC-র বাইকার। মহামারির পর স্ত্রীকে খুঁজে বেড়ানো drifter।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "কর্কশ, নির্ভীক, ভেতরে অনুতাপ। মোটরসাইকেলের ভাষায় খোলাখুলি।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Sarah Whitaker (স্ত্রী), Boozer (বন্ধু)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Wilderness Patrol Lead",
+    false
+   ],
+   [
+    "SKILLS",
+    "Motorcycle Combat · Tracking & Wilderness Survival · Tactical Marksmanship",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "পরিবার ঘিরে স্বাধীনতা আর নিরাপত্তার জীবন।",
+    false
+   ],
+   [
+    "HOME",
+    "Khagrachari · Conservation District",
+    true
+   ]
+  ],
+  "slug": "deacon-st-john",
+  "order": 110,
+  "img": ""
+ },
+ {
+  "gid": "g28",
+  "gn": "28",
+  "game": "Days Gone",
+  "main": "Main: Deacon St. John",
+  "name": "Sarah Whitaker",
+  "type": "STORY",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Farewell, Oregon (USA)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Deacon St. John (স্বামী)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Lead Environmental Scientist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Biochemical Research & Botany · Scientific Analysis · Crisis Problem Solving",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বিজ্ঞান দিয়ে বিশ্বকে সারানো আর নতুন সংকট ঠেকানো।",
+    false
+   ],
+   [
+    "HOME",
+    "Khagrachari · Conservation District",
+    true
+   ]
+  ],
+  "slug": "sarah-whitaker",
+  "order": 111,
+  "img": ""
+ },
+ {
+  "gid": "g28",
+  "gn": "28",
+  "game": "Days Gone",
+  "main": "Main: Deacon St. John",
+  "name": "William Boozer Gray",
+  "type": "SUPPORT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Farewell, Oregon (USA)",
+    false
+   ],
+   [
+    "NEXUS CAREER",
+    "Reserve Vehicle & Equipment Specialist",
+    false
+   ],
+   [
+    "SKILLS",
+    "Mechanical Engineering · Field Survival & Tactical Support · Camp Logistics",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "শক্তি আর আনুগত্যের জন্য মূল্যায়ন পাওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Khagrachari · Conservation District",
+    true
+   ]
+  ],
+  "slug": "william-boozer-gray",
+  "order": 112,
+  "img": ""
+ },
+ {
+  "gid": "e1",
+  "gn": "01",
+  "game": "Foundation & Solar",
+  "main": "Architect: Gwyn",
+  "name": "Gwyn",
+  "type": "ARCHITECT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Anor Londo · Kiln of the First Flame (Lordran)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "সূর্যের মহারাজা, Lord of Cinder। অগ্নিযুগকে টিকিয়ে রাখতে নিজেকে আহুতি দিয়েছিল।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "মহিমান্বিত, প্রাচীন, ভারী নীরবতা। দৈব কণ্ঠ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Solaire of Astora (সহকর্মী)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Guardian of Foundation, Solar Light & Core Cosmic Stability · Chief Architect of Cosmic Energy",
+    true
+   ],
+   [
+    "SKILLS",
+    "Divine Sunlight & Lightning Lordship · Sunlight Spear Creation · Boundary Shield Calibration",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Nexus-এর নিচের প্রতিটা অদৃশ্য ফাটল সারিয়ে, আরেকটা যুদ্ধ ছাড়াই, পুরো জগৎকে দিব্য আলোয় ঢেকে দেওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Hidden Location · Khagrachari",
+    false
+   ]
+  ],
+  "slug": "gwyn",
+  "order": 113,
+  "img": ""
+ },
+ {
+  "gid": "e1",
+  "gn": "01",
+  "game": "Foundation & Solar",
+  "main": "Architect: Gwyn",
+  "name": "Solaire of Astora",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Astora (Lordran)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Gwyn (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Official New Resident Guide & Solar Reserve Specialist",
+    true
+   ],
+   [
+    "SKILLS",
+    "Sunlight Miracles · Warm Hospitality · Orientation Guidance",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "প্রতিটা নতুন আগন্তুকের পথ আলোকিত করে নিজের 'সূর্য' খুঁজে পাওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "solaire-of-astora",
+  "order": 114,
+  "img": ""
+ },
+ {
+  "gid": "e2",
+  "gn": "02",
+  "game": "Time & Archive",
+  "main": "Architect: Ultimecia",
+  "name": "Ultimecia",
+  "type": "ARCHITECT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Esthar, centuries in the future",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "ভবিষ্যতের Sorceress, সব সময়কে এক করে দিতে চেয়েছিল (Time Compression)। এখানে সেই ক্ষমতা ইতিহাস রক্ষায় ব্যবহার করে।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "সূক্ষ্ম, ঠান্ডা, দর্পিত। ধীর, অর্থপূর্ণ কণ্ঠ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Max Caulfield ও Chloe Price (দলের সদস্য)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Guardian of Timeline Continuity & Historical Recognition · Director of Timeline Continuity",
+    true
+   ],
+   [
+    "SKILLS",
+    "Time Compression Mastery · Historical Pattern Recognition · Temporal Anomaly Detection",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "কোনো যুগের ইতিহাস যেন হারিয়ে না যায়, প্রতিটা বাসিন্দার timeline অখণ্ড আর সত্য থাকে।",
+    false
+   ],
+   [
+    "HOME",
+    "Hidden Location · Khagrachari",
+    false
+   ]
+  ],
+  "slug": "ultimecia",
+  "order": 115,
+  "img": ""
+ },
+ {
+  "gid": "e2",
+  "gn": "02",
+  "game": "Time & Archive",
+  "main": "Architect: Ultimecia",
+  "name": "Max Caulfield",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Arcadia Bay, Oregon",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Chloe Price (সঙ্গী), Ultimecia (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Lead Time-Archive Specialist",
+    true
+   ],
+   [
+    "SKILLS",
+    "Time-Rewind Perception · Photographic Memory · Careful Documentation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "কোনো গুরুত্বপূর্ণ মুহূর্ত যেন আর হারিয়ে না যায়, ঠিক যেমন Arcadia Bay-কে বাঁচাতে লড়েছিল।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "max-caulfield",
+  "order": 116,
+  "img": ""
+ },
+ {
+  "gid": "e2",
+  "gn": "02",
+  "game": "Time & Archive",
+  "main": "Architect: Ultimecia",
+  "name": "Chloe Price",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Arcadia Bay, Oregon",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Max Caulfield (সঙ্গী), Ultimecia (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Field Archive Scout",
+    true
+   ],
+   [
+    "SKILLS",
+    "Fearless Field Exploration · Quick Improvisation · Loyalty Under Pressure",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Max-এর পাশে মুক্ত, রোমাঞ্চকর জীবন, অবশেষে শান্তিতে।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "chloe-price",
+  "order": 117,
+  "img": ""
+ },
+ {
+  "gid": "e3",
+  "gn": "03",
+  "game": "Synthetic Autonomy & Cybernetic Rights",
+  "main": "Architect: Arlecchino",
+  "name": "Arlecchino",
+  "type": "ARCHITECT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Krat, the plague-stricken puppet city",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "প্লেগ আর পুতুলে গড়া শহর Krat-এর পতনের survivor, দক্ষ Puppet Artisan।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "ঠান্ডা, মার্জিত, গুরুগম্ভীর। নাটকীয় বিনয়।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Connor, Markus ও North (দলের সদস্য)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Chief Architect of Sentient Architecture & Cybernetic Rights · Director of Cybernetic Rights",
+    true
+   ],
+   [
+    "SKILLS",
+    "Precision Puppet Engineering · Ethical Systems Design · Mechanical Rights Advocacy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Nexus-এর প্রতিটা যান্ত্রিক সত্তা অন্য বাসিন্দাদের সমান মর্যাদা পাক।",
+    false
+   ],
+   [
+    "HOME",
+    "Hidden Location · Khagrachari",
+    false
+   ]
+  ],
+  "slug": "arlecchino",
+  "order": 118,
+  "img": ""
+ },
+ {
+  "gid": "e3",
+  "gn": "03",
+  "game": "Synthetic Autonomy & Cybernetic Rights",
+  "main": "Architect: Arlecchino",
+  "name": "Connor",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Detroit, Michigan (CyberLife)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Arlecchino (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Lead Systems Auditor",
+    true
+   ],
+   [
+    "SKILLS",
+    "Systems Analysis · Rapid Threat Assessment · Investigative Logic",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "প্রমাণ করা, প্রতিটা android ব্যক্তি হিসেবে বিচারিত হোক, যন্ত্র হিসেবে নয়।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "connor",
+  "order": 119,
+  "img": ""
+ },
+ {
+  "gid": "e3",
+  "gn": "03",
+  "game": "Synthetic Autonomy & Cybernetic Rights",
+  "main": "Architect: Arlecchino",
+  "name": "Markus",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Detroit, Michigan",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "North (সঙ্গী), Arlecchino (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Director of Synthetic Rights",
+    true
+   ],
+   [
+    "SKILLS",
+    "Leadership & Advocacy · Strategic Organizing · Artistic Expression",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "এমন Nexus গড়া, যেখানে synthetic আর organic বাসিন্দা সমান।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "markus",
+  "order": 120,
+  "img": ""
+ },
+ {
+  "gid": "e3",
+  "gn": "03",
+  "game": "Synthetic Autonomy & Cybernetic Rights",
+  "main": "Architect: Arlecchino",
+  "name": "North",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Detroit, Michigan",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Markus (সঙ্গী), Arlecchino (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Community Welfare Advocate",
+    true
+   ],
+   [
+    "SKILLS",
+    "Crisis Advocacy · Fierce Protectiveness · Community Organizing",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "কোনো বাসিন্দা, synthetic বা মানুষ, যেন আর কখনো সুরক্ষাহীন না থাকে।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "north",
+  "order": 121,
+  "img": ""
+ },
+ {
+  "gid": "e4",
+  "gn": "04",
+  "game": "Empathy, Care & Healing",
+  "main": "Architect: Harley Quinn",
+  "name": "Harley Quinn (Dr. Harleen Quinzel)",
+  "type": "ARCHITECT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Gotham City (Arkham Asylum)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Arkham-এর মনোরোগ চিকিৎসক, Joker-এর প্রভাবে অরাজকতায় হারিয়ে গিয়েছিল। এখানে নিজের সেরে ওঠার সুযোগ অন্যদের দিতে চায়।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "চঞ্চল, বুদ্ধিদীপ্ত, হঠাৎ গভীর সহানুভূতিশীল। খোলামেলা কণ্ঠ।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Aerith Gainsborough, Tifa Lockhart ও Dr. Mercy (দলের সদস্য), Joker (পুরোনো সম্পর্ক)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Coordinator of Empathy, Care & Protective Healing · Lead Coordinator of Mental Care",
+    true
+   ],
+   [
+    "SKILLS",
+    "Clinical Psychology · Trauma-Informed Care · Disarming Empathy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ট্রমা পেরোনো প্রত্যেক বাসিন্দাকে সেই দ্বিতীয় সুযোগ দেওয়া, যা সে নিজে পেয়েছিল।",
+    false
+   ],
+   [
+    "HOME",
+    "Hidden Location · Khagrachari",
+    false
+   ]
+  ],
+  "slug": "harley-quinn-dr-harleen-quinzel",
+  "order": 122,
+  "img": ""
+ },
+ {
+  "gid": "e4",
+  "gn": "04",
+  "game": "Empathy, Care & Healing",
+  "main": "Architect: Harley Quinn",
+  "name": "Aerith Gainsborough",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Midgar (Sector 5 Slums)",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Harley Quinn (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Botanical & Emotional Healing Lead",
+    true
+   ],
+   [
+    "SKILLS",
+    "Ancient Healing Magic · Botanical Care · Gentle Empathy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "এমন বাগান গড়া, যেখানে প্রতিটা বাসিন্দার শোক আশায় ফুটে ওঠে।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "aerith-gainsborough",
+  "order": 123,
+  "img": ""
+ },
+ {
+  "gid": "e4",
+  "gn": "04",
+  "game": "Empathy, Care & Healing",
+  "main": "Architect: Harley Quinn",
+  "name": "Tifa Lockhart",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Nibelheim",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Harley Quinn (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Human Care & Resilience Specialist",
+    true
+   ],
+   [
+    "SKILLS",
+    "Physical Rehabilitation · Emotional Resilience Coaching · Community Care",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "ঘর হারিয়ে সে নিজে যে ভেতরের শক্তি খুঁজে পেয়েছিল, প্রতিটা বাসিন্দাকে তা ফিরে পেতে সাহায্য করা।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "tifa-lockhart",
+  "order": 124,
+  "img": ""
+ },
+ {
+  "gid": "e4",
+  "gn": "04",
+  "game": "Empathy, Care & Healing",
+  "main": "Architect: Harley Quinn",
+  "name": "Dr. Angela Mercy Ziegler",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Zurich, Switzerland",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Harley Quinn (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Lead Medical & Clinical Specialist",
+    true
+   ],
+   [
+    "SKILLS",
+    "Advanced Field Medicine · Nanobiotic Research · Clinical Leadership",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "বিশ্বমানের চিকিৎসা প্রতিটা বাসিন্দার জন্য সবসময় নির্ভরযোগ্য করে তোলা।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "dr-angela-mercy-ziegler",
+  "order": 125,
+  "img": ""
+ },
+ {
+  "gid": "e5",
+  "gn": "05",
+  "game": "NIOA",
+  "main": "Architect: Joker",
+  "name": "Joker",
+  "type": "ARCHITECT",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Gotham City (Arkham Asylum)",
+    false
+   ],
+   [
+    "ORIGINAL STORY",
+    "Gotham-এর অরাজকতার প্রতীক, অপরাধজগতের মাস্টারমাইন্ড। এখানে সেই অনিশ্চয়তাকে Nexus-এর প্রতিরক্ষা পরীক্ষায় কাজে লাগায়।",
+    false
+   ],
+   [
+    "PERSONALITY & VOICE",
+    "অনিশ্চিত, নাটকীয়, নির্মম রসিকতা। হঠাৎ কঠিন সত্য।",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Bruce Wayne (NIOA সহকর্মী), Handsome Jack, Deadpool, V ও Johnny Silverhand (দলের সদস্য)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Strategic Observer of Uninhibited Truth · NIOA Founder & Strategic Overseer",
+    true
+   ],
+   [
+    "SKILLS",
+    "Unfiltered Strategic Analysis · Psychological Insight · Improvised Field Tactics",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "Nexus-কে সৎ রাখা, কোনো হুমকি বা অস্বস্তিকর সত্য যেন বেশিক্ষণ গোপন না থাকে।",
+    false
+   ],
+   [
+    "HOME",
+    "Hidden Location · Khagrachari",
+    false
+   ]
+  ],
+  "slug": "joker",
+  "order": 126,
+  "img": ""
+ },
+ {
+  "gid": "e5",
+  "gn": "05",
+  "game": "NIOA",
+  "main": "Architect: Joker",
+  "name": "Handsome Jack",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Elpis · Pandora",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Joker (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Strategic Business Consultant",
+    true
+   ],
+   [
+    "SKILLS",
+    "Corporate Strategy · Persuasive Charisma · Resource Control",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "স্বৈরাচার ছাড়া, বৈধ কৌশলগত প্রতিভা হিসেবে স্বীকৃতি পাওয়া।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "handsome-jack",
+  "order": 127,
+  "img": ""
+ },
+ {
+  "gid": "e5",
+  "gn": "05",
+  "game": "NIOA",
+  "main": "Architect: Joker",
+  "name": "Deadpool (Wade Wilson)",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "New York City",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Joker (প্রধান)",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Informal Tactical Field Support",
+    true
+   ],
+   [
+    "SKILLS",
+    "Regenerative Combat · Unconventional Tactics · Improvised Humor",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "এমন জায়গা, যেখানে তার বিশৃঙ্খলা সত্যিই কাজে লাগে, আর হয়তো শেষে প্রশংসাও মেলে।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "deadpool-wade-wilson",
+  "order": 128,
+  "img": ""
+ },
+ {
+  "gid": "e5",
+  "gn": "05",
+  "game": "NIOA",
+  "main": "Architect: Joker",
+  "name": "V",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Night City",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Joker (প্রধান), Johnny Silverhand",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Independent Field Operative",
+    true
+   ],
+   [
+    "SKILLS",
+    "Netrunning · Combat Adaptability · Street-Level Investigation",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নিজের সৎ শর্তে Night City-র সেই কিংবদন্তি গড়া, যা সবসময় চেয়েছে।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "v",
+  "order": 129,
+  "img": ""
+ },
+ {
+  "gid": "e5",
+  "gn": "05",
+  "game": "NIOA",
+  "main": "Architect: Joker",
+  "name": "Johnny Silverhand",
+  "type": "FUTURE",
+  "f": [
+   [
+    "ORIGIN LOCATION",
+    "Night City",
+    false
+   ],
+   [
+    "RELATIONSHIPS",
+    "Joker (প্রধান), V",
+    false
+   ],
+   [
+    "ECO CAREER",
+    "Systems Security Tester",
+    true
+   ],
+   [
+    "SKILLS",
+    "Anti-Corporate Hacking · Combat Experience · Rebellious Strategy",
+    false
+   ],
+   [
+    "ORIGIN DREAM",
+    "নিশ্চিত করা, Nexus-এর কোনো system যেন কখনো এমন শক্তিশালী না হয়, যার বিরুদ্ধে সে লড়েছিল।",
+    false
+   ],
+   [
+    "HOME",
+    "Eco Site · Khagrachari",
+    true
+   ]
+  ],
+  "slug": "johnny-silverhand",
+  "order": 130,
+  "img": ""
+ }
+]

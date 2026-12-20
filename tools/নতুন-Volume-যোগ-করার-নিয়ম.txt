@@ -1,0 +1,9 @@
+নতুন Volume (২, ৩, ৪ ...) যোগ করার নিয়ম
+=====================================
+১. assets/site.json খোলো। "volumes" তালিকায় নতুন Volume-এর তথ্য যোগ করো, যেমন Volume ২:
+     { "id": 2, "roman": "II", "bn": "বাংলা নাম", "en": "English Name", "tag": "এক লাইনের বর্ণনা", "status": "চলমান" }
+   (গল্প এখনো শুরু না হলে "status": "শীঘ্রই" লেখো। Homepage-এ ওই Volume ধূসর দেখাবে।)
+২. অধ্যায়ের ফাইল আগের মতোই stories/ ফোল্ডারে রাখো। শুধু দুটো জিনিস মিলিয়ে দিও:
+   • <title>-এ লেখা থাকবে  "Volume II"  (যেমন: AkD Nexus · Volume II · Chapter 1 · নাম)
+   • অথবা <head>-এর ভেতরে  <meta name="akd-volume" content="2">  যোগ করো।
+৩. GitHub-এ upload করো। বাকি সব নিজে হবে: volume-2.html পাতা, Homepage-এর Volume tab, গল্পের পথ, sitemap।
