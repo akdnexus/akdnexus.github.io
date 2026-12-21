@@ -61,3 +61,5 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .cc p{font-size:13.5px;line-height:1.7;color:#a9a698;margin:0}.cc .cp{margin:0 0 12px}.cc .cp img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
 
 html,body{overflow-x:clip}
+
+.nxh .br{white-space:nowrap}
