@@ -152,22 +152,17 @@ def vol_list(v):
     cs = [c for c in chapters if c['vol'] == v['id']]
     return '<div class="th">' + ''.join('<a class="nd" href="%s"><span class="no">%02d</span><div class="tt"><div class="d">CHAPTER %02d · %s</div><h4>%s</h4><em>%s</em></div><p>%s</p></a>'
             % (c['url'], c['no'], c['no'], html.escape(c['day']), c['bn'], c['en'], c['tag']) for c in cs) + '</div>'
-tpl = P('volume-1.html')
+# প্রতিটা Volume-এর পেজ একই নকশা-ছাঁচ (tools/volume_tpl.html) থেকে বানানো: নতুন Volume-ও একই চেহারা পায়
+vtpl = read(P('tools/volume_tpl.html'))
 for v in volumes:
-    pth = P(v['page'])
-    if not os.path.exists(pth) and os.path.exists(tpl):
-        s = read(tpl).replace('data-vol="1"', 'data-vol="%d"' % v['id']); write(pth, s)
-    if os.path.exists(pth):
-        s = read(pth)
-        s = sub_marker(s, 'vhead', vol_head(v)); s = sub_marker(s, 'vlist', vol_list(v))
-        # Correct static fallback values even before the page's data script runs.
-        cs = [c for c in chapters if c['vol'] == v['id']]
-        s = re.sub(r'(<div class="sec" id="vk">).*?(</div>)',
-                   lambda m: m.group(1) + 'VOLUME %s · %s · %s' %
-                   (v['roman'], html.escape(v.get('days', '')), html.escape(v.get('status', ''))) + m.group(2), s, count=1, flags=re.S)
-        s = re.sub(r'(<div class="meta" id="vm">).*?(</div>)',
-                   lambda m: m.group(1) + '%s অধ্যায়' % bn(len(cs)) + m.group(2), s, count=1, flags=re.S)
-        write(pth, s)
+    cs = [c for c in chapters if c['vol'] == v['id']]
+    static = ''.join('<li><a href="%s">%s</a> · %s</li>' % (c['url'], c['bn'], html.escape(c['day'])) for c in cs) or '<li>শীঘ্রই আসছে</li>'
+    s = vtpl
+    for k, val in {'ID': str(v['id']), 'ROMAN': v['roman'], 'BN': html.escape(v.get('bn', '')), 'EN': html.escape(v.get('en', '')), 'TAG': html.escape(v.get('tag', '')),
+                   'DAYS': html.escape(v.get('days', '')), 'STATUS': html.escape(v.get('status', '')), 'COUNT': bn(len(cs)), 'STATIC': static}.items():
+        s = s.replace('%%' + k + '%%', val)
+    s = sub_marker(s, 'vhead', vol_head(v))
+    write(P(v['page']), s)
 
 # ------------------------------------------------------------ 3. অধ্যায়ের পেজে স্ক্রিপ্ট ও তথ্য বসানো
 ICONS = ('<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">'

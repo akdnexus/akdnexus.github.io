@@ -16,3 +16,21 @@ for(var i=0;i<N;i++)P.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*
 function f(t){if(!run)return;x.clearRect(0,0,W,H);for(var i=0;i<N;i++){var p=P[i];p.y-=p.v;p.x+=Math.sin(t/2600+p.s)*.18;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}
 var a=.25+.55*Math.abs(Math.sin(t/1800+p.s));x.fillStyle=(p.b?'rgba(120,160,255,':'rgba(230,196,119,')+a+')';x.beginPath();x.arc(p.x,p.y,p.r,0,6.3);x.fill()}requestAnimationFrame(f)}
 document.addEventListener('visibilitychange',function(){var v=!document.hidden;if(v&&!run){run=true;requestAnimationFrame(f)}run=v});requestAnimationFrame(f)})();
+/* Residents (Master File III): game ধরে ভাঁজ + খোঁজা, যাতে ৮৫ পর্দা লম্বা পাতা ছোট হয় */
+(function(){var done=false;function resid(){if(done)return;var gs=document.querySelectorAll('.game');if(!gs.length||!/residents\.html/.test(location.pathname))return;done=true;var G=[];
+gs.forEach(function(g){var gr=g.nextElementSibling;if(!gr||!gr.classList.contains('grid'))return;gr.hidden=true;g.setAttribute('role','button');g.tabIndex=0;g.setAttribute('aria-expanded','false');var n=gr.querySelectorAll('.rc').length;var s=document.createElement('span');s.className='gc';s.innerHTML=n+' জন <i aria-hidden="true">＋</i>';g.appendChild(s);
+function tg(open){var o=open===undefined?gr.hidden:open;gr.hidden=!o;g.setAttribute('aria-expanded',o);s.querySelector('i').textContent=o?'－':'＋'}
+g.onclick=function(){tg()};g.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}};G.push({g:g,gr:gr,tg:tg,cards:[].slice.call(gr.querySelectorAll('.rc')),wrap:g.parentElement})});
+if(!G.length)return;var bar=document.createElement('div');bar.className='rtool';bar.innerHTML='<input type="search" placeholder="চরিত্র বা game খোঁজো" aria-label="চরিত্র বা game খোঁজো"><button type="button" data-a="1">সব খোলো</button><button type="button" data-a="0">সব বন্ধ</button>';G[0].wrap.parentElement.insertBefore(bar,G[0].wrap);
+bar.onclick=function(e){var b=e.target.closest('button');if(!b)return;G.forEach(function(x){x.tg(b.dataset.a==='1')})};
+bar.querySelector('input').oninput=function(){var q=this.value.trim().toLowerCase();G.forEach(function(x){if(!q){x.wrap.hidden=false;x.cards.forEach(function(c){c.hidden=false});x.tg(false);return}var gb=x.g.querySelector('b'),gm=(gb?gb.textContent:'').toLowerCase().indexOf(q)>-1,hit=0;x.cards.forEach(function(c){var ok=gm||c.textContent.toLowerCase().indexOf(q)>-1;c.hidden=!ok;if(ok)hit++});x.wrap.hidden=!hit;x.tg(hit>0)})}}
+document.addEventListener('DOMContentLoaded',resid);addEventListener('load',resid);setTimeout(resid,600)})();
+/* A11Y: পড়ার-যন্ত্র (screen reader) আর কিবোর্ডের জন্য ছোট ঠিকঠাক */
+(function(){function f(){var b=document.body;
+[].forEach.call(b.querySelectorAll(':scope>header:not(.nxh)'),function(e){e.setAttribute('role','region');e.setAttribute('aria-label','পাতার শিরোনাম')});
+[].forEach.call(b.querySelectorAll(':scope>footer:not(.nxf)'),function(e){e.setAttribute('role','region');e.setAttribute('aria-label','পাতার শেষ অংশ')});
+var nv=b.querySelectorAll('nav:not(.ln):not(.nxs):not(.qk):not(.vs):not(.nxf nav),[role=navigation]:not(nav)');[].forEach.call(nv,function(n,i){if(!n.getAttribute('aria-label')||[].some.call(nv,function(o,k){return k<i&&o.getAttribute('aria-label')===n.getAttribute('aria-label')}))n.setAttribute('aria-label',(n.getAttribute('aria-label')||'পাতার মেনু').replace(/ \(\d+\)$/,'')+(i?' ('+(i+1)+')':''))});
+if(!b.querySelector('h1')){var h=b.querySelector('main h2,h2');if(h){h.setAttribute('role','heading');h.setAttribute('aria-level','1')}}
+if(!b.querySelector('main,[role=main]')){var best=null,bl=0;[].forEach.call(b.children,function(e){if(/^(SCRIPT|STYLE|HEADER|FOOTER|NAV|CANVAS|LINK|NOSCRIPT)$/.test(e.tagName)||e.classList.contains('nxs')||e.classList.contains('skip'))return;var l=(e.textContent||'').length;if(l>bl){bl=l;best=e}});if(best&&bl>400)best.setAttribute('role','main')}
+[].forEach.call(b.querySelectorAll('svg[role="img"]'),function(s){if(s.querySelector('[tabindex],a,button'))s.setAttribute('role','group')})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();setTimeout(f,1500)})();

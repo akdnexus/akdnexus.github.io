@@ -63,3 +63,16 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 html,body{overflow-x:clip}
 
 .nxh .br{white-space:nowrap}
+
+/* Residents ভাঁজ */
+.grid[hidden],.rc[hidden]{display:none!important}.game{cursor:pointer;position:relative;display:flex!important;align-items:center;gap:12px;transition:.3s}.game>div:nth-child(2){flex:1;min-width:0}.game:hover{background:#f3d68a14}.game:focus-visible{outline:3px solid #f3d68a;outline-offset:2px}
+.game .gc{flex:none;margin-left:auto;font:600 14px 'Noto Serif Bengali',serif;color:#f3d68a;white-space:nowrap;border:1px solid #f3d68a66;padding:2px 12px}.game .gc i{font-style:normal;font-size:20px;margin-left:8px}
+.rtool{position:sticky;top:58px;z-index:20;display:flex;gap:10px;flex-wrap:wrap;max-width:1120px;margin:0 auto;padding:12px 18px;background:#0b1015ee;border-bottom:1px solid #f3d68a33}
+.rtool input{flex:1 1 220px;background:#0e161c;border:1px solid #f3d68a66;color:#f4eedd;padding:10px 14px;font:inherit;font-size:16px}.rtool button{background:none;border:1px solid #f3d68a66;color:#f3d68a;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}.rtool button:hover{background:#f3d68a;color:#17110a}
+/* Master File: সিনেমার মতো শিরোনাম-দৃশ্য (Volume পাতার সাথে মিল) */
+body>header.hero{position:relative;isolation:isolate;overflow:hidden}
+body>header.hero:before{content:"";position:absolute;inset:-8%;z-index:-2;background:url(../images/cover.webp) 60% 30%/cover;background:url(/images/cover.webp) 60% 30%/cover;filter:blur(10px) brightness(.4) saturate(1.3)}
+body>header.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b1015f2,#0b1015b0 60%,#0b101566),linear-gradient(0deg,#0b1015,transparent 40%)}
+body>header.hero h1{text-shadow:0 4px 40px #000}
+.rc,.card{position:relative;transition:transform .3s,border-color .3s,box-shadow .3s}.rc:hover,.card:hover{transform:translateY(-4px);border-color:#f3d68a!important;box-shadow:0 12px 34px #000a}
+.rc:before,.card:before{content:"";position:absolute;left:-1px;top:-1px;width:16px;height:16px;border:2px solid #f3d68a;border-right:0;border-bottom:0;opacity:.7;pointer-events:none}
