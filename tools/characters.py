@@ -71,7 +71,7 @@ def run():
                      '<script type="application/ld+json">%s</script>' % ld) +
                 '<main class="chp"><nav class="bc" aria-label="পথ"><a href="../index.html">হোম</a> / <a href="../characters.html">চরিত্র</a> / <span>%s</span></nav>'
                 '<article class="chg"><figure class="chf">%s</figure><div><span class="eb">%s · %s</span><h1>%s</h1><p class="gm"><a href="../characters.html#%s">%s</a>%s</p><dl>%s</dl></div></article>'
-                '<nav class="chn" aria-label="পাশের চরিত্র">%s<a class="c" href="../characters.html">সব চরিত্র</a></nav></main></body></html>'
+                '<nav class="chn" aria-label="পাশের চরিত্র">%s<a class="c" href="../characters.html">সব চরিত্র</a><a href="../index.html">⌂ হোম</a></nav></main></body></html>'
                 % (e(c['name']), ph(c, True), e(c['type']), e(TYPE_BN.get(c['type'], '')), e(c['name']), e(c['gid']), e(c['game']),
                    (' · ' + e(c['main'])) if c['main'] else '', rows, nav))
         page = page.replace('</body>', '<script src="../assets/nx.js"></script><script src="../assets/premium.js"></script></body>')

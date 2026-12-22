@@ -76,3 +76,13 @@ body>header.hero:after{content:"";position:absolute;inset:0;z-index:-1;backgroun
 body>header.hero h1{text-shadow:0 4px 40px #000}
 .rc,.card{position:relative;transition:transform .3s,border-color .3s,box-shadow .3s}.rc:hover,.card:hover{transform:translateY(-4px);border-color:#f3d68a!important;box-shadow:0 12px 34px #000a}
 .rc:before,.card:before{content:"";position:absolute;left:-1px;top:-1px;width:16px;height:16px;border:2px solid #f3d68a;border-right:0;border-bottom:0;opacity:.7;pointer-events:none}
+
+/* ফিল্টার-বার: menu লুকালে ওপরে উঠে আসে, কখনও ভাসে না, পেছনের কিছু ভেসে ওঠে না */
+.chs,.rtool{top:58px!important;background:#0b1015!important;transition:top .35s;box-shadow:0 10px 24px #000b}body.nxhid .chs,body.nxhid .rtool{top:0!important}
+.chs{margin-left:-20px!important;margin-right:-20px!important;padding-left:20px!important;padding-right:20px!important}
+/* হোম / ফিরে যাও */
+.nxfab{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:45;display:flex;gap:8px}
+.nxfab button,.nxfab a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#0b1015f2;border:1px solid #f3d68a88;color:#f3d68a;font:600 14px 'Noto Serif Bengali',serif;cursor:pointer;text-decoration:none;backdrop-filter:blur(8px);transition:.25s}
+.nxfab svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.nxfab button:hover,.nxfab a:hover{background:#f3d68a;color:#17110a}
+.nxfab button:focus-visible,.nxfab a:focus-visible{outline:3px solid #f3d68a;outline-offset:2px}
+@media(max-width:560px){.nxfab span{display:none}.nxfab button,.nxfab a{padding:12px}}
