@@ -48,14 +48,20 @@ for f in sorted(files, key=nat):
     name = mc.group(2).strip() if mc else (class_text(t, 'bn') or title)
     mv = re.search(r'Volume\s+([IVX]+|\d+)', title)
     mm = re.search(r'<meta name="akd-volume" content="(\d+)"', t)
-    vol = int(mm.group(1)) if mm else (roman_to_int(mv.group(1)) if mv and mv.group(1).isalpha() else int(mv.group(1)) if mv else 1)
+    ml = re.search(r'Volume\s+([IVX]+|\d+)', class_text(t, 'vol'), re.I)
+    def _vnum(g): return roman_to_int(g) if g.isalpha() else int(g)
+    if mm: vol = int(mm.group(1))
+    elif mv: vol = _vnum(mv.group(1))
+    elif ml: vol = _vnum(ml.group(1))
+    else: vol = chapters[-1]['vol'] if chapters else 1   # কিছুই লেখা না থাকলে আগের অধ্যায়ের Volume-ই ধরা হয়
     day_raw = class_text(t, 'day')
     year = ''
     my = re.search(r'YEAR\s*(\d+)', day_raw)
     if my: year = my.group(1)
     day = re.sub(r'^YEAR\s*\d+\s*·\s*', '', day_raw).replace(' – DAY ', ' – ')
+    _mb = re.search(r'<meta name="akd-volume-bn" content="([^"]*)"', t); _mt = re.search(r'<meta name="akd-volume-tag" content="([^"]*)"', t)
     chapters.append(dict(vol=vol, num=num, day=day, year=year, bn=name, en=class_text(t, 'en'),
-                         tag=class_text(t, 'tag'), url='stories/' + f))
+                         tag=class_text(t, 'tag'), url='stories/' + f, _vbn=_mb.group(1) if _mb else '', _vtag=_mt.group(1) if _mt else ''))
 chapters.sort(key=lambda c: (c['vol'], c['num']))
 for _i, _c in enumerate(chapters):
     _c['no'] = sum(1 for x in chapters[:_i + 1] if x['vol'] == _c['vol'])
@@ -83,11 +89,15 @@ for _vid in sorted({c['vol'] for c in chapters} - {v['id'] for v in site['volume
         if _c['vol'] == _vid:
             _lab = class_text(read(P(_c['url'])), 'vol'); break
     _en = (_lab.split('·', 1)[1].strip() if '·' in _lab else '').title()
-    site['volumes'].append({'id': _vid, 'roman': ROMAN[_vid] if _vid < len(ROMAN) else str(_vid), 'bn': _en or ('Volume %d' % _vid), 'en': _en,
-                            'tag': 'নতুন Volume-এর গল্প চলছে।', 'status': 'চলমান', '_auto_vol': True})
-    print('নোট: Volume %d site.json-এ ছিল না, নিজে বানানো হলো। assets/site.json-এ নাম-বর্ণনা ঠিক করে দিও।' % _vid)
-volumes = []
+    _first = next(c for c in chapters if c['vol'] == _vid)
+    site['volumes'].append({'id': _vid, 'roman': ROMAN[_vid] if _vid < len(ROMAN) else str(_vid), 'bn': _first['_vbn'] or _en or ('Volume %d' % _vid), 'en': _en,
+                            'tag': _first['_vtag'] or 'নতুন Volume-এর গল্প চলছে।', '_auto_vol': True})
+    print('নোট: Volume %d নিজে বানানো হলো (অধ্যায়ের লেখা থেকে)।' % _vid)
+_last_active = max([c['vol'] for c in chapters] or [1])
 for v in site['volumes']:
+    if not v.get('status'): v['status'] = 'চলমান' if v['id'] >= _last_active else 'সমাপ্ত'
+volumes = []
+for v in sorted(site['volumes'], key=lambda x: x['id']):
     cs = [c for c in chapters if c['vol'] == v['id']]
     nums = [n for c in cs for n in daynums(c['day'])]
     yr = next((c['year'] for c in cs if c['year']), '01')
