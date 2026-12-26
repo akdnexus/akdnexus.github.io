@@ -1,0 +1,110 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>সোনালি দরজার আগে · AkD Nexus</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600;700&family=Cinzel:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#eee8dc;--gold:#f2c96d;--night:#0c1230;--rose:#e79a86;--leaf:#9fcf9a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--night);color:var(--ink);font:1.13rem/2 "Noto Serif Bengali",serif}
+header{min-height:100svh;display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;position:relative;overflow:hidden}
+header svg{width:min(240px,62vw);fill:none;stroke:var(--gold);stroke-width:1.5}
+header path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3s .3s forwards ease-in-out}
+header .crack{stroke-width:2.5;filter:drop-shadow(0 0 6px var(--gold));animation-delay:2.4s}
+@keyframes draw{to{stroke-dashoffset:0}}
+h1{font-size:clamp(2.1rem,10vw,3.8rem);line-height:1.4;color:var(--gold)}
+header small{font:500 .85rem/2 Cinzel,serif;letter-spacing:.08em}
+header a,footer a{color:var(--gold)}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main,footer{position:relative;z-index:1}
+section{padding:72px 24px;transition:background .5s}
+section>*{max-width:34rem;margin-left:auto;margin-right:auto}
+.dawn{background:linear-gradient(#0c1230,#1b1d44 70%,#4a2f4f)}
+.roof{background:linear-gradient(#4a2f4f,#5a3a30 12%,#2e2a24 85%,#0c1230)}
+.night{background:#070a1c}
+.gold{background:radial-gradient(ellipse at 50% 45%,#2a2012,#050611 70%);min-height:100svh}
+h2{font-size:.95rem;font-weight:400;color:var(--gold);text-align:center;margin-bottom:48px}
+p{margin-bottom:1.5em}
+.who{display:block;font-size:.8rem;font-weight:700;color:var(--rose)}
+.akd .who{color:var(--gold)}
+.say{padding-left:14px;border-left:2px solid var(--rose)}.akd{border-color:var(--gold)}
+.key{font-size:1.4rem;margin-top:3em;margin-bottom:3em}
+.roof .key{text-shadow:0 0 24px #e79a8688}
+.answer{font-size:clamp(2rem,9vw,3rem);font-weight:700;text-align:center;color:var(--gold);margin:2.5em auto;text-shadow:0 0 18px #f2c96d99}
+.shelf{display:flex;gap:3px;justify-content:center;height:46px;margin-bottom:56px}
+.shelf i{flex:1;max-width:8px;background:#3a3122;border-radius:1px}
+.shelf.on i{animation:lit .5s forwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes lit{to{background:var(--gold);box-shadow:0 0 10px var(--gold)}}
+.js .r{opacity:0;transform:translateY(10px);transition:opacity .9s,transform .9s}
+.js .r.on{opacity:1;transform:none}
+.js .answer{clip-path:inset(0 100% 0 0);transform:none;transition:clip-path 2.6s .5s,opacity .3s}
+.js .answer.on{clip-path:inset(-30% -5% -30% -5%)}
+footer{text-align:center;padding:64px 24px 96px}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}canvas{display:none}}
+.office{background:linear-gradient(#0c1230,#23384a 15%,#1d2c3c 85%,#070a1c)}
+header path{stroke-width:4;filter:drop-shadow(0 0 6px var(--gold))}
+.rub{fill:var(--rose);stroke:none;opacity:0;animation:rub 3s 3.4s ease-in-out}
+@keyframes rub{10%,90%{opacity:.9}25%,65%{transform:translateX(190px)}45%,85%{transform:translateX(10px)}}
+.drop{width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 24px var(--gold);margin-bottom:56px}
+.drop.on{animation:fall 1.4s ease-in}
+@keyframes fall{from{transform:translateY(-60px);opacity:0}}
+.ink{font-size:1.6rem;font-weight:700;text-align:center;color:var(--gold);margin-top:2em;margin-bottom:2em;text-shadow:0 0 14px #f2c96d88}
+.js .ink{transform:none;clip-path:inset(0 100% 0 0);opacity:1;transition:clip-path 2.4s}
+.js .ink.on{clip-path:inset(-30% -5% -30% -5%)}
+.lake{background:linear-gradient(#0c1230,#5a3a4e 25%,#1f3650 80%,#070a1c)}
+.drop.pen{width:100%;max-width:22rem;height:auto;margin:48px auto;background:none;border-radius:0;box-shadow:none}
+.drop.pen.on{animation:none}.pen svg{display:block;width:100%;overflow:visible}
+.pen rect{fill:#f4efe4}.pen path{stroke:#8a8274;stroke-width:3;fill:none}
+.pen .sign{stroke:#c0392b;stroke-dasharray:5 5}.pen .nib path{fill:#2b2f48;stroke:var(--gold);stroke-width:2}
+.pen.on .nib{animation:putdown 4s .6s ease-in-out forwards}
+@keyframes putdown{0%{transform:translate(20px,-30px)}45%{transform:translate(0,0)}60%{transform:translate(0,0)}100%{transform:translate(70px,16px) rotate(8deg)}}
+.pen.on .nib{animation:signit 4s .6s ease-in-out forwards}@keyframes signit{0%{transform:translate(0,-30px)}30%{transform:translate(-8px,2px)}55%{transform:translate(20px,-4px)}80%{transform:translate(45px,2px)}100%{transform:translate(70px,0)}}.pen.on .sign{stroke:var(--gold);stroke-dasharray:0;stroke-width:5}
+.who-card{text-align:center;border:1px solid var(--gold);border-radius:14px;padding:22px;margin-top:2.5em;margin-bottom:2.5em;box-shadow:0 0 30px #f2c96d44}
+.who-card small{display:block;color:var(--rose)}.who-card strong{display:block;color:var(--gold);font:700 clamp(1.5rem,7vw,2.2rem)/1.8 "Noto Serif Bengali",serif}
+.office{background:linear-gradient(#0c1230,#23384a 15%,#1d2c3c 85%,#070a1c)}
+.drop.fx{width:100%;max-width:22rem;height:auto;margin:40px auto;background:none;border-radius:0;box-shadow:none}.drop.fx.on{animation:none}.fx svg{display:block;width:100%}
+.fx .ln{fill:none;stroke:var(--ink);stroke-width:3}.fx.on .cart{animation:roll 2.4s .4s cubic-bezier(.5,0,1,1) forwards}@keyframes roll{to{transform:translate(137px,32px)}}
+.ring{fill:none;stroke:#8a7a55;stroke-width:7}.fx.on .ring{animation:warm 2.5s ease-in-out infinite}@keyframes warm{50%{stroke:#ffd36b;filter:drop-shadow(0 0 16px #ff9a3c)}}
+.lid{transform-origin:60px 125px;transition:transform 1.5s 2s}.fx.on .lid{transform:rotate(-24deg)}.fx.on .lk{animation:unlock .4s calc(var(--i)*.5s + .4s) forwards}@keyframes unlock{to{fill:#3a3122}}.pic{opacity:0}.fx.on .pic{animation:lift 2s 3.2s forwards}@keyframes lift{to{opacity:1;transform:translateY(-70px)}}
+.st{opacity:0}.fx.on .st{animation:born2 .5s calc(var(--i)*.5s) forwards}@keyframes born2{to{opacity:1}}
+.fl{fill:var(--gold);opacity:0;transform-origin:160px 118px;filter:drop-shadow(0 0 14px var(--gold))}.fx.on .fl{animation:born 2s .5s forwards}@keyframes born{from{opacity:0;transform:scale(.1)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.fl{opacity:1}.fx .cart{transform:translate(137px,32px)}}
+.notif{max-width:20rem;margin-top:2em;margin-bottom:2em;padding:16px 20px;border-radius:16px;background:#f4efe4;color:#1b1d2a;font-weight:700;box-shadow:0 8px 30px #0008}.notif b{display:inline-block;width:28px;height:28px;border-radius:50%;background:#2e8b57;color:#fff;text-align:center;line-height:28px;margin-right:8px}
+.sigbox svg{display:block;width:100%;background:#f4efe4;border-radius:10px;box-shadow:0 0 34px #f2c96d88}.sigbox .rule{stroke:#8a8274;stroke-width:2}.sigbox text{font:italic 700 58px Cinzel,serif;fill:transparent;stroke:#1d2a6b;stroke-width:1.5;stroke-dasharray:300;stroke-dashoffset:300}.sigbox .flo{fill:none;stroke:#c99a2e;stroke-width:4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.sigbox.on text{animation:sig 2.6s .3s forwards}.sigbox.on .flo{animation:draw 1.2s 2.6s forwards}@keyframes sig{75%{fill:transparent}to{stroke-dashoffset:0;fill:#1d2a6b}}
+@media(prefers-reduced-motion:reduce){.sigbox text{stroke-dashoffset:0;fill:#1d2a6b}.sigbox .flo{stroke-dashoffset:0}}
+.drop.tok,.drop.let{width:100%;max-width:20rem;height:auto;margin:40px auto;background:none;border-radius:0;box-shadow:none}.drop.tok.on,.drop.let.on{animation:none}.tok svg,.let svg{display:block;width:100%}
+.tok circle{fill:none;stroke:var(--gold);stroke-width:3}.tok .d{stroke:none;fill:var(--c);opacity:0}.tok.on .d{animation:born2 .6s var(--t) forwards}@keyframes born2{to{opacity:1;filter:drop-shadow(0 0 9px var(--c))}}
+.let rect{fill:#f4efe4}.let path{fill:#2b2f48;stroke:var(--gold);stroke-width:2}.let.on g{animation:lay 3s .4s ease-out forwards}.let g{opacity:0}@keyframes lay{from{opacity:0;transform:translateY(-45px) rotate(-25deg)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.tok .d,.let g{opacity:1}}
+.drop.w24,.drop.m24,.drop.c24{width:100%;max-width:22rem;height:auto;margin:48px auto;background:none;border-radius:0;box-shadow:none}.drop.w24.on,.drop.m24.on,.drop.c24.on{animation:none}
+.w24 svg,.m24 svg,.c24 svg{display:block;width:100%;overflow:visible}.w24{max-width:14rem!important}
+.palm{fill:#c99a7a33;stroke:#c99a7a;stroke-width:3}.dr{fill:#ffd36b;opacity:0;filter:drop-shadow(0 0 6px #ffd36b)}.w24.on .dr{animation:fall24 1s var(--t) ease-in forwards}@keyframes fall24{20%{opacity:1}90%{opacity:1}to{opacity:0;transform:translateY(170px)}}
+.pool{fill:#ffd36b;opacity:0;transform-origin:103px 190px;filter:drop-shadow(0 0 14px #ffd36b)}.w24.on .pool{animation:sink 4s 1.2s forwards}@keyframes sink{30%,55%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.05)}}
+.rip{fill:none;stroke:#ffd36b;opacity:0;transform-origin:103px 190px}.w24.on .rip{animation:rip 1.6s 5s forwards}@keyframes rip{from{opacity:.9;transform:scale(.2)}to{opacity:0;transform:scale(4)}}
+.hp{fill:var(--gold);opacity:.08;stroke:var(--gold);stroke-width:3}.m24.on .hp{animation:hp 7s forwards}@keyframes hp{10%,70%{opacity:1;filter:drop-shadow(0 0 16px var(--gold))}100%{opacity:.08}}
+.th,.fr,.beam{fill:none;stroke:#fff0bd;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 8px var(--gold))}.m24.on .th{animation:draw 2s 1s forwards}.m24.on .fr{animation:draw 2s 2.8s forwards}
+.gl{fill:#9fc4e8;opacity:0}.m24.on .gl{animation:glass 3s 4.8s forwards}@keyframes glass{to{opacity:.55}}
+.ch{fill:#8d8a84}.c24.on .beam{animation:draw 2.4s .3s forwards}.c24.on .ch{animation:white 2s 2.4s forwards}@keyframes white{to{fill:#fdfaf2;filter:drop-shadow(0 0 16px #fff)}}
+.air{text-align:center;font-size:1.5rem;font-weight:700;color:#fdfaf2;text-shadow:0 0 16px #fff,0 0 30px var(--gold)}
+@media(prefers-reduced-motion:reduce){.th,.fr,.beam{stroke-dashoffset:0}.gl{opacity:.55}}
+.drop.n25,.drop.t25{width:100%;max-width:22rem;height:auto;margin:48px auto;background:none;border-radius:0;box-shadow:none}.drop.n25.on,.drop.t25.on{animation:none}
+.drop.n25{border:3px solid var(--gold);height:220px;display:grid;place-content:center;overflow:hidden;background:#0e1830}
+.n25 b{font:700 5.5rem Cinzel,serif;color:var(--gold);transform:scale(.15);opacity:0}.n25.on b{animation:grow 4s .4s forwards}@keyframes grow{to{transform:scale(1);opacity:1;text-shadow:0 0 20px var(--gold),0 0 60px var(--gold)}}
+.t25 svg{display:block;width:100%}.t25 .hole{fill:#020308}.t25 path:not(.hole){fill:none;stroke:var(--gold);stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 6px var(--gold))}
+.t25.on path:not(.hole){animation:draw 4s .3s forwards}.t25 circle{fill:var(--gold)}
+@media(prefers-reduced-motion:reduce){.n25 b{transform:none;opacity:1}.t25 path{stroke-dashoffset:0}}
+</style></head><body><canvas aria-hidden="true"></canvas>
+<header>
+<svg viewBox="0 0 220 150" aria-hidden="true"><path pathLength="1" d="M20 30H200V125H20ZM20 30L110 90L200 30M20 125L85 74M200 125L135 74"/><path class="crack" pathLength="1" d="M110 90m-13 0a13 13 0 1 0 26 0a13 13 0 1 0-26 0"/></svg>
+<small>Volume 1 · Chapter 25<br>Year 01 · Day 059</small>
+<h1>সোনালি দরজার আগে</h1>
+<p>সোনালি দরজার আগে</p>
+</header><main><section class="night"><h2>DAY 059 · রাত ১:০০ · ঢাকা · AkD-র ঘর</h2><p class="r">মোটা কাগজটার অর্ধেক ভরে গেছে।</p><p class="r">AkD-র ডান হাতের তালু কাঁপছে। একবার না, বারবার। অক্ষর বেঁকে যায়, লাইন নেমে যায়।</p><p class="r">সে বাঁ হাত দিয়ে ডান কবজিটা চেপে ধরল।</p><p class="r say akd"><span class="who">AkD</span>“আজ না থামি।”</p><p class="r key">তালু জ্বলে যাচ্ছে, আঙুল অবশ হয়ে আসছে। তবু কলম থামল না। এতদিন যে কথা সে ধরে নিয়েছিল পৌঁছে গেছে, সেগুলো আর ধরে নিয়ে রাখবে না।</p><p class="r">শেষ লাইনের নিচে সে একটু থামল।</p><p class="r">পুরো নাম লিখবে?</p><p class="r">সে লিখল তিনটা অক্ষর।</p><div class="r who-card"><strong>AkD</strong></div></section><section class="night"><h2>DAY 059 · রাত ৩:৩০ · ঢাকা · AkD-র ঘর</h2><p class="r">ফাটা আয়নার steel আলমারি খুলে সে একটা পুরোনো envelope বের করল।</p><p class="r">চিঠি ভাঁজ করে ভেতরে রাখল। ওপরে কোনো ঠিকানা লিখল না। লেখার মতো কিছু জানা নেই।</p><p class="r">তারপর envelope হাতে ছাদে উঠল।</p><p class="r">পাখিদের পানির পাত্রের পাশে সে সেটা রাখল, যেখানে রোজ কেউ না কেউ আসে। একটা ছোট পাথর চাপা দিল, যাতে বাতাসে না ওড়ে।</p><p class="r say akd"><span class="who">AkD</span>“যিনি নিতে পারেন, নিয়ে যান। না পারলে থাক।”</p><p class="r">সে রেলিংয়ে হাত রেখে দাঁড়িয়ে রইল।</p><p class="r">নিচে তার অন্ধকার ঘরে আলমারির ফাটা আয়নাটা নিজে থেকে জ্বলে উঠল।</p><p class="r">সে দেখল না।</p><p class="r">খালার ঘরে তখনো বাতি। জানালার পর্দার ফাঁকে দেখা গেল, তিনি একটা ব্যাগ খুলে কাপড় ভাঁজ করে রাখছেন। ওষুধের পাতা। চশমার খাপ। একটা গামছা।</p><p class="r">AkD অনেকক্ষণ তাকিয়ে রইল। এত রাতে ব্যাগ কেন?</p><p class="r key">সে ডাকল না। নিঃশব্দে নিজের ঘরে নেমে গেল।</p></section><section class="gold"><h2>DAY 059 · রাত ৩:৩২ · খাগড়াছড়ি · গুহার Hall room</h2><p class="r">পাঁচটা চেয়ারের সামনে আয়নাটা জেগে উঠল।</p><p class="r">তাতে প্রথমে কিছু ঝাপসা লাইন। একটাও পড়া যায় না। আয়না নিজেই সেগুলো ঢেকে রাখল।</p><p class="r">তারপর শুধু নিচের তিনটা অক্ষর বড় হতে লাগল। বড়, আরও বড়, পুরো আয়না জুড়ে সোনা।</p><div class="drop n25" role="img" aria-label="আয়না জুড়ে AkD নামটা সোনালি অক্ষরে বড় হতে থাকে"><b>AkD</b></div><div class="r who-card"><strong>AkD</strong></div><p class="r">পাঁচজন একে একে উঠে দাঁড়াল।</p><p class="r">Gwyn তাঁর ডান হাতের দিকে তাকালেন। Harley ঠোঁট নাড়িয়ে নামটা একবার বলল, শব্দ ছাড়া।</p><p class="r">আয়না কালো হয়ে গেল।</p></section><section class="roof"><h2>DAY 059 · ভোর ৪:০০ · ঢাকা · AkD-র ছাদ</h2><p class="r">একটা শিশিরের ফোঁটা শূন্যে থেমে রইল।</p><p class="r">Ultimecia পাথরটা সরিয়ে envelope-টা তুলল। খুলল না, আলোর দিকে ধরেও দেখল না।</p><p class="r">পাশের ছাদের দিকে সে একবার মাথা নোয়াল।</p><p class="r">তারপর ফোঁটাটা পড়ল, আর ছাদে শুধু পাখির পাত্র।</p></section><section class="gold"><h2>DAY 059 · ভোর ৪:২০ · খাগড়াছড়ি · গুহার Hall room</h2><p class="r">Envelope-টা গোল টেবিলের মাঝখানে।</p><p class="r say akd key"><span class="who">Gwyn</span>“যার কাছে লেখা, তার কাছে যাবে। ভেতরে কী আছে, আমরা পড়ব না।”</p><p class="r say"><span class="who">Ultimecia</span>“আমরা শুধু পৌঁছে দেব।”</p><p class="r say"><span class="who">Arlecchino</span>“সে পড়বে কি না, আসবে কি না, সেটা আমাদের হাতে নেই।”</p><p class="r">সবাই মাথা নাড়ল।</p><p class="r say"><span class="who">Harley</span>“সে যদি ভয় পায়?”</p><p class="r">Ultimecia তার দিকে তাকাল।</p><p class="r say key"><span class="who">Ultimecia</span>“তাহলে আমার সাথে তুমিও যাবে। যাবে তো?”</p><p class="r say"><span class="who">Harley</span>“যাব।”</p><p class="r">Joker-এর চেয়ার থেমে ছিল।</p><p class="r say"><span class="who">Joker</span>“একদিন ছেলেটাকে সব জানাতে হবে। আমরা তাকে দেখছি। না বলে তার চিঠি নিয়ে এলাম।”</p><p class="r">অনেকক্ষণ কেউ কথা বলল না।</p><p class="r say akd key"><span class="who">Gwyn</span>“তাই হবে।”</p></section><section class="gold"><h2>DAY 059 · ভোর ৫:০০ · খাগড়াছড়ি · গুহার সুড়ঙ্গমুখ</h2><p class="r say akd"><span class="who">Gwyn</span>“আর আমি মাটির নিচে যাব। বলেছিলাম, সময় হলে।”</p><p class="r">তিনি Arlecchino-র দিকে তাকালেন।</p><p class="r say akd"><span class="who">Gwyn</span>“তোমাদের বলা হয়নি, সে আমার জন্য একটা সুড়ঙ্গ কেটে রেখেছে। দেখি, আমার আলোটা বাড়াতে পারি কি না। তোমরা চারজন সব সামলিও।”</p><p class="r">Harley-র ঠোঁট কাঁপল।</p><p class="r say"><span class="who">Harley</span>“ফিরবে তো?”</p><p class="r">Arlecchino উত্তরের আগেই হাঁটু গেড়ে বসল। একটা সরু সুতো Gwyn-এর কোমরে বাঁধল।</p><p class="r say"><span class="who">Arlecchino</span>“যতদিন এই সুতো আপনার সাথে, এর এই মাথা জ্বলবে। ওপর থেকে আমরা জানব, আপনি নিরাপদ।”</p><p class="r key">Gwyn সবার মুখের দিকে তাকালেন। কত যুগ পর কেউ তাঁর ফেরা নিয়ে ভাবছে। তিনি মুচকি হাসলেন।</p><p class="r">Joker একটা বাঁকা চেয়ার টেনে সুড়ঙ্গের মুখে বসল।</p><p class="r say"><span class="who">Joker</span>“আমি এখানেই অপেক্ষা করব। চিন্তা কোরো না।”</p><p class="r">Gwyn অন্ধকারে নেমে গেলেন। সুতোটা জ্বলতে জ্বলতে তাঁর পিছু পিছু লম্বা হতে থাকল।</p><p class="r">Arlecchino আরও দুটো সুতো বের করল। একটা Ultimecia-র কবজিতে, একটা Harley-র।</p><div class="drop t25" role="img" aria-label="জ্বলন্ত সুতো সুড়ঙ্গের নিচে নামতে থাকে, আর দুটো সুতো বাইরে চলে যায়"><svg viewBox="0 0 300 240"><path class="hole" d="M95 240Q90 150 150 140Q210 150 205 240Z"/><path pathLength="1" d="M150 10C175 60 130 90 150 140S140 210 150 235"/><path pathLength="1" d="M150 10C90 30 60 20 5 45"/><path pathLength="1" d="M150 10C210 30 240 20 295 45"/><circle cx="150" cy="10" r="7"/></svg></div><p class="r">Envelope হাতে দুজন ঝরণার পর্দা পেরিয়ে গেল।</p></section><section class="night"><h2>DAY 059 · রাত ১:৩০ · Lucerne · Claire-এর জানালা (ঢাকায় ভোর ৫:৩০)</h2><p class="r">Claire ঘুমায়নি। সাদা ফুলটায় পানি দিচ্ছে।</p><p class="r key">সে জানে না, কেউ রওনা হয়েছে।</p></section><section class="roof"><h2>DAY 059 · ভোর ৫:৪০ · ঢাকা · AkD আর খালার ছাদ</h2><p class="r">দুটো কাপে চা।</p><p class="r">খালার পায়ের কাছে গোছানো ব্যাগ।</p><p class="r say akd"><span class="who">AkD</span>“ব্যাগ কেন, খালা?”</p><p class="r">খালা কাপটা তার দিকে বাড়িয়ে দিলেন।</p><p class="r say key"><span class="who">খালা</span>“চা ঠান্ডা হচ্ছে।”</p><p class="r">AkD কাপ ধরল। তার ডান হাত তখনো একটু একটু কাঁপছে।</p><p class="r">পানির পাত্রের পাশে শুধু ছোট পাথরটা পড়ে আছে।</p></section><section class="gold"><h2>DAY 059 · ভোর ৫:৪০ · খাগড়াছড়ি · গুহা</h2><p class="r">গুহায় এখন দুজন।</p><p class="r">সুড়ঙ্গের মুখে Joker তার বাঁকা চেয়ারে। হাতে সুতোর মাথা। জ্বলছে।</p><p class="r">Hall room-এ Arlecchino পর্দার সামনে। একে একে সব দেখছে, আর খাতায় টুকে রাখছে।</p><p class="r">শেষে সে লিখল:</p><p class="r ink">“দুজন পথে। একজন মাটির নিচে। একটা চিঠি, এখনো বন্ধ।”</p><p class="r">পেছনে Golden Gate অন্ধকার।</p><p class="r">সাদা চেয়ারটা খালি।</p></section></main>
+<footer><p>VOLUME 1 সমাপ্ত<br>দরজার আগে অনেক পথ। প্রথম চিঠিটা সবে রওনা দিল...</p><a href="../volume-1.html">Volume 1-এ ফিরে যাও</a></footer>
+<script>
+document.documentElement.classList.add('js');
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.r:not(.ink),.drop').forEach(e=>{if(e.classList.contains('answer')){const w=new IntersectionObserver(([x])=>{if(x.isIntersecting){e.classList.add('on');w.disconnect()}},{rootMargin:'0px 0px -25% 0px'});w.observe(e.parentNode.querySelector('.answer').previousElementSibling)}else o.observe(e)});
+document.querySelectorAll('.ink').forEach(e=>{const s=document.createElement('div');e.before(s);new IntersectionObserver(([x],w)=>{if(x.isIntersecting){e.classList.add('on');w.disconnect()}},{rootMargin:'0px 0px -20% 0px'}).observe(s)});
+const c=document.querySelector('canvas'),g=c.getContext('2d'),d=Array.from({length:36},()=>[Math.random(),Math.random(),Math.random()*1.6+.4]);
+function f(){c.width=innerWidth;c.height=innerHeight;g.fillStyle='rgba(242,201,109,.45)';for(const p of d){p[1]=(p[1]-p[2]*.00025+1)%1;g.beginPath();g.arc(p[0]*c.width,p[1]*c.height,p[2],0,7);g.fill()}requestAnimationFrame(f)}f();
+</script></body></html>
