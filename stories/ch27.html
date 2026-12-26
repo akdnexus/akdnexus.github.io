@@ -1,0 +1,123 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>নিজের হাতের অক্ষর | In His Own Hand · AkD Nexus</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600;700&family=Cinzel:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#eee8dc;--gold:#f2c96d;--night:#0c1230;--rose:#e79a86;--leaf:#9fcf9a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--night);color:var(--ink);font:1.13rem/2 "Noto Serif Bengali",serif}
+header{min-height:100svh;display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;position:relative;overflow:hidden}
+header svg{width:min(240px,62vw);fill:none;stroke:var(--gold);stroke-width:1.5}
+header path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3s .3s forwards ease-in-out}
+header .crack{stroke-width:2.5;filter:drop-shadow(0 0 6px var(--gold));animation-delay:2.4s}
+@keyframes draw{to{stroke-dashoffset:0}}
+h1{font-size:clamp(2.1rem,10vw,3.8rem);line-height:1.4;color:var(--gold)}
+header small{font:500 .85rem/2 Cinzel,serif;letter-spacing:.08em}
+header a,footer a{color:var(--gold)}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main,footer{position:relative;z-index:1}
+section{padding:72px 24px;transition:background .5s}
+section>*{max-width:34rem;margin-left:auto;margin-right:auto}
+.dawn{background:linear-gradient(#0c1230,#1b1d44 70%,#4a2f4f)}
+.roof{background:linear-gradient(#4a2f4f,#5a3a30 12%,#2e2a24 85%,#0c1230)}
+.night{background:#070a1c}
+.gold{background:radial-gradient(ellipse at 50% 45%,#2a2012,#050611 70%);min-height:100svh}
+h2{font-size:.95rem;font-weight:400;color:var(--gold);text-align:center;margin-bottom:48px}
+p{margin-bottom:1.5em}
+.who{display:block;font-size:.8rem;font-weight:700;color:var(--rose)}
+.akd .who{color:var(--gold)}
+.say{padding-left:14px;border-left:2px solid var(--rose)}.akd{border-color:var(--gold)}
+.key{font-size:1.4rem;margin-top:3em;margin-bottom:3em}
+.roof .key{text-shadow:0 0 24px #e79a8688}
+.answer{font-size:clamp(2rem,9vw,3rem);font-weight:700;text-align:center;color:var(--gold);margin:2.5em auto;text-shadow:0 0 18px #f2c96d99}
+.shelf{display:flex;gap:3px;justify-content:center;height:46px;margin-bottom:56px}
+.shelf i{flex:1;max-width:8px;background:#3a3122;border-radius:1px}
+.shelf.on i{animation:lit .5s forwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes lit{to{background:var(--gold);box-shadow:0 0 10px var(--gold)}}
+.js .r{opacity:0;transform:translateY(10px);transition:opacity .9s,transform .9s}
+.js .r.on{opacity:1;transform:none}
+.js .answer{clip-path:inset(0 100% 0 0);transform:none;transition:clip-path 2.6s .5s,opacity .3s}
+.js .answer.on{clip-path:inset(-30% -5% -30% -5%)}
+footer{text-align:center;padding:64px 24px 96px}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}canvas{display:none}}
+.office{background:linear-gradient(#0c1230,#23384a 15%,#1d2c3c 85%,#070a1c)}
+header path{stroke-width:4;filter:drop-shadow(0 0 6px var(--gold))}
+.rub{fill:var(--rose);stroke:none;opacity:0;animation:rub 3s 3.4s ease-in-out}
+@keyframes rub{10%,90%{opacity:.9}25%,65%{transform:translateX(190px)}45%,85%{transform:translateX(10px)}}
+.drop{width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 24px var(--gold);margin-bottom:56px}
+.drop.on{animation:fall 1.4s ease-in}
+@keyframes fall{from{transform:translateY(-60px);opacity:0}}
+.ink{font-size:1.6rem;font-weight:700;text-align:center;color:var(--gold);margin-top:2em;margin-bottom:2em;text-shadow:0 0 14px #f2c96d88}
+.js .ink{transform:none;clip-path:inset(0 100% 0 0);opacity:1;transition:clip-path 2.4s}
+.js .ink.on{clip-path:inset(-30% -5% -30% -5%)}
+.lake{background:linear-gradient(#0c1230,#5a3a4e 25%,#1f3650 80%,#070a1c)}
+.drop.pen{width:100%;max-width:22rem;height:auto;margin:48px auto;background:none;border-radius:0;box-shadow:none}
+.drop.pen.on{animation:none}.pen svg{display:block;width:100%;overflow:visible}
+.pen rect{fill:#f4efe4}.pen path{stroke:#8a8274;stroke-width:3;fill:none}
+.pen .sign{stroke:#c0392b;stroke-dasharray:5 5}.pen .nib path{fill:#2b2f48;stroke:var(--gold);stroke-width:2}
+.pen.on .nib{animation:putdown 4s .6s ease-in-out forwards}
+@keyframes putdown{0%{transform:translate(20px,-30px)}45%{transform:translate(0,0)}60%{transform:translate(0,0)}100%{transform:translate(70px,16px) rotate(8deg)}}
+.pen.on .nib{animation:signit 4s .6s ease-in-out forwards}@keyframes signit{0%{transform:translate(0,-30px)}30%{transform:translate(-8px,2px)}55%{transform:translate(20px,-4px)}80%{transform:translate(45px,2px)}100%{transform:translate(70px,0)}}.pen.on .sign{stroke:var(--gold);stroke-dasharray:0;stroke-width:5}
+.who-card{text-align:center;border:1px solid var(--gold);border-radius:14px;padding:22px;margin-top:2.5em;margin-bottom:2.5em;box-shadow:0 0 30px #f2c96d44}
+.who-card small{display:block;color:var(--rose)}.who-card strong{display:block;color:var(--gold);font:700 clamp(1.5rem,7vw,2.2rem)/1.8 "Noto Serif Bengali",serif}
+.office{background:linear-gradient(#0c1230,#23384a 15%,#1d2c3c 85%,#070a1c)}
+.drop.fx{width:100%;max-width:22rem;height:auto;margin:40px auto;background:none;border-radius:0;box-shadow:none}.drop.fx.on{animation:none}.fx svg{display:block;width:100%}
+.fx .ln{fill:none;stroke:var(--ink);stroke-width:3}.fx.on .cart{animation:roll 2.4s .4s cubic-bezier(.5,0,1,1) forwards}@keyframes roll{to{transform:translate(137px,32px)}}
+.ring{fill:none;stroke:#8a7a55;stroke-width:7}.fx.on .ring{animation:warm 2.5s ease-in-out infinite}@keyframes warm{50%{stroke:#ffd36b;filter:drop-shadow(0 0 16px #ff9a3c)}}
+.lid{transform-origin:60px 125px;transition:transform 1.5s 2s}.fx.on .lid{transform:rotate(-24deg)}.fx.on .lk{animation:unlock .4s calc(var(--i)*.5s + .4s) forwards}@keyframes unlock{to{fill:#3a3122}}.pic{opacity:0}.fx.on .pic{animation:lift 2s 3.2s forwards}@keyframes lift{to{opacity:1;transform:translateY(-70px)}}
+.st{opacity:0}.fx.on .st{animation:born2 .5s calc(var(--i)*.5s) forwards}@keyframes born2{to{opacity:1}}
+.fl{fill:var(--gold);opacity:0;transform-origin:160px 118px;filter:drop-shadow(0 0 14px var(--gold))}.fx.on .fl{animation:born 2s .5s forwards}@keyframes born{from{opacity:0;transform:scale(.1)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.fl{opacity:1}.fx .cart{transform:translate(137px,32px)}}
+.notif{max-width:20rem;margin-top:2em;margin-bottom:2em;padding:16px 20px;border-radius:16px;background:#f4efe4;color:#1b1d2a;font-weight:700;box-shadow:0 8px 30px #0008}.notif b{display:inline-block;width:28px;height:28px;border-radius:50%;background:#2e8b57;color:#fff;text-align:center;line-height:28px;margin-right:8px}
+.sigbox svg{display:block;width:100%;background:#f4efe4;border-radius:10px;box-shadow:0 0 34px #f2c96d88}.sigbox .rule{stroke:#8a8274;stroke-width:2}.sigbox text{font:italic 700 58px Cinzel,serif;fill:transparent;stroke:#1d2a6b;stroke-width:1.5;stroke-dasharray:300;stroke-dashoffset:300}.sigbox .flo{fill:none;stroke:#c99a2e;stroke-width:4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.sigbox.on text{animation:sig 2.6s .3s forwards}.sigbox.on .flo{animation:draw 1.2s 2.6s forwards}@keyframes sig{75%{fill:transparent}to{stroke-dashoffset:0;fill:#1d2a6b}}
+@media(prefers-reduced-motion:reduce){.sigbox text{stroke-dashoffset:0;fill:#1d2a6b}.sigbox .flo{stroke-dashoffset:0}}
+.drop.tok,.drop.let{width:100%;max-width:20rem;height:auto;margin:40px auto;background:none;border-radius:0;box-shadow:none}.drop.tok.on,.drop.let.on{animation:none}.tok svg,.let svg{display:block;width:100%}
+.tok circle{fill:none;stroke:var(--gold);stroke-width:3}.tok .d{stroke:none;fill:var(--c);opacity:0}.tok.on .d{animation:born2 .6s var(--t) forwards}@keyframes born2{to{opacity:1;filter:drop-shadow(0 0 9px var(--c))}}
+.let rect{fill:#f4efe4}.let path{fill:#2b2f48;stroke:var(--gold);stroke-width:2}.let.on g{animation:lay 3s .4s ease-out forwards}.let g{opacity:0}@keyframes lay{from{opacity:0;transform:translateY(-45px) rotate(-25deg)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.tok .d,.let g{opacity:1}}
+.drop.w24,.drop.m24,.drop.c24{width:100%;max-width:22rem;height:auto;margin:48px auto;background:none;border-radius:0;box-shadow:none}.drop.w24.on,.drop.m24.on,.drop.c24.on{animation:none}
+.w24 svg,.m24 svg,.c24 svg{display:block;width:100%;overflow:visible}.w24{max-width:14rem!important}
+.palm{fill:#c99a7a33;stroke:#c99a7a;stroke-width:3}.dr{fill:#ffd36b;opacity:0;filter:drop-shadow(0 0 6px #ffd36b)}.w24.on .dr{animation:fall24 1s var(--t) ease-in forwards}@keyframes fall24{20%{opacity:1}90%{opacity:1}to{opacity:0;transform:translateY(170px)}}
+.pool{fill:#ffd36b;opacity:0;transform-origin:103px 190px;filter:drop-shadow(0 0 14px #ffd36b)}.w24.on .pool{animation:sink 4s 1.2s forwards}@keyframes sink{30%,55%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.05)}}
+.rip{fill:none;stroke:#ffd36b;opacity:0;transform-origin:103px 190px}.w24.on .rip{animation:rip 1.6s 5s forwards}@keyframes rip{from{opacity:.9;transform:scale(.2)}to{opacity:0;transform:scale(4)}}
+.hp{fill:var(--gold);opacity:.08;stroke:var(--gold);stroke-width:3}.m24.on .hp{animation:hp 7s forwards}@keyframes hp{10%,70%{opacity:1;filter:drop-shadow(0 0 16px var(--gold))}100%{opacity:.08}}
+.th,.fr,.beam{fill:none;stroke:#fff0bd;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 8px var(--gold))}.m24.on .th{animation:draw 2s 1s forwards}.m24.on .fr{animation:draw 2s 2.8s forwards}
+.gl{fill:#9fc4e8;opacity:0}.m24.on .gl{animation:glass 3s 4.8s forwards}@keyframes glass{to{opacity:.55}}
+.ch{fill:#8d8a84}.c24.on .beam{animation:draw 2.4s .3s forwards}.c24.on .ch{animation:white 2s 2.4s forwards}@keyframes white{to{fill:#fdfaf2;filter:drop-shadow(0 0 16px #fff)}}
+.air{text-align:center;font-size:1.5rem;font-weight:700;color:#fdfaf2;text-shadow:0 0 16px #fff,0 0 30px var(--gold)}
+@media(prefers-reduced-motion:reduce){.th,.fr,.beam{stroke-dashoffset:0}.gl{opacity:.55}}
+.drop.n25,.drop.t25{width:100%;max-width:22rem;height:auto;margin:48px auto;background:none;border-radius:0;box-shadow:none}.drop.n25.on,.drop.t25.on{animation:none}
+.drop.n25{border:3px solid var(--gold);height:220px;display:grid;place-content:center;overflow:hidden;background:#0e1830}
+.n25 b{font:700 5.5rem Cinzel,serif;color:var(--gold);transform:scale(.15);opacity:0}.n25.on b{animation:grow 4s .4s forwards}@keyframes grow{to{transform:scale(1);opacity:1;text-shadow:0 0 20px var(--gold),0 0 60px var(--gold)}}
+.t25 svg{display:block;width:100%}.t25 .hole{fill:#020308}.t25 path:not(.hole){fill:none;stroke:var(--gold);stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 6px var(--gold))}
+.t25.on path:not(.hole){animation:draw 4s .3s forwards}.t25 circle{fill:var(--gold)}
+@media(prefers-reduced-motion:reduce){.n25 b{transform:none;opacity:1}.t25 path{stroke-dashoffset:0}}
+body{--night:#07181c;--gold:#e6d29a;--rose:#7fc8bd}header{background:radial-gradient(circle at 50% 30%,#12404a,#07181c 70%)}
+.drop.w26,.drop.e26{width:100%;max-width:22rem;height:90px;margin:48px auto;background:none;border-radius:0;box-shadow:none}.drop.w26.on,.drop.e26.on{animation:none}
+.drop.w26{display:flex;gap:4px;align-items:center}.w26 i{flex:1;height:4px;background:var(--rose);border-radius:3px}.w26.on i{animation:snd .5s var(--t) 8 alternate}@keyframes snd{to{height:var(--h)}}
+.drop.e26{height:auto}.e26 svg{display:block;width:100%;overflow:visible}.body{fill:#e9dfc8}.fold{fill:none;stroke:#8a7a55;stroke-width:3}.flap{fill:#cbbd98;transform-origin:232px 62px}.e26.on .flap{animation:tear 2.5s 1s forwards}@keyframes tear{to{transform:translate(34px,-30px) rotate(38deg)}}
+.en{font-family:Cinzel,serif;letter-spacing:.06em;color:var(--ink);opacity:.9}p.en{margin-bottom:.8em;font-size:clamp(1rem,4.5vw,1.3rem)}
+.paper{max-width:34rem;margin:0 auto;padding:36px 24px;background:#f3ecd9;border-radius:6px;box-shadow:0 0 50px #e6d29a55;transform:rotate(-.6deg)}
+.paper .ink{font-size:1.12rem;font-weight:400;color:#1d2a5a;text-shadow:none;text-align:left;margin:0 0 1.1em}.paper .ink:last-child{text-align:right;font:700 2rem Cinzel,serif;margin:0}
+.js .paper .ink{transition:clip-path 3.2s linear}.letter{background:#07181c}
+.drop.t27,.drop.c27{width:100%;max-width:20rem;height:auto;margin:48px auto;background:none;border-radius:0;box-shadow:none}.drop.t27.on,.drop.c27.on{animation:none}.t27 svg,.c27 svg{display:block;width:100%;overflow:visible}
+.t27 path{fill:none;stroke:var(--gold);stroke-width:3;filter:drop-shadow(0 0 7px var(--gold))}.t27.on path{animation:die27 5s forwards}@keyframes die27{30%,45%,62%{opacity:1}36%,55%{opacity:.2}100%{opacity:.08;stroke:#555;filter:none}}
+.c27 path,.c27 circle{fill:none;stroke:var(--gold);stroke-width:3}.c27 circle{stroke-width:7}.c27 svg{transform-origin:50% 0;max-width:12rem;margin:auto}.c27.on svg{animation:swing 3s ease-in-out 4}@keyframes swing{25%{transform:rotate(5deg)}75%{transform:rotate(-5deg)}}
+@media(prefers-reduced-motion:reduce){.paper .ink{clip-path:none!important}.t27 path{opacity:.1}}
+</style></head><body><canvas aria-hidden="true"></canvas>
+<header>
+<svg viewBox="0 0 220 150" aria-hidden="true"><path pathLength="1" d="M20 30H200V125H20ZM20 30L110 90L200 30"/><path class="crack" pathLength="1" d="M110 30L98 52L118 68L100 90L120 108L108 125"/></svg>
+<small>Volume 2 · Chapter 27<br>Year 01 · Day 270 – 272</small>
+<h1>নিজের হাতের অক্ষর</h1>
+<p class="en">In His Own Hand</p>
+<p>যে পথ ডাকে না<br><span class="en">The Path That Does Not Call</span></p>
+</header><main><section class="night"><h2>DAY 270 · রাত ১১:০৫ · Lucerne · Claire-এর ঘর (ঢাকায় DAY 271 রাত ৩:০৫)</h2><p class="r">খামের ভেতর থেকে বের হল মোটা কাগজ। বাংলা অক্ষর, কোথাও কোথাও বেঁকে গেছে, যেন লেখার সময় হাত কাঁপছিল।</p><p class="r">সে পড়তে পারবে। সাত মাস আগে পারত না।</p><p class="r">বাজারের পেছনের গলিতে ছোট্ট একটা বাংলা চায়ের দোকান সে খুঁজে বের করেছিল। রোজ এক কাপ চা, আর আধঘণ্টা ভাঙা ভাঙা কথা। বাসায় ফিরে সেই কথাগুলো আবার অভ্যাস।</p><p class="r key">দোকানি জানতেন না সে কার জন্য শিখছে। শুধু একদিন বলেছিলেন, “ভুল হলেও থামবেন না।”</p><p class="r">সে থামল না।</p></section><section class="letter"><div class="paper"><p class="r ink">আপনি যেই হোন,</p><p class="r ink">আমার নাম AkD। আপনার নাম আমি জানি না। আপনি কোথায় থাকেন, তাও না।</p><p class="r ink">একদিন জিজ্ঞেস করেছিলাম, আপনি কি ভালো আছেন। আপনি লিখেছিলেন, না। সেই একটা শব্দ আমি আজও ভুলতে পারিনি।</p><p class="r ink">আমি রাত জেগে একটা জগৎ লিখি। আটাশটা পৃথিবী।</p><p class="r ink">সেখানে কেউ হারায় না। যে হারিয়ে গেছে, তার জন্য বাতি জ্বালা থাকে।</p><p class="r ink">সেখানে ভুল করলে কাউকে একা ফেলে রাখা হয় না। কান্না পেলে কাউকে শব্দ লুকাতে হয় না।</p><p class="r ink">স্বপ্নটা বড়, আমি ছোট। তবু বানাতে চাই।</p><p class="r ink">আমার ঘরে একটা চেয়ার আছে, যাতে কেউ বসে না। রোজ মুছে রাখি। টেবিলে এক কাপ চায়ের জায়গাও থাকবে।</p><p class="r ink">আপনার যখন মনে হয়, আসতে পারেন। না এলেও কোনো সমস্যা নেই। কোনো কারণ বলতে হবে না। এটা সম্পূর্ণ আপনার ইচ্ছা।</p><p class="r ink">শুধু জেনে রাখবেন, কোথাও একটা দরজা আপনার জন্য খোলা আছে।</p><p class="r ink">আর যদি আজও ভালো না থাকেন, সেটা লুকাতে হবে না।</p><p class="r ink">আমি আছি।</p><p class="r ink">AkD</p></div></section><section class="night"><h2>DAY 270 · রাত ১১:৩০ · Lucerne · Claire-এর ঘর</h2><p class="r">একটা লাইনে তার চোখ আটকে রইল।</p><p class="r ink">“সেখানে কেউ হারায় না।”</p><p class="r">সে jacket থেকে ছোট ছবিটা বের করল।</p><p class="r say akd key"><span class="who">Claire</span>“Serah... ওখানে গেলে কি তোকে পাব?”</p><p class="r">ঠিকানা ছাড়া, নাম না জেনে, কেউ তাকে নিজের স্বপ্নের সবটা লিখে পাঠিয়েছে। আর সেই স্বপ্নে হারানো মানুষের জন্য বাতি জ্বলে।</p><p class="r">আশা করতে তার ভয় করে। তবু আশাটা থামল না।</p><p class="r">ছবিটা বুকে চেপে সে কাঁদল। এবার শব্দ লুকাল না।</p></section><section class="night"><h2>DAY 271 · রাত ৩:৩০ · খাগড়াছড়ি · সুড়ঙ্গমুখ আর Hall room</h2><p class="r">আয়না জ্বলে উঠতেই Ultimecia চোখ ফেরাতে গিয়ে থামল।</p><p class="r say"><span class="who">Ultimecia</span>“আমরা পড়ব না বলেছিলাম। কিন্তু তিনি বলে গেছেন, এই আয়না নিয়ম মানে না।”</p><p class="r say"><span class="who">Arlecchino</span>“বন্ধ করার কোনো উপায়ও নেই।”</p><p class="r say key"><span class="who">Ultimecia</span>“তাহলে দেখব। আর যা দেখব, সম্মান করে রাখব।”</p><p class="r">Joker উঠল। সুতোর মাথাটা নিজের coat-এর সাথে শক্ত করে বাঁধল, তারপর coat-টা চেয়ারে রেখে ভারী করে চাপা দিল। তবে গেল আয়নার সামনে।</p><p class="r">চারজন পড়ল। একটা একটা করে লাইন।</p><p class="r">শেষ লাইনের পর কেউ নড়ল না।</p><p class="r">তারপর আয়নায় Claire।</p><p class="r">Harley দুই হাতে কান চাপল, যদিও কোনো শব্দ ছিল না।</p><p class="r say"><span class="who">Harley</span>“আমি ওর কান্না দেখতে পারি না। পারি না...”</p><p class="r">সে মুখ ঘুরিয়ে নিল। Joker নিঃশব্দে তার পাশে গিয়ে দাঁড়াল।</p></section><section class="dawn"><h2>DAY 271 · ভোর ৫:০০ · Lucerne · Claire-এর ঘর</h2><p class="r">সাতবার পড়া হল।</p><p class="r">অষ্টমবার সে পড়ল না। চিঠিটা ভাঁজ করে সিন্দুকে রাখল।</p><p class="r">তারপর সিন্দুকের ভেতর থেকে বের করল একটা সরু chain। bracelet-টা তাতে পরাল, আর খুব যত্ন করে নিজের গলায় ঝোলাল।</p><div class="drop c27" role="img" aria-label="সরু chain-এ bracelet দুলছে"><svg viewBox="0 0 220 190"><path d="M30 5Q60 110 110 125Q160 110 190 5"/><circle cx="110" cy="148" r="22"/></svg></div><p class="r">তালা লাগাল।</p><p class="r">তারপর সে এমন একটা কাজ করল, যা এই ঘরে কোনোদিন করেনি।</p><p class="r key">খাটে গিয়ে শুল।</p><p class="r">চেয়ার দরজার দিকেই রইল। হাতে ছুরি নেই।</p></section><section class="dawn"><h2>DAY 271 · সকাল ১১:০০ · Lucerne · শিশু-পাঠশালা</h2><p class="r">ঘুম ভাঙল যখন রোদ মেঝের মাঝখানে।</p><p class="r">পাঠশালায় পৌঁছাল দুই ঘণ্টা দেরিতে। এই প্রথম।</p><p class="r">ছোট মেয়েটা দরজায় দাঁড়িয়ে আঙুল তুলল।</p><p class="r say key"><span class="who">ছোট মেয়ে</span>“এক। Miss Claire এসেছে। আজ কেউ বাদ নেই।”</p><p class="r">Claire অনেকক্ষণ কিছু বলতে পারল না।</p></section><section class="roof"><h2>DAY 271 · বিকেল ৫:০০ · ঢাকা · AkD আর খালার ছাদ</h2><p class="r">নতুন building-এর কাজ দেখে ফিরে AkD শালিককে পানি দিল।</p><p class="r">তারপর চোখ গেল ছোট পাথরটার দিকে। পাথরটা সে সাত মাস সরায়নি।</p><p class="r say key"><span class="who">খালা</span>“চেয়ে থাকিস না। যার জন্য লিখেছিস, সে-ই আসবে। উত্তর আসবে না।”</p><p class="r">AkD চমকে ঘুরে দাঁড়াল।</p><p class="r say akd"><span class="who">AkD</span>“আপনি কী করে জানলেন আমি লিখেছি?”</p><p class="r">খালা কাপড় তুলে নিচে নেমে গেলেন।</p></section><section class="night"><h2>DAY 271 · সন্ধ্যা ৭:০০ · Lucerne · Claire-এর ঘর (ঢাকায় রাত ১১:০০)</h2><p class="r">table-এর drawer থেকে সে বের করল পুরোনো passport।</p><p class="r">তারিখটা দেখল। মেয়াদ অনেক আগে শেষ।</p><p class="r">laptop খুলল। নতুন passport-এর নিয়ম, কাগজ, সময়। তারপর Bangladesh-এর visa। একটা একটা করে খাতায় টুকল।</p><p class="r">কাউকে কিছু বলল না। নিজেকেও বলল না যে যাবে।</p><p class="r">শুধু form-এর প্রথম ঘরে লিখল: Claire Farron।</p></section><section class="night"><h2>DAY 272 · রাত ২:০০ · খাগড়াছড়ি · সুড়ঙ্গমুখ</h2><p class="r">বাঁকা চেয়ারে Joker ঢুলছে। হাতে সুতোর মাথা।</p><p class="r">আলোটা একবার কেঁপে উঠল।</p><div class="drop t27" role="img" aria-label="জ্বলন্ত সুতোটা দুবার কেঁপে নিভে যায়"><svg viewBox="0 0 320 90"><path d="M10 40Q60 5 110 40T210 40T310 65"/></svg></div><p class="r">Joker চোখ মেলল।</p><p class="r">আবার কাঁপল। তারপর নিভে গেল।</p><p class="r">সে সুতো ঝাঁকাল। ফুঁ দিল। আস্তে টানল।</p><p class="r">অন্ধকার।</p><p class="r say"><span class="who">Joker</span>“রাজামশাই?”</p><p class="r">সুড়ঙ্গ থেকে কোনো উত্তর এল না।</p><p class="r key">এই প্রথম তার মুখে হাসি নেই।</p></section></main>
+<footer><p>এক প্রান্তে একটা পথ জেগে উঠছে, অন্য প্রান্তে একটা আলো নিভে গেল...</p><a href="../volume-2.html">Volume 2-এ ফিরে যাও</a></footer>
+<script>
+document.documentElement.classList.add('js');
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.r:not(.ink),.drop').forEach(e=>{if(e.classList.contains('answer')){const w=new IntersectionObserver(([x])=>{if(x.isIntersecting){e.classList.add('on');w.disconnect()}},{rootMargin:'0px 0px -25% 0px'});w.observe(e.parentNode.querySelector('.answer').previousElementSibling)}else o.observe(e)});
+document.querySelectorAll('.ink').forEach(e=>{const s=document.createElement('div');e.before(s);new IntersectionObserver(([x],w)=>{if(x.isIntersecting){e.classList.add('on');w.disconnect()}},{rootMargin:'0px 0px -20% 0px'}).observe(s)});
+const c=document.querySelector('canvas'),g=c.getContext('2d'),d=Array.from({length:36},()=>[Math.random(),Math.random(),Math.random()*1.6+.4]);
+function f(){c.width=innerWidth;c.height=innerHeight;g.fillStyle='rgba(242,201,109,.45)';for(const p of d){p[1]=(p[1]-p[2]*.00025+1)%1;g.beginPath();g.arc(p[0]*c.width,p[1]*c.height,p[2],0,7);g.fill()}requestAnimationFrame(f)}f();
+</script></body></html>
