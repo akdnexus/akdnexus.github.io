@@ -45,7 +45,11 @@ for f in sorted(files, key=nat):
     title = tx(m.group(1)) if m else f
     mc = re.search(r'Chapter\s*(\d+)\s*[·\-–:|]\s*(.+)$', title)
     num = int(mc.group(1)) if mc else nat(f)[0]
-    name = mc.group(2).strip() if mc else (class_text(t, 'bn') or title)
+    # নতুন নকশার অধ্যায়: নাম <h1>-এ, Volume/দিন <small>-এ লেখা থাকে
+    mh = re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S)
+    sm = re.search(r'<small>\s*Volume\s+(\d+|[IVX]+)\b.*?</small>', t, re.S | re.I)
+    md = re.search(r'Year\s*\d+\s*·\s*Day[^<]*', sm.group(0), re.I) if sm else None
+    name = mc.group(2).strip() if mc else (class_text(t, 'bn') or (tx(mh.group(1)) if mh else title))
     mv = re.search(r'Volume\s+([IVX]+|\d+)', title)
     mm = re.search(r'<meta name="akd-volume" content="(\d+)"', t)
     ml = re.search(r'Volume\s+([IVX]+|\d+)', class_text(t, 'vol'), re.I)
@@ -53,8 +57,9 @@ for f in sorted(files, key=nat):
     if mm: vol = int(mm.group(1))
     elif mv: vol = _vnum(mv.group(1))
     elif ml: vol = _vnum(ml.group(1))
+    elif sm: vol = _vnum(sm.group(1))
     else: vol = chapters[-1]['vol'] if chapters else 1   # কিছুই লেখা না থাকলে আগের অধ্যায়ের Volume-ই ধরা হয়
-    day_raw = class_text(t, 'day')
+    day_raw = class_text(t, 'day') or (tx(md.group(0)).upper() if md else '')
     year = ''
     my = re.search(r'YEAR\s*(\d+)', day_raw)
     if my: year = my.group(1)
@@ -197,7 +202,7 @@ for i, c in enumerate(chapters):
           "url": url, "description": c['tag'],
           "isPartOf": {"@type": "CreativeWorkSeries", "name": '%s · %s' % (v['bn'], v['en']), "url": BASE + v['page']},
           "author": {"@type": "Person", "name": "Al-Amin Khan Dipto", "alternateName": "AkD", "sameAs": [YT, IG]}}
-    head = '<!--akd:head-->' + ICONS + '<link rel="stylesheet" href="../assets/nexus.css"><link rel="stylesheet" href="../assets/premium.css"><style>html,body{overflow-x:clip}</style>' + extra + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script><!--/akd:head-->'
+    head = '<!--akd:head-->' + ICONS + '<link rel="stylesheet" href="../assets/nexus.css"><link rel="stylesheet" href="../assets/premium.css"><style>html,body{overflow-x:clip}body.st{opacity:1!important;visibility:visible!important;transform:none!important;animation:none!important;filter:none!important}header.nxh{min-height:0!important;height:auto!important;display:block!important;padding:0!important;text-align:left!important;overflow:visible!important}</style>' + extra + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script><!--/akd:head-->'
     body = '<!--akd:body--><script src="../assets/data.js"></script><script src="../assets/chapter.js"></script><script src="../assets/premium.js"></script>' + CF + '<!--/akd:body-->'
     t = t.replace('</head>', head + '</head>', 1).replace('</body>', body + '</body>', 1)
     write(p, t)
