@@ -95,6 +95,11 @@ for _vid in sorted({c['vol'] for c in chapters} - {v['id'] for v in site['volume
             _lab = class_text(read(P(_c['url'])), 'vol'); break
     _en = (_lab.split('·', 1)[1].strip() if '·' in _lab else '').title()
     _first = next(c for c in chapters if c['vol'] == _vid)
+    # নতুন নকশা: header-এ <p>বাংলা নাম<br><span class="en">English</span></p> থাকলে সেটাই Volume-এর নাম
+    _nm = re.search(r'<header\b.*?<p>([^<]+)<br\s*/?>\s*<span class="en">([^<]+)</span>\s*</p>.*?</header>', read(P(_first['url'])), re.S)
+    if _nm:
+        _first['_vbn'] = _first['_vbn'] or tx(_nm.group(1))
+        _en = _en or tx(_nm.group(2))
     site['volumes'].append({'id': _vid, 'roman': ROMAN[_vid] if _vid < len(ROMAN) else str(_vid), 'bn': _first['_vbn'] or _en or ('Volume %d' % _vid), 'en': _en,
                             'tag': _first['_vtag'] or 'নতুন Volume-এর গল্প চলছে।', '_auto_vol': True})
     print('নোট: Volume %d নিজে বানানো হলো (অধ্যায়ের লেখা থেকে)।' % _vid)
