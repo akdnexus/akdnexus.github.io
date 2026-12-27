@@ -377,4 +377,10 @@ main .akd-pop{animation:akdpop .7s backwards}
  addEventListener('load',function(){document.querySelectorAll('main section,main .card').forEach(function(n){io.observe(n)})});
 })();
 </script>
-</body></html>
+<script>
+(function(){var t=[].slice.call(document.querySelectorAll('.card.rc .hd b')).filter(function(b){return b.textContent.indexOf('Old Lady')===0})[0];if(!t)return;
+var box=document.createElement('div');box.style.cssText='aspect-ratio:3/4;max-width:260px;margin:12px auto;border:1px dashed currentColor;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:40px';box.textContent='?';
+var im=new Image();im.alt='Old Lady (খালা)';im.style.cssText='width:100%;height:100%;object-fit:cover';
+im.onload=function(){box.textContent='';box.style.border='0';box.appendChild(im)};im.src='images/khala.jpg';
+var hd=t.parentNode;hd.parentNode.insertBefore(box,hd.nextSibling);})();
+</script></body></html>
