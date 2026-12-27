@@ -369,3 +369,7 @@ for _f in [P('index.html'), P('characters.html')] + _g.glob(P('volume-*.html')):
     write(_f, _h.replace('</body>', _TIDY + '</body>', 1))
 
 print('ঠিক আছে: %d অধ্যায়, %d Volume। data.js, sitemap.xml, llms.txt তৈরি।' % (len(chapters), len(volumes)))
+
+# notun design (shobar sheshe)
+import runpy as _rp
+_rp.run_path(P("tools/redesign.py"))["run"]()
