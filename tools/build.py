@@ -118,6 +118,14 @@ known = {v['id'] for v in site['volumes']}
 for vid in sorted({c['vol'] for c in chapters} - known):
     print('সতর্কতা: অধ্যায়ে Volume %d আছে, কিন্তু assets/site.json-এ নেই। site.json-এ volumes-এ যোগ করো।' % vid)
 
+# চরিত্রের আসল সংখ্যা characters.json থেকে
+_nc = len(json.loads(read(P('assets', 'characters.json'))))
+_bd = str(_nc).translate(str.maketrans('0123456789', '০১২৩৪৫৬৭৮৯'))
+site['stats']['cards'] = _nc
+for _v in site['codex']:
+    for _k in list(_v) if isinstance(_v, dict) else []:
+        if isinstance(_v[_k], str): _v[_k] = _v[_k].replace('১৩১ কার্ড', _bd + ' কার্ড')
+
 # ------------------------------------------------------------ 2. data.js
 export = []
 for c in chapters:
@@ -307,7 +315,14 @@ _TIDY = """<!--tidy--><style>
 #lv a.ct>small{order:3;margin:0;font-size:10px}
 #lv a.ct>em,#lv a.ct>p{display:none}
 #lv a.ct>i{position:static!important}
-#lv .off{display:none!important}
+#lv a.ct.off{display:none!important}
+#camp #rgs,#camp details.all{display:none!important}
+@media(min-width:701px){#roster #tl>button:nth-of-type(n+13){display:none}
+#roster .pv{min-height:0!important;height:auto!important}
+#roster .pv .pi{height:300px!important;min-height:0!important}
+#roster .pv .pi img{width:100%;height:100%!important;object-fit:contain}
+#video .trl{display:block;max-width:640px;margin-left:auto;margin-right:auto}
+#camp,#roster,#video{padding-top:48px!important;padding-bottom:24px!important}}
 #worlds,#founder{display:none!important}
 #lv details>summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;border-bottom:1px solid #c9a24b55;margin-bottom:8px;font-weight:700}
 #lv details>summary::after{content:"+";color:#d9b66a}

@@ -37,11 +37,19 @@ def snip(c):
     v = g('ORIGINAL STORY') or g('ORIGIN DREAM') or g('NEXUS CAREER') or g('ECO CAREER') or g('ORIGIN LOCATION')
     return v if len(v) < 96 else v[:94].rsplit(' ', 1)[0] + '…'
 
+def origin(c):
+    # Eco Site চরিত্রের আসল game: residents.html-এর T2/T3 তালিকা থেকে
+    if not c['gid'].startswith('e'): return ''
+    t = open(os.path.join(R, 'residents.html'), encoding='utf-8').read()
+    for n, g in re.findall(r"\['[^'\[\]]+','([^']+)','((?:\\.|[^'])+)'\]", t):
+        if c['name'].startswith(n): return g.replace('\\', '')
+    return ''
+
 def card(c):
     im = img_of(c['slug'])
     pic = '<div class="cp"><img src="%s" alt="%s" loading="lazy"></div>' % (im, e(c['name'])) if im else ''
     return ('<a class="cc%s" href="characters/%s.html"><span class="no">NX-%03d</span>%s<b>%s</b><small>%s</small><p>%s</p></a>'
-            % (' hi' if im else '', c['slug'], c['order'] + 1, pic, e(c['name']), e(c['type']), e(snip(c))))
+            % (' hi' if im else '', c['slug'], c['order'] + 1, pic, e(c['name']), e(c['type'] + (' · ' + origin(c) if origin(c) else '')), e(snip(c))))
 
 def run():
     C = json.load(open(os.path.join(R, 'assets', 'characters.json'), encoding='utf-8'))
@@ -72,7 +80,7 @@ def run():
                 '<main class="chp"><nav class="bc" aria-label="পথ"><a href="../index.html">হোম</a> / <a href="../characters.html">চরিত্র</a> / <span>%s</span></nav>'
                 '<article class="chg"><figure class="chf">%s</figure><div><span class="eb">%s · %s</span><h1>%s</h1><p class="gm"><a href="../characters.html#%s">%s</a>%s</p><dl>%s</dl></div></article>'
                 '<nav class="chn" aria-label="পাশের চরিত্র">%s<a class="c" href="../characters.html">সব চরিত্র</a><a href="../index.html">⌂ হোম</a></nav></main></body></html>'
-                % (e(c['name']), ph(c, True), e(c['type']), e(TYPE_BN.get(c['type'], '')), e(c['name']), e(c['gid']), e(c['game']),
+                % (e(c['name']), ph(c, True), e(c['type']), e(TYPE_BN.get(c['type'], '')), e(c['name']), e(c['gid']), e(c['game'] + (' · ' + origin(c) if origin(c) else '')),
                    (' · ' + e(c['main'])) if c['main'] else '', rows, nav))
         page = page.replace('</body>', '<script src="../assets/nx.js"></script><script src="../assets/premium.js"></script></body>')
         fn = os.path.join(R, 'characters', c['slug'] + '.html'); keep.add(fn)
@@ -89,8 +97,8 @@ def run():
         sec += '<section class="cg" id="%s"><h2>%s <small>%s</small></h2><div class="cgrid">%s</div></section>' % (e(gid), e(g['game']), e(g['main']), cards)
     chips = '<button type="button" class="on" data-t="">সব · %d</button>' % len(C) + ''.join('<button type="button" data-t="%s">%s</button>' % (e(t), e(t.title())) for t in types)
     items = ''.join('<li><a href="characters/%s.html">%s</a> · %s</li>' % (c['slug'], e(c['name']), e(c['game'])) for c in C)
-    lst = head('চরিত্রের নথি · ১৩১টা চরিত্র | AkD Nexus', 'AkD Nexus-এর সব চরিত্র: %d জন, game অনুযায়ী সাজানো, প্রত্যেকের নিজের পাতা।' % len(C), SITE + '/characters.html', None, '') + \
-        '<main class="chp"><span class="eb">The Files</span><h1>চরিত্রের নথি</h1><p class="gm">%d টা চরিত্র · প্রতিটার নিজের পাতা</p>' \
+    lst = head('চরিত্রের নথি · %s টা চরিত্র | AkD Nexus' % str(len(C)).translate(str.maketrans('0123456789', '০১২৩৪৫৬৭৮৯')), 'AkD Nexus-এর সব চরিত্র: %d জন, game অনুযায়ী সাজানো, প্রত্যেকের নিজের পাতা।' % len(C), SITE + '/characters.html', None, '') + \
+        '<main class="chp"><span class="eb">The Files</span><h1>চরিত্রের নথি</h1><p class="gm">%d টা চরিত্র: ২৮টা game, Nexus Core, Eco Site ও রহস্য চরিত্র</p>' \
         '<div class="chs"><input id="q" type="search" placeholder="নাম বা game খোঁজো" aria-label="খোঁজো"><div id="ch" role="group" aria-label="ধরন">%s</div></div>%s' \
         '<noscript><ul>%s</ul></noscript></main>' % (len(C), chips, sec, items)
     lst += ('<script>(function(){var q=document.getElementById("q"),t="",cs=[].slice.call(document.querySelectorAll(".cc"));'
