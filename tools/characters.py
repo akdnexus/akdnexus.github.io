@@ -5,7 +5,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://akdnexus.github.io'
 e = html.escape
 FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Noto+Serif+Bengali:wght@400;600;800&display=swap">'
-TYPE_BN = {'MAIN': 'প্রধান', 'SUPPORT': 'সহায়ক', 'ARCHITECT': 'স্থপতি', 'STORY': 'গল্পের', 'FUTURE': 'ভবিষ্যৎ'}
+TYPE_BN = {'MAIN': 'প্রধান', 'SUPPORT': 'সহায়ক', 'ARCHITECT': 'স্থপতি', 'STORY': 'গল্পের', 'FUTURE': 'ভবিষ্যৎ', 'MYSTERY': 'রহস্যময়'}
 
 def img_of(slug):
     for x in ('webp', 'jpg', 'jpeg', 'png'):

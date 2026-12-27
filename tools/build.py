@@ -69,7 +69,7 @@ for f in sorted(files, key=nat):
                          tag=class_text(t, 'tag'), url='stories/' + f, _vbn=_mb.group(1) if _mb else '', _vtag=_mt.group(1) if _mt else ''))
 chapters.sort(key=lambda c: (c['vol'], c['num']))
 for _i, _c in enumerate(chapters):
-    _c['no'] = sum(1 for x in chapters[:_i + 1] if x['vol'] == _c['vol'])
+    _c['no'] = int(re.findall(r'\d+', _c['url'].split('/')[-1])[0]) if re.search(r'ch\d+', _c['url']) else sum(1 for x in chapters[:_i + 1] if x['vol'] == _c['vol'])  # পাতার ভেতরের নম্বরের সাথে মিল
 
 # আগের data.js থেকে ঐচ্ছিক yt (অধ্যায়ের নিজস্ব ভিডিও-লিংক) ধরে রাখা
 old_yt = {}
@@ -297,5 +297,67 @@ if _c0 and _v0:
 _t = re.sub(r'<!--hl-->.*?<!--/hl-->', '<!--hl-->' + _li + '<!--/hl-->', _t, flags=re.S)
 _t = re.sub(r'<!--hx-->.*?<!--/hx-->', '<!--hx-->' + _hx + '<!--/hx-->', _t, flags=re.S)
 write(P('index.html'), _t)
+
+# ── গোছানো layout: তৈরি হওয়া পাতায় ছোট style/script বসায় ──
+_TIDY = """<!--tidy--><style>
+#lv.tidy,#lv{display:flex!important;flex-direction:column;gap:0}
+#lv a.ct{display:flex!important;flex-direction:row;align-items:center;gap:14px;min-height:52px!important;height:auto!important;padding:10px 12px!important;margin:0 0 6px!important}
+#lv a.ct>b{font-size:18px;margin:0;min-width:28px}
+#lv a.ct>h3,#lv a.ct>span{margin:0;font-size:15px;flex:1}
+#lv a.ct>small{order:3;margin:0;font-size:10px}
+#lv a.ct>em,#lv a.ct>p{display:none}
+#lv a.ct>i{position:static!important}
+#lv .off{display:none!important}
+#worlds,#founder{display:none!important}
+#lv details>summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;border-bottom:1px solid #c9a24b55;margin-bottom:8px;font-weight:700}
+#lv details>summary::after{content:"+";color:#d9b66a}
+#lv details[open]>summary::after{content:"−"}
+@media(max-width:700px){
+#camp #rgs{display:none!important}
+#roster .pv{display:flex!important;flex-direction:row;min-height:0!important;height:auto!important}
+#roster .pv .pi{width:120px;flex:none;height:170px!important;min-height:0!important}
+#roster .pv .pi img{width:100%;height:100%!important;object-fit:cover}
+#roster .pv .pt{display:none}
+#roster .pv .pd{height:auto!important;padding:10px!important}
+#roster .pv .pd p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:13px}
+#roster #tl{display:flex!important;flex-wrap:nowrap;overflow-x:auto;height:auto!important;max-height:none!important;gap:8px}
+#roster #tl>button{flex:0 0 78px;height:100px}
+#roster #tl>button:nth-of-type(n+11){display:none}
+#roster .ros{display:block!important}
+#roster .ros>div{min-width:0}
+#video .qk{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
+#video .qk a{min-height:0!important;height:auto!important;padding:12px!important}
+#video .qk a svg{display:none}
+#video .nums{display:grid!important;grid-template-columns:repeat(4,1fr);gap:4px}
+#video .ab{display:none}
+.chp .cgrid{grid-template-columns:1fr 1fr!important;gap:10px!important}
+.chp .cc{padding:8px!important}
+.chp .cc p{display:none}
+.chp .cc .cp,.chp .cc .cp img{height:auto!important;aspect-ratio:3/4;object-fit:cover}
+}
+</style><script>
+document.addEventListener('DOMContentLoaded',function(){
+var lv=document.getElementById('lv');if(!lv)return;var home=!!document.getElementById('camp');
+var bn=function(s){return String(s)};
+function tidy(){ob.disconnect();
+ var rows=[].filter.call(lv.children,function(e){return e.matches('a.ct')});
+ rows.forEach(function(e){var m=(e.getAttribute('href')||'').match(/ch(\\d+)/),b=e.querySelector('b');if(m&&b)b.textContent=m[1];});
+ if(home&&rows.length){var i=rows.findIndex(function(e){return e.classList.contains('c')});var s=Math.max(0,Math.min(i<0?0:i-2,rows.length-5));
+  rows.forEach(function(e,k){e.classList.toggle('off',k<s||k>=s+5)});
+  var pa=document.getElementById('pa');if(pa)pa.textContent='সব অধ্যায় দেখুন ▸';}
+ else if(rows.length>10){var cur=rows.findIndex(function(e){return e.classList.contains('c')});
+  for(var g=0;g<rows.length;g+=10){var part=rows.slice(g,g+10),d=document.createElement('details'),m=document.createElement('summary');
+   d.name='arc';d.open=g===Math.max(0,Math.floor(cur/10)*10);
+   var n=function(e){var b=e.querySelector('b');return b?b.textContent.trim():''};
+   m.textContent='অধ্যায় '+n(part[0])+' – '+n(part[part.length-1]);d.appendChild(m);
+   part.forEach(function(e){d.appendChild(e)});lv.appendChild(d);}}
+ ob.observe(lv,{childList:true});}
+var ob=new MutationObserver(tidy);tidy();});
+</script><!--/tidy-->"""
+import glob as _g
+for _f in [P('index.html'), P('characters.html')] + _g.glob(P('volume-*.html')):
+    _h = re.sub(r'<!--tidy-->.*?<!--/tidy-->', '', read(_f), flags=re.S)
+    if 'volume-' in _f: _h = re.sub(r'\bPER ?= ?20\b', 'PER=1000', _h)  # একটাই তালিকা, ১০টা করে ভাঁজ
+    write(_f, _h.replace('</body>', _TIDY + '</body>', 1))
 
 print('ঠিক আছে: %d অধ্যায়, %d Volume। data.js, sitemap.xml, llms.txt তৈরি।' % (len(chapters), len(volumes)))
