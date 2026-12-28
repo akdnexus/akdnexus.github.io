@@ -145,3 +145,11 @@ for f in files:
     s = s.replace('</body>', '<!--nx--><style>%s</style><canvas id="nxsky"></canvas>%s<script>window.NXP="%s"</script><script src="%sassets/nx-shell.js"></script><script>%s</script><!--/nx--></body>' % (CSS, nav, pre, pre, LOGOJS % j(LOGOS)), 1)
     wr(f, s)
 print('নতুন design: home + %d পাতা' % len(files))
+
+# ── Fresh design layer (assets/fresh.css, assets/fresh.js) ──
+for f in glob.glob(P('*.html')) + glob.glob(P('characters', '*.html')):
+    s = rd(f)
+    if os.path.basename(f).startswith('google') or 'http-equiv="refresh"' in s or 'assets/fresh.js' in s: continue
+    pre = '../' if os.path.dirname(f) != R else ''
+    s = s.replace('</body>', '<link rel="stylesheet" href="%sassets/fresh.css?v=1"><script src="%sassets/fresh.js?v=1"></script></body>' % (pre, pre), 1)
+    wr(f, s)

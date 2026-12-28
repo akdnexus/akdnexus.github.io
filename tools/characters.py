@@ -102,7 +102,7 @@ def run():
         '<div class="chs"><input id="q" type="search" placeholder="নাম বা game খোঁজো" aria-label="খোঁজো"><div id="ch" role="group" aria-label="ধরন">%s</div></div>%s' \
         '<noscript><ul>%s</ul></noscript></main>' % (len(C), chips, sec, items)
     lst += ('<script>(function(){var q=document.getElementById("q"),t="",cs=[].slice.call(document.querySelectorAll(".cc"));'
-            'function f(){var v=q.value.trim().toLowerCase();cs.forEach(function(c){var ok=(!t||c.querySelector("small").textContent==t)&&(!v||c.textContent.toLowerCase().indexOf(v)>-1||c.closest("section").querySelector("h2").textContent.toLowerCase().indexOf(v)>-1);c.hidden=!ok});'
+            'function f(){var v=q.value.trim().toLowerCase();cs.forEach(function(c){var ok=(!t||c.querySelector("small").textContent.split(" · ")[0]==t)&&(!v||c.textContent.toLowerCase().indexOf(v)>-1||c.closest("section").querySelector("h2").textContent.toLowerCase().indexOf(v)>-1);c.hidden=!ok});'
             '[].forEach.call(document.querySelectorAll(".cg"),function(s){s.hidden=!s.querySelector(".cc:not([hidden])")})}'
             'q.oninput=f;document.getElementById("ch").onclick=function(e){var b=e.target.closest("button");if(!b)return;t=b.dataset.t;[].forEach.call(this.children,function(x){x.classList.toggle("on",x==b)});f()}})()</script><script src="assets/nx.js"></script><script src="assets/premium.js"></script></body></html>')
     open(os.path.join(R, 'characters.html'), 'w', encoding='utf-8').write(lst.replace('</body></html>', '', 1) if False else lst)

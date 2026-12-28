@@ -1,0 +1,26 @@
+:root{--g:#e8c272;--bg:#060914;--card:#0e1530;--a:#e8c272}
+html body{background:radial-gradient(1200px 600px at 50% -100px,#1b2450,transparent),var(--bg)!important}
+.cc,.c,.wc,.nxdoor{background:linear-gradient(170deg,#141d42,#0a0f22)!important;border:1px solid #e8c27240!important;transition:transform .3s,box-shadow .3s,border-color .3s}
+.cc:hover,.c:hover,.nxdoor:hover{transform:translateY(-6px);border-color:var(--g)!important;box-shadow:0 0 30px #e8c27233}
+main .cc,.cc.nxrv{opacity:1!important;border-radius:90px 90px 14px 14px!important;overflow:hidden;animation:open .5s ease-out}
+.cc .cp img{aspect-ratio:3/4;object-fit:cover;width:100%;height:auto!important}
+@keyframes open{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}
+.tb{flex-wrap:wrap;justify-content:center}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.nxdoor{border-radius:140px 140px 16px 16px;padding:36px 16px 18px;text-align:center}
+.nxdoor>i{font-size:40px;font-style:normal;display:block;animation:bob 3s ease-in-out infinite}
+.nxdoor h3{margin:8px 0;color:var(--g)}.nxdoor a{display:block;padding:8px;border-top:1px solid #e8c27222;color:#f3ecda;text-decoration:none}.nxdoor a:hover{color:var(--g)}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.end{text-align:center;padding:70px 18px 40px;border-top:1px solid #e8c27240;margin-top:50px}
+.end .arch{width:90px;height:130px;margin:0 auto 20px;border:2px solid var(--g);border-bottom:0;border-radius:60px 60px 0 0;background:radial-gradient(#ffe6a866,transparent 70%);animation:glow 3s ease-in-out infinite}
+.end p{font:italic 22px/1.6 'Cormorant Garamond',serif;color:var(--g)}.end a{margin:0 10px;color:#f3ecda}
+@keyframes glow{50%{box-shadow:0 0 50px #e8c27266}}
+.map,.road{display:block;width:100%;max-width:620px;margin:18px auto;background:#081026;border:1px solid #6fd6d055;border-radius:18px}
+.map g{cursor:pointer}.map circle{fill:#6fd6d0;animation:pulse 2s infinite}.map text,.road text{fill:#f3ecda;font-size:14px}.map g:hover circle{fill:#fff}
+@keyframes pulse{50%{opacity:.4}}
+.canon .c{position:relative;padding-top:34px!important}.canon .c::before{content:"✦";position:absolute;top:-1px;left:16px;background:var(--g);color:#14100a;padding:2px 9px 8px;clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%)}
+.memory .c::before{content:"🕯️";display:block;font-size:28px;animation:flame 1.6s ease-in-out infinite}
+@keyframes flame{50%{filter:drop-shadow(0 0 12px #ffb347);transform:scale(1.08)}}
+.tabs{transition:transform .35s}.tabs.off{transform:translateY(110%)}#nx-back,#back{display:none!important}
+@media(min-width:800px){.tabs{display:none!important}html body{padding-bottom:0!important}main{max-width:1060px!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
