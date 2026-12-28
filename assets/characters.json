@@ -55,7 +55,7 @@
   ],
   "slug": "al-amin-khan-dipto-akd",
   "order": 0,
-  "img": ""
+  "img": "images/characters/al-amin-khan-dipto-akd.webp"
  },
  {
   "gid": "core",
@@ -108,7 +108,7 @@
   ],
   "slug": "lightning-claire-farron",
   "order": 1,
-  "img": ""
+  "img": "images/characters/lightning-claire-farron.webp"
  },
  {
   "gid": "core",
@@ -161,7 +161,7 @@
   ],
   "slug": "serah-farron",
   "order": 2,
-  "img": ""
+  "img": "images/characters/serah-farron.webp"
  },
  {
   "gid": "core",
@@ -214,7 +214,7 @@
   ],
   "slug": "the-assistant",
   "order": 3,
-  "img": ""
+  "img": "images/characters/the-assistant.webp"
  },
  {
   "gid": "g01",
@@ -267,7 +267,7 @@
   ],
   "slug": "tommy-vercetti",
   "order": 4,
-  "img": ""
+  "img": "images/characters/tommy-vercetti.webp"
  },
  {
   "gid": "g01",
@@ -315,7 +315,7 @@
   ],
   "slug": "mercedes-cortez",
   "order": 5,
-  "img": ""
+  "img": "images/characters/mercedes-cortez.webp"
  },
  {
   "gid": "g01",
@@ -358,7 +358,7 @@
   ],
   "slug": "lance-vance",
   "order": 6,
-  "img": ""
+  "img": "images/characters/lance-vance.webp"
  },
  {
   "gid": "g01",
@@ -396,7 +396,7 @@
   ],
   "slug": "ken-rosenberg",
   "order": 7,
-  "img": ""
+  "img": "images/characters/ken-rosenberg.webp"
  },
  {
   "gid": "g01",
@@ -434,7 +434,7 @@
   ],
   "slug": "evelyn-ross",
   "order": 8,
-  "img": ""
+  "img": "images/characters/evelyn-ross.webp"
  },
  {
   "gid": "g01",
@@ -472,7 +472,7 @@
   ],
   "slug": "kent-paul",
   "order": 9,
-  "img": ""
+  "img": "images/characters/kent-paul.webp"
  },
  {
   "gid": "g02",
@@ -525,7 +525,7 @@
   ],
   "slug": "carl-cj-johnson",
   "order": 10,
-  "img": ""
+  "img": "images/characters/carl-cj-johnson.webp"
  },
  {
   "gid": "g02",
@@ -568,7 +568,7 @@
   ],
   "slug": "denise-robinson",
   "order": 11,
-  "img": ""
+  "img": "images/characters/denise-robinson.webp"
  },
  {
   "gid": "g02",
@@ -616,7 +616,7 @@
   ],
   "slug": "sean-sweet-johnson",
   "order": 12,
-  "img": ""
+  "img": "images/characters/sean-sweet-johnson.webp"
  },
  {
   "gid": "g02",
@@ -659,7 +659,7 @@
   ],
   "slug": "kendl-johnson",
   "order": 13,
-  "img": ""
+  "img": "images/characters/kendl-johnson.webp"
  },
  {
   "gid": "g02",
@@ -702,7 +702,7 @@
   ],
   "slug": "cesar-vialpando",
   "order": 14,
-  "img": ""
+  "img": "images/characters/cesar-vialpando.webp"
  },
  {
   "gid": "g03",
@@ -755,7 +755,7 @@
   ],
   "slug": "niko-bellic",
   "order": 15,
-  "img": ""
+  "img": "images/characters/niko-bellic.webp"
  },
  {
   "gid": "g03",
@@ -798,7 +798,7 @@
   ],
   "slug": "kate-mcreary",
   "order": 16,
-  "img": ""
+  "img": "images/characters/kate-mcreary.webp"
  },
  {
   "gid": "g03",
@@ -851,7 +851,7 @@
   ],
   "slug": "roman-bellic",
   "order": 17,
-  "img": ""
+  "img": "images/characters/roman-bellic.webp"
  },
  {
   "gid": "g03",
@@ -894,7 +894,7 @@
   ],
   "slug": "mallorie-bardas-bellic",
   "order": 18,
-  "img": ""
+  "img": "images/characters/mallorie-bardas-bellic.webp"
  },
  {
   "gid": "g03",
@@ -932,7 +932,7 @@
   ],
   "slug": "little-jacob",
   "order": 19,
-  "img": ""
+  "img": "images/characters/little-jacob.webp"
  },
  {
   "gid": "g04",
@@ -985,7 +985,7 @@
   ],
   "slug": "michael-de-santa",
   "order": 20,
-  "img": ""
+  "img": "images/characters/michael-de-santa.webp"
  },
  {
   "gid": "g04",
@@ -1028,7 +1028,7 @@
   ],
   "slug": "amanda-de-santa",
   "order": 21,
-  "img": ""
+  "img": "images/characters/amanda-de-santa.webp"
  },
  {
   "gid": "g04",
@@ -1071,7 +1071,7 @@
   ],
   "slug": "jimmy-de-santa",
   "order": 22,
-  "img": ""
+  "img": "images/characters/jimmy-de-santa.webp"
  },
  {
   "gid": "g04",
@@ -1114,7 +1114,7 @@
   ],
   "slug": "tracey-de-santa",
   "order": 23,
-  "img": ""
+  "img": "images/characters/tracey-de-santa.webp"
  },
  {
   "gid": "g04",
@@ -1167,7 +1167,7 @@
   ],
   "slug": "franklin-clinton",
   "order": 24,
-  "img": ""
+  "img": "images/characters/franklin-clinton.webp"
  },
  {
   "gid": "g04",
@@ -1210,7 +1210,7 @@
   ],
   "slug": "tanisha-jackson",
   "order": 25,
-  "img": ""
+  "img": "images/characters/tanisha-jackson.webp"
  },
  {
   "gid": "g04",
@@ -1268,7 +1268,7 @@
   ],
   "slug": "trevor-philips",
   "order": 26,
-  "img": ""
+  "img": "images/characters/trevor-philips.webp"
  },
  {
   "gid": "g04",
@@ -1306,7 +1306,7 @@
   ],
   "slug": "lester-crest",
   "order": 27,
-  "img": ""
+  "img": "images/characters/lester-crest.webp"
  },
  {
   "gid": "g04",
@@ -1344,7 +1344,7 @@
   ],
   "slug": "lamar-davis",
   "order": 28,
-  "img": ""
+  "img": "images/characters/lamar-davis.webp"
  },
  {
   "gid": "g05",
@@ -1397,7 +1397,7 @@
   ],
   "slug": "john-marston",
   "order": 29,
-  "img": ""
+  "img": "images/characters/john-marston.webp"
  },
  {
   "gid": "g05",
@@ -1440,7 +1440,7 @@
   ],
   "slug": "abigail-marston",
   "order": 30,
-  "img": ""
+  "img": "images/characters/abigail-marston.webp"
  },
  {
   "gid": "g05",
@@ -1483,7 +1483,7 @@
   ],
   "slug": "jack-marston",
   "order": 31,
-  "img": ""
+  "img": "images/characters/jack-marston.webp"
  },
  {
   "gid": "g05",
@@ -1521,7 +1521,7 @@
   ],
   "slug": "uncle",
   "order": 32,
-  "img": ""
+  "img": "images/characters/uncle.webp"
  },
  {
   "gid": "g06",
@@ -1579,7 +1579,7 @@
   ],
   "slug": "arthur-morgan",
   "order": 33,
-  "img": ""
+  "img": "images/characters/arthur-morgan.webp"
  },
  {
   "gid": "g06",
@@ -1622,7 +1622,7 @@
   ],
   "slug": "mary-gillis-morgan",
   "order": 34,
-  "img": ""
+  "img": "images/characters/mary-gillis-morgan.webp"
  },
  {
   "gid": "g06",
@@ -1660,7 +1660,7 @@
   ],
   "slug": "lenny-summers",
   "order": 35,
-  "img": ""
+  "img": "images/characters/lenny-summers.webp"
  },
  {
   "gid": "g07",
@@ -1718,7 +1718,7 @@
   ],
   "slug": "kazuma-kiryu",
   "order": 36,
-  "img": ""
+  "img": "images/characters/kazuma-kiryu.webp"
  },
  {
   "gid": "g07",
@@ -1771,7 +1771,7 @@
   ],
   "slug": "sayama-kaoru",
   "order": 37,
-  "img": ""
+  "img": "images/characters/sayama-kaoru.webp"
  },
  {
   "gid": "g07",
@@ -1824,7 +1824,7 @@
   ],
   "slug": "goro-majima",
   "order": 38,
-  "img": ""
+  "img": "images/characters/goro-majima.webp"
  },
  {
   "gid": "g07",
@@ -1867,7 +1867,7 @@
   ],
   "slug": "makoto-makimura",
   "order": 39,
-  "img": ""
+  "img": "images/characters/makoto-makimura.webp"
  },
  {
   "gid": "g08",
@@ -1920,7 +1920,7 @@
   ],
   "slug": "wei-shen",
   "order": 40,
-  "img": ""
+  "img": "images/characters/wei-shen.webp"
  },
  {
   "gid": "g08",
@@ -1963,7 +1963,7 @@
   ],
   "slug": "not-ping",
   "order": 41,
-  "img": ""
+  "img": "images/characters/not-ping.webp"
  },
  {
   "gid": "g08",
@@ -2001,7 +2001,7 @@
   ],
   "slug": "jackie-ma",
   "order": 42,
-  "img": ""
+  "img": "images/characters/jackie-ma.webp"
  },
  {
   "gid": "g09",
@@ -2054,7 +2054,7 @@
   ],
   "slug": "tommy-angelo",
   "order": 43,
-  "img": ""
+  "img": "images/characters/tommy-angelo.webp"
  },
  {
   "gid": "g09",
@@ -2102,7 +2102,7 @@
   ],
   "slug": "sarah-angelo",
   "order": 44,
-  "img": ""
+  "img": "images/characters/sarah-angelo.webp"
  },
  {
   "gid": "g09",
@@ -2140,7 +2140,7 @@
   ],
   "slug": "paulie-lombardo",
   "order": 45,
-  "img": ""
+  "img": "images/characters/paulie-lombardo.webp"
  },
  {
   "gid": "g10",
@@ -2193,7 +2193,7 @@
   ],
   "slug": "vito-scaletta",
   "order": 46,
-  "img": ""
+  "img": "images/characters/vito-scaletta.webp"
  },
  {
   "gid": "g10",
@@ -2236,7 +2236,7 @@
   ],
   "slug": "francesca-scaletta",
   "order": 47,
-  "img": ""
+  "img": "images/characters/francesca-scaletta.webp"
  },
  {
   "gid": "g10",
@@ -2274,7 +2274,7 @@
   ],
   "slug": "joe-barbaro",
   "order": 48,
-  "img": ""
+  "img": "images/characters/joe-barbaro.webp"
  },
  {
   "gid": "g11",
@@ -2327,7 +2327,7 @@
   ],
   "slug": "aiden-pearce",
   "order": 49,
-  "img": ""
+  "img": "images/characters/aiden-pearce.webp"
  },
  {
   "gid": "g11",
@@ -2375,7 +2375,7 @@
   ],
   "slug": "clara-lille",
   "order": 50,
-  "img": ""
+  "img": "images/characters/clara-lille.webp"
  },
  {
   "gid": "g11",
@@ -2413,7 +2413,7 @@
   ],
   "slug": "raymond-t-bone-kenney",
   "order": 51,
-  "img": ""
+  "img": "images/characters/raymond-t-bone-kenney.webp"
  },
  {
   "gid": "g12",
@@ -2466,7 +2466,7 @@
   ],
   "slug": "marcus-holloway",
   "order": 52,
-  "img": ""
+  "img": "images/characters/marcus-holloway.webp"
  },
  {
   "gid": "g12",
@@ -2504,7 +2504,7 @@
   ],
   "slug": "sitara-dhawan",
   "order": 53,
-  "img": ""
+  "img": "images/characters/sitara-dhawan.webp"
  },
  {
   "gid": "g12",
@@ -2542,7 +2542,7 @@
   ],
   "slug": "wrench-reginald-blechman",
   "order": 54,
-  "img": ""
+  "img": "images/characters/wrench-reginald-blechman.webp"
  },
  {
   "gid": "g13",
@@ -2595,7 +2595,7 @@
   ],
   "slug": "bruce-wayne",
   "order": 55,
-  "img": ""
+  "img": "images/characters/bruce-wayne.webp"
  },
  {
   "gid": "g13",
@@ -2638,7 +2638,7 @@
   ],
   "slug": "selina-kyle",
   "order": 56,
-  "img": ""
+  "img": "images/characters/selina-kyle.webp"
  },
  {
   "gid": "g13",
@@ -2686,7 +2686,7 @@
   ],
   "slug": "alfred-pennyworth",
   "order": 57,
-  "img": ""
+  "img": "images/characters/alfred-pennyworth.webp"
  },
  {
   "gid": "g13",
@@ -2724,7 +2724,7 @@
   ],
   "slug": "lucius-fox",
   "order": 58,
-  "img": ""
+  "img": "images/characters/lucius-fox.webp"
  },
  {
   "gid": "g13",
@@ -2762,7 +2762,7 @@
   ],
   "slug": "tiffany-fox",
   "order": 59,
-  "img": ""
+  "img": "images/characters/tiffany-fox.webp"
  },
  {
   "gid": "g14",
@@ -2815,7 +2815,7 @@
   ],
   "slug": "peter-parker-maguire",
   "order": 60,
-  "img": ""
+  "img": "images/characters/peter-parker-maguire.webp"
  },
  {
   "gid": "g14",
@@ -2858,7 +2858,7 @@
   ],
   "slug": "mary-jane-watson",
   "order": 61,
-  "img": ""
+  "img": "images/characters/mary-jane-watson.webp"
  },
  {
   "gid": "g14",
@@ -2911,7 +2911,7 @@
   ],
   "slug": "peter-parker-garfield",
   "order": 62,
-  "img": ""
+  "img": "images/characters/peter-parker-garfield.webp"
  },
  {
   "gid": "g14",
@@ -2954,7 +2954,7 @@
   ],
   "slug": "gwen-stacy",
   "order": 63,
-  "img": ""
+  "img": "images/characters/gwen-stacy.webp"
  },
  {
   "gid": "g14",
@@ -3007,7 +3007,7 @@
   ],
   "slug": "peter-parker-holland",
   "order": 64,
-  "img": ""
+  "img": "images/characters/peter-parker-holland.webp"
  },
  {
   "gid": "g14",
@@ -3050,7 +3050,7 @@
   ],
   "slug": "michelle-mj-jones-watson",
   "order": 65,
-  "img": ""
+  "img": "images/characters/michelle-mj-jones-watson.webp"
  },
  {
   "gid": "g14",
@@ -3098,7 +3098,7 @@
   ],
   "slug": "may-parker-aunt-may",
   "order": 66,
-  "img": ""
+  "img": "images/characters/may-parker-aunt-may.webp"
  },
  {
   "gid": "g15",
@@ -3151,7 +3151,7 @@
   ],
   "slug": "tony-stark",
   "order": 67,
-  "img": ""
+  "img": "images/characters/tony-stark.webp"
  },
  {
   "gid": "g15",
@@ -3194,7 +3194,7 @@
   ],
   "slug": "virginia-pepper-potts",
   "order": 68,
-  "img": ""
+  "img": "images/characters/virginia-pepper-potts.webp"
  },
  {
   "gid": "g15",
@@ -3237,7 +3237,7 @@
   ],
   "slug": "morgan-stark",
   "order": 69,
-  "img": ""
+  "img": "images/characters/morgan-stark.webp"
  },
  {
   "gid": "g16",
@@ -3295,7 +3295,7 @@
   ],
   "slug": "ezio-auditore-da-firenze",
   "order": 70,
-  "img": ""
+  "img": "images/characters/ezio-auditore-da-firenze.webp"
  },
  {
   "gid": "g16",
@@ -3343,7 +3343,7 @@
   ],
   "slug": "sofia-sartor",
   "order": 71,
-  "img": ""
+  "img": "images/characters/sofia-sartor.webp"
  },
  {
   "gid": "g16",
@@ -3381,7 +3381,7 @@
   ],
   "slug": "leonardo-da-vinci",
   "order": 72,
-  "img": ""
+  "img": "images/characters/leonardo-da-vinci.webp"
  },
  {
   "gid": "g17",
@@ -3434,7 +3434,7 @@
   ],
   "slug": "edward-kenway",
   "order": 73,
-  "img": ""
+  "img": "images/characters/edward-kenway.webp"
  },
  {
   "gid": "g17",
@@ -3477,7 +3477,7 @@
   ],
   "slug": "caroline-scott-kenway",
   "order": 74,
-  "img": ""
+  "img": "images/characters/caroline-scott-kenway.webp"
  },
  {
   "gid": "g17",
@@ -3515,7 +3515,7 @@
   ],
   "slug": "adewale",
   "order": 75,
-  "img": ""
+  "img": "images/characters/adewale.webp"
  },
  {
   "gid": "g18",
@@ -3568,7 +3568,7 @@
   ],
   "slug": "jill-valentine",
   "order": 76,
-  "img": ""
+  "img": "images/characters/jill-valentine.webp"
  },
  {
   "gid": "g18",
@@ -3621,7 +3621,7 @@
   ],
   "slug": "leon-s-kennedy",
   "order": 77,
-  "img": ""
+  "img": "images/characters/leon-s-kennedy.webp"
  },
  {
   "gid": "g18",
@@ -3669,7 +3669,7 @@
   ],
   "slug": "chris-redfield",
   "order": 78,
-  "img": ""
+  "img": "images/characters/chris-redfield.webp"
  },
  {
   "gid": "g18",
@@ -3712,7 +3712,7 @@
   ],
   "slug": "ada-wong",
   "order": 79,
-  "img": ""
+  "img": "images/characters/ada-wong.webp"
  },
  {
   "gid": "g18",
@@ -3755,7 +3755,7 @@
   ],
   "slug": "sherry-birkin",
   "order": 80,
-  "img": ""
+  "img": "images/characters/sherry-birkin.webp"
  },
  {
   "gid": "g19",
@@ -3808,7 +3808,7 @@
   ],
   "slug": "agent-47",
   "order": 81,
-  "img": ""
+  "img": "images/characters/agent-47.webp"
  },
  {
   "gid": "g19",
@@ -3851,7 +3851,7 @@
   ],
   "slug": "diana-burnwood",
   "order": 82,
-  "img": ""
+  "img": "images/characters/diana-burnwood.webp"
  },
  {
   "gid": "g19",
@@ -3894,7 +3894,7 @@
   ],
   "slug": "victoria",
   "order": 83,
-  "img": ""
+  "img": "images/characters/victoria.webp"
  },
  {
   "gid": "g20",
@@ -3947,7 +3947,7 @@
   ],
   "slug": "jason-brody",
   "order": 84,
-  "img": ""
+  "img": "images/characters/jason-brody.webp"
  },
  {
   "gid": "g20",
@@ -3990,7 +3990,7 @@
   ],
   "slug": "lisa-snow",
   "order": 85,
-  "img": ""
+  "img": "images/characters/lisa-snow.webp"
  },
  {
   "gid": "g20",
@@ -4033,7 +4033,7 @@
   ],
   "slug": "riley-brody",
   "order": 86,
-  "img": ""
+  "img": "images/characters/riley-brody.webp"
  },
  {
   "gid": "g21",
@@ -4086,7 +4086,7 @@
   ],
   "slug": "ajay-ghale",
   "order": 87,
-  "img": ""
+  "img": "images/characters/ajay-ghale.webp"
  },
  {
   "gid": "g21",
@@ -4124,7 +4124,7 @@
   ],
   "slug": "hurk-drubman-jr",
   "order": 88,
-  "img": ""
+  "img": "images/characters/hurk-drubman-jr.webp"
  },
  {
   "gid": "g22",
@@ -4177,7 +4177,7 @@
   ],
   "slug": "max-rockatansky",
   "order": 89,
-  "img": ""
+  "img": "images/characters/max-rockatansky.webp"
  },
  {
   "gid": "g22",
@@ -4220,7 +4220,7 @@
   ],
   "slug": "jessie-rockatansky",
   "order": 90,
-  "img": ""
+  "img": "images/characters/jessie-rockatansky.webp"
  },
  {
   "gid": "g22",
@@ -4263,7 +4263,7 @@
   ],
   "slug": "sprog-rockatansky",
   "order": 91,
-  "img": ""
+  "img": "images/characters/sprog-rockatansky.webp"
  },
  {
   "gid": "g22",
@@ -4301,7 +4301,7 @@
   ],
   "slug": "hope",
   "order": 92,
-  "img": ""
+  "img": "images/characters/hope.webp"
  },
  {
   "gid": "g22",
@@ -4339,7 +4339,7 @@
   ],
   "slug": "glory",
   "order": 93,
-  "img": ""
+  "img": "images/characters/glory.webp"
  },
  {
   "gid": "g22",
@@ -4377,7 +4377,7 @@
   ],
   "slug": "chumbucket",
   "order": 94,
-  "img": ""
+  "img": "images/characters/chumbucket.webp"
  },
  {
   "gid": "g23",
@@ -4430,7 +4430,7 @@
   ],
   "slug": "lee-everett",
   "order": 95,
-  "img": ""
+  "img": "images/characters/lee-everett.webp"
  },
  {
   "gid": "g23",
@@ -4483,7 +4483,7 @@
   ],
   "slug": "clementine",
   "order": 96,
-  "img": ""
+  "img": "images/characters/clementine.webp"
  },
  {
   "gid": "g23",
@@ -4526,7 +4526,7 @@
   ],
   "slug": "alvin-jr-aj",
   "order": 97,
-  "img": ""
+  "img": "images/characters/alvin-jr-aj.webp"
  },
  {
   "gid": "g24",
@@ -4579,7 +4579,7 @@
   ],
   "slug": "bigby-wolf",
   "order": 98,
-  "img": ""
+  "img": "images/characters/bigby-wolf.webp"
  },
  {
   "gid": "g24",
@@ -4622,7 +4622,7 @@
   ],
   "slug": "snow-white",
   "order": 99,
-  "img": ""
+  "img": "images/characters/snow-white.webp"
  },
  {
   "gid": "g25",
@@ -4675,7 +4675,7 @@
   ],
   "slug": "joel-miller",
   "order": 100,
-  "img": ""
+  "img": "images/characters/joel-miller.webp"
  },
  {
   "gid": "g25",
@@ -4728,7 +4728,7 @@
   ],
   "slug": "ellie-williams",
   "order": 101,
-  "img": ""
+  "img": "images/characters/ellie-williams.webp"
  },
  {
   "gid": "g25",
@@ -4771,7 +4771,7 @@
   ],
   "slug": "tess",
   "order": 102,
-  "img": ""
+  "img": "images/characters/tess.webp"
  },
  {
   "gid": "g25",
@@ -4814,7 +4814,7 @@
   ],
   "slug": "dina",
   "order": 103,
-  "img": ""
+  "img": "images/characters/dina.webp"
  },
  {
   "gid": "g25",
@@ -4857,7 +4857,7 @@
   ],
   "slug": "sarah-miller",
   "order": 104,
-  "img": ""
+  "img": "images/characters/sarah-miller.webp"
  },
  {
   "gid": "g26",
@@ -4910,7 +4910,7 @@
   ],
   "slug": "naia",
   "order": 105,
-  "img": ""
+  "img": "images/characters/naia.webp"
  },
  {
   "gid": "g26",
@@ -4963,7 +4963,7 @@
   ],
   "slug": "naiee",
   "order": 106,
-  "img": ""
+  "img": "images/characters/naiee.webp"
  },
  {
   "gid": "g26",
@@ -5011,7 +5011,7 @@
   ],
   "slug": "the-father",
   "order": 107,
-  "img": ""
+  "img": "images/characters/the-father.webp"
  },
  {
   "gid": "g27",
@@ -5074,7 +5074,7 @@
   ],
   "slug": "lara-croft",
   "order": 108,
-  "img": ""
+  "img": "images/characters/lara-croft.webp"
  },
  {
   "gid": "g27",
@@ -5112,7 +5112,7 @@
   ],
   "slug": "jonah-maiava",
   "order": 109,
-  "img": ""
+  "img": "images/characters/jonah-maiava.webp"
  },
  {
   "gid": "g28",
@@ -5165,7 +5165,7 @@
   ],
   "slug": "deacon-st-john",
   "order": 110,
-  "img": ""
+  "img": "images/characters/deacon-st-john.webp"
  },
  {
   "gid": "g28",
@@ -5208,7 +5208,7 @@
   ],
   "slug": "sarah-whitaker",
   "order": 111,
-  "img": ""
+  "img": "images/characters/sarah-whitaker.webp"
  },
  {
   "gid": "g28",
@@ -5246,7 +5246,7 @@
   ],
   "slug": "william-boozer-gray",
   "order": 112,
-  "img": ""
+  "img": "images/characters/william-boozer-gray.webp"
  },
  {
   "gid": "e1",
@@ -5299,7 +5299,7 @@
   ],
   "slug": "gwyn",
   "order": 113,
-  "img": ""
+  "img": "images/characters/gwyn.webp"
  },
  {
   "gid": "e1",
@@ -5342,7 +5342,7 @@
   ],
   "slug": "solaire-of-astora",
   "order": 114,
-  "img": ""
+  "img": "images/characters/solaire-of-astora.webp"
  },
  {
   "gid": "e2",
@@ -5395,7 +5395,7 @@
   ],
   "slug": "ultimecia",
   "order": 115,
-  "img": ""
+  "img": "images/characters/ultimecia.webp"
  },
  {
   "gid": "e2",
@@ -5438,7 +5438,7 @@
   ],
   "slug": "max-caulfield",
   "order": 116,
-  "img": ""
+  "img": "images/characters/max-caulfield.webp"
  },
  {
   "gid": "e2",
@@ -5481,7 +5481,7 @@
   ],
   "slug": "chloe-price",
   "order": 117,
-  "img": ""
+  "img": "images/characters/chloe-price.webp"
  },
  {
   "gid": "e3",
@@ -5534,7 +5534,7 @@
   ],
   "slug": "arlecchino",
   "order": 118,
-  "img": ""
+  "img": "images/characters/arlecchino.webp"
  },
  {
   "gid": "e3",
@@ -5577,7 +5577,7 @@
   ],
   "slug": "connor",
   "order": 119,
-  "img": ""
+  "img": "images/characters/connor.webp"
  },
  {
   "gid": "e3",
@@ -5620,7 +5620,7 @@
   ],
   "slug": "markus",
   "order": 120,
-  "img": ""
+  "img": "images/characters/markus.webp"
  },
  {
   "gid": "e3",
@@ -5663,7 +5663,7 @@
   ],
   "slug": "north",
   "order": 121,
-  "img": ""
+  "img": "images/characters/north.webp"
  },
  {
   "gid": "e4",
@@ -5716,7 +5716,7 @@
   ],
   "slug": "harley-quinn-dr-harleen-quinzel",
   "order": 122,
-  "img": ""
+  "img": "images/characters/harley-quinn-dr-harleen-quinzel.webp"
  },
  {
   "gid": "e4",
@@ -5759,7 +5759,7 @@
   ],
   "slug": "aerith-gainsborough",
   "order": 123,
-  "img": ""
+  "img": "images/characters/aerith-gainsborough.webp"
  },
  {
   "gid": "e4",
@@ -5802,7 +5802,7 @@
   ],
   "slug": "tifa-lockhart",
   "order": 124,
-  "img": ""
+  "img": "images/characters/tifa-lockhart.webp"
  },
  {
   "gid": "e4",
@@ -5845,7 +5845,7 @@
   ],
   "slug": "dr-angela-mercy-ziegler",
   "order": 125,
-  "img": ""
+  "img": "images/characters/dr-angela-mercy-ziegler.webp"
  },
  {
   "gid": "e5",
@@ -5898,7 +5898,7 @@
   ],
   "slug": "joker",
   "order": 126,
-  "img": ""
+  "img": "images/characters/joker.webp"
  },
  {
   "gid": "e5",
@@ -5941,7 +5941,7 @@
   ],
   "slug": "handsome-jack",
   "order": 127,
-  "img": ""
+  "img": "images/characters/handsome-jack.webp"
  },
  {
   "gid": "e5",
@@ -5984,7 +5984,7 @@
   ],
   "slug": "deadpool-wade-wilson",
   "order": 128,
-  "img": ""
+  "img": "images/characters/deadpool-wade-wilson.webp"
  },
  {
   "gid": "e5",
@@ -6027,7 +6027,7 @@
   ],
   "slug": "v",
   "order": 129,
-  "img": ""
+  "img": "images/characters/v.webp"
  },
  {
   "gid": "e5",
@@ -6070,7 +6070,7 @@
   ],
   "slug": "johnny-silverhand",
   "order": 130,
-  "img": ""
+  "img": "images/characters/johnny-silverhand.webp"
  },
  {
   "gid": "mystery",
@@ -6118,6 +6118,6 @@
   ],
   "slug": "old-lady-khala",
   "order": 131,
-  "img": ""
+  "img": "images/characters/old-lady-khala.webp"
  }
 ]

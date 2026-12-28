@@ -9,7 +9,7 @@ nav.bar,.cvg,.orn,body>header.hero>.down,.cmp,.orb,.candle,.fb,.fn,#am,#fx{displ
 .nxh a,.nxh button{color:#efe9d8;text-decoration:none;font:500 14px 'Noto Serif Bengali',serif}
 .nxh .br{display:flex;align-items:center;gap:10px;margin-right:auto;font:700 15px 'Cormorant Garamond',serif;letter-spacing:.24em;color:#e6c477}.nxh .br img{height:24px;width:auto}
 .nxh .ln a{padding:8px 11px;border-radius:6px}.nxh .ln a:hover,.nxh .ln a[aria-current]{color:#e6c477}
-.nxh .ic{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:none;border:0;cursor:pointer;color:#c9a24b}.nxh .ic:hover{background:#c9a24b22;color:#e6c477}
+.nxh .ic{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:none;border:0;cursor:pointer;color:#c9a24b}.nxh .ic:hover{background:#c9a24b22;color:#e6c477}
 .nxh svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .nxh .mb{display:none}.nxs{display:none}
 @media(max-width:760px){.nxh .ln{display:none}.nxh .mb{display:inline-grid}
