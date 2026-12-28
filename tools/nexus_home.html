@@ -1,0 +1,109 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>AkD Nexus · যে গল্পের শেষ নেই</title>__META__
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;700&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070b18;--ink:#f3ecda;--mut:#9fa8c3;--g:#e2bd6b;--l:#26304f;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 'Hind Siliguri',sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Noto Serif Bengali',serif;line-height:1.5;margin:0}a{color:inherit;text-decoration:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}main{position:relative;z-index:1;max-width:760px;margin:auto;padding:0 20px}
+.hero{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:16px}
+.gate{position:relative;width:min(290px,78vw);aspect-ratio:3/4;border:2px solid var(--g);border-radius:200px 200px 0 0;overflow:hidden;box-shadow:0 0 60px #e2bd6b44,inset 0 0 30px #e2bd6b33}
+.gate .in{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 55%,#f7dc9a55,#111a38 65%)}
+.gate .in img{width:92%;animation:fl 5s ease-in-out infinite}
+.door{position:absolute;top:0;bottom:0;width:50%;background:linear-gradient(90deg,#141d3c,#0c1228);border:1px solid #e2bd6b88;transition:transform 2.2s cubic-bezier(.7,0,.2,1) .5s}
+.door.a{left:0}.door.b{right:0}.open .a{transform:translateX(-101%)}.open .b{transform:translateX(101%)}
+@keyframes fl{50%{transform:translateY(-10px)}}
+h1{font-size:clamp(27px,7vw,42px)}.btn{display:inline-block;background:var(--g);color:#16100a;font-weight:600;padding:12px 30px;border-radius:40px}
+section{padding:54px 0;scroll-margin-top:60px}h2{font-size:25px;margin-bottom:22px}
+.rv{opacity:0;transform:translateY(28px);transition:.8s}.rv.on{opacity:1;transform:none}
+.vols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vol{height:230px;border-radius:120px 120px 8px 8px;border:1px solid var(--l);background:#0f1732;color:var(--ink);font:inherit;padding:30px 12px;cursor:pointer;transition:.4s}
+.vol b{display:block;font:700 40px 'Noto Serif Bengali';color:var(--g)}.vol small{color:var(--mut);display:block}
+.vol[aria-pressed=true]{border-color:var(--g);box-shadow:0 0 34px #e2bd6b55;transform:translateY(-6px)}
+.th{position:relative;margin-top:30px;padding-left:34px}.th:before{content:"";position:absolute;left:9px;top:0;bottom:0;width:2px;background:linear-gradient(var(--g),#e2bd6b22);transform-origin:top;animation:dr 1.4s both}
+@keyframes dr{from{transform:scaleY(0)}}
+.kn{display:block;position:relative;padding:12px 0;border-bottom:1px solid var(--l);animation:in .6s both}
+.kn:before{content:"";position:absolute;left:-30px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--g)}
+.kn small{color:var(--mut);display:block}@keyframes in{from{opacity:0;transform:translateX(24px)}}
+.more{background:none;border:1px solid var(--g);color:var(--g);border-radius:40px;padding:10px 22px;margin-top:18px;font:inherit;cursor:pointer}
+.row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0 14px}
+.fc{flex:0 0 190px;height:270px;perspective:900px;scroll-snap-align:start;background:none;border:0;padding:0;color:var(--ink);font:inherit;cursor:pointer}
+.fc span{display:block;position:relative;height:100%;transform-style:preserve-3d;transition:transform .7s}.fc.f span{transform:rotateY(180deg)}
+.fc i{position:absolute;inset:0;backface-visibility:hidden;border:1px solid #e2bd6b77;border-radius:95px 95px 10px 10px;overflow:hidden;background:#0f1732;font-style:normal}
+.fc img{width:100%;height:100%;object-fit:cover}.fc i+i{transform:rotateY(180deg);display:flex;flex-direction:column;justify-content:center;gap:8px;padding:16px}
+.w{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.w a{border:1px solid var(--l);padding:18px;border-radius:12px;background:#0f1732cc}
+footer{text-align:center;color:var(--mut);padding:30px 0 50px}
+nav{position:fixed;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top,0px) + 8px) 12px 8px;display:flex;align-items:center;gap:2px;background:#070b18ee;border-bottom:1px solid var(--l);z-index:9}
+nav>b{margin-right:auto;color:var(--g);letter-spacing:2px;font-size:14px}
+.ib{width:40px;height:40px;display:grid;place-items:center;background:none;border:0;color:var(--g);cursor:pointer;padding:0}
+.ib svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pan{position:fixed;top:calc(env(safe-area-inset-top,0px) + 57px);left:0;right:0;max-height:70vh;overflow:auto;background:#0c1228;border-bottom:1px solid var(--g);z-index:9;padding:10px 20px}.pan[hidden]{display:none}
+.pan a{display:block;padding:11px 0;border-bottom:1px solid var(--l)}
+.pan input{width:100%;padding:12px;background:#070b18;border:1px solid var(--g);border-radius:8px;color:var(--ink);font:inherit}
+.bk{position:fixed;left:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);z-index:8;display:flex;gap:8px}.bk .ib{border:1px solid #e2bd6b88;border-radius:50%;background:#0c1228ee}
+.hero{position:relative;padding:70px 0 30px}.gate,.hero h1,.hero .btn{z-index:1}
+.drift{position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);overflow:hidden;pointer-events:none}
+.drift img{position:absolute;width:92px;height:124px;object-fit:cover;border-radius:46px 46px 8px 8px;opacity:.2;animation:dv 11s ease-in-out infinite alternate}
+@keyframes dv{to{transform:translate(18px,-34px) rotate(5deg)}}
+#lg{background:none;border:0;padding:0;margin-right:auto;cursor:pointer}#lg img{height:40px;display:block}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:8;display:flex;justify-content:space-around;background:#0c1228f2;border-top:1px solid var(--l);padding:4px 0 calc(env(safe-area-inset-bottom,0px) + 4px)}.tabs .ib{width:64px;height:46px;align-content:center;font:11px 'Hind Siliguri'}.tabs small{display:block;line-height:1.3}
+main{padding-bottom:70px}.cont{display:block;margin-top:20px;border:1px solid var(--g);background:#e2bd6b1f;padding:14px;border-radius:12px}.cont[hidden],#info[hidden]{display:none}
+.fc{position:relative;border:1px solid #e2bd6b77;border-radius:95px 95px 10px 10px;overflow:hidden}.fc.on{border-color:var(--g);box-shadow:0 0 24px #e2bd6b66}.fc em{position:absolute;left:0;right:0;bottom:0;padding:30px 8px 8px;background:linear-gradient(transparent,#070b18);font-style:normal;font-weight:600}.fc small{display:block;font-weight:400;color:var(--g)}
+#info{border:1px solid var(--g);border-radius:12px;padding:16px;margin-bottom:18px}#info b{color:var(--g)}#info .more{display:inline-block;margin:0}
+.vid{display:block;position:relative;width:100%;aspect-ratio:16/9;padding:0;border:1px solid var(--g);border-radius:12px;overflow:hidden;background:#000;cursor:pointer}.vid img{width:100%;height:100%;object-fit:cover}.vid b{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:66px;height:66px;line-height:66px;border-radius:50%;background:var(--g);color:#16100a;font-size:24px}
+.w{grid-template-columns:1fr}.w a.wc{display:flex;align-items:center;gap:16px;position:relative;overflow:hidden;border-color:#e2bd6b55}
+.wc svg{width:52px;height:52px;flex:none;fill:none;stroke:var(--g);stroke-width:2;stroke-linejoin:round}.wc span{flex:1}.wc i{font-style:normal;color:var(--g);animation:nud 1.4s ease-in-out infinite}
+.wc:after{content:"";position:absolute;top:0;bottom:0;width:60px;left:-90px;background:linear-gradient(90deg,transparent,#e2bd6b33,transparent);animation:shine 4s infinite}
+.spin{transform-origin:24px 24px;animation:spin 12s linear infinite}.draw{stroke-dasharray:140;animation:dl 4s ease-in-out infinite}.flame{transform-origin:24px 25px;animation:fk 1.6s ease-in-out infinite;fill:#e2bd6b44}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes dl{0%{stroke-dashoffset:140}40%,100%{stroke-dashoffset:0}}@keyframes fk{50%{transform:scale(1.12,.9)}}@keyframes nud{50%{transform:translateX(7px)}}@keyframes shine{40%,100%{left:120%}}
+.me{text-align:center}.me h3{margin-top:14px}.me p{margin:4px 0;color:var(--mut)}.me q{display:block;font-style:italic;color:var(--g);margin:14px 0 22px}
+.ring{width:170px;height:170px;margin:auto;border-radius:50%;padding:4px;position:relative;overflow:hidden}.ring:before{content:"";position:absolute;inset:-30%;background:conic-gradient(var(--g),transparent 40%,var(--g));animation:spin 5s linear infinite}
+.ring img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:top;display:block}
+.qr{position:relative;width:180px;margin:auto;background:#fff;padding:10px;border-radius:14px;overflow:hidden}.qr img{width:100%;display:block}.qr i{position:absolute;left:8px;right:8px;top:8px;height:2px;background:var(--g);box-shadow:0 0 10px var(--g);animation:scan 2.4s ease-in-out infinite alternate}@keyframes scan{to{top:calc(100% - 10px)}}.me .btn{margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.nxh,.nxfab,.nxf,.akdbar{display:none!important}
+</style></head><body><canvas id="sky"></canvas>
+<nav><button id="lg" aria-label="Home"><img src="images/logo.webp" alt="AkD Nexus"></button>
+<button class="ib" id="sb" aria-label="খোঁজো"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg></button>
+<a class="ib" aria-label="YouTube" target="_blank" href="https://www.youtube.com/@AkDNexus"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a>
+<a class="ib" aria-label="Instagram" target="_blank" href="https://www.instagram.com/alamin_dipto"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></a>
+<a class="ib" aria-label="প্রোফাইল" href="about.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg></a>
+<button class="ib" id="mb" aria-label="মেনু"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav>
+<div class="pan" id="menu" hidden></div><div class="pan" id="find" hidden><input id="q" placeholder="অধ্যায় বা চরিত্রের নাম"><div id="res"></div></div>
+<div class="tabs"><button class="ib" id="back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><small>Back</small></button><button class="ib" id="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></svg><small>Home</small></button><a class="ib" href="#story"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM9 4v16"/></svg><small>Stories</small></a><a class="ib" href="#people"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><small>Characters</small></a><a class="ib" href="world.html"><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg><small>Map</small></a></div>
+<main>
+<header class="hero"><div class="drift" id="drift"></div><div class="gate" id="gate"><div class="in"><img src="images/logo.webp" alt="AkD Nexus"></div><div class="door a"></div><div class="door b"></div></div>
+<h1>যে গল্পের শেষ নেই,<br>তার ঠিকানা এখানে।</h1><a class="btn" id="go" href="#story">দরজা পেরিয়ে পড়ো</a></header>
+<section id="intro"><h2 class="rv">এই universe টা কী?</h2><div class="rv"><p>AkD Nexus একটা নিজস্ব সৃজনশীল জগৎ। বিভিন্ন গেমের অসমাপ্ত গল্পের মানুষগুলো এখানে শান্তিতে বাঁচার জায়গা পায়।</p><p>কোনো গল্প নতুন করে লেখা হয় না। character যেমন, তেমনই থাকে: স্বভাব, স্মৃতি আর সম্পর্কসহ। নতুন শুরু হয় অতীতের ওপর ভর করে।</p></div></section>
+<section id="story"><h2 class="rv">গল্পের সুতো</h2><div class="vols rv" id="vols"></div><a class="cont" id="cont" hidden></a><div class="th" id="th"></div><button class="more" id="more"></button></section>
+<section id="people"><h2 class="rv">দরজার ওপারের মানুষ</h2><div class="row rv" id="cast"></div><div id="info" hidden></div><a class="btn" href="characters.html">সব চরিত্র দেখুন</a></section><section><h2 class="rv">What is AkD Nexus?</h2><p class="rv">গল্পে নামার আগে ভিডিওটা দেখে নাও: এই জগৎ কী, আর এর নিয়ম কী। গল্পগুলোর ভিডিওও এই YouTube channel-এ দেখা যাবে।</p><button class="vid rv" id="vid"><img src="images/video-poster.webp" alt="AkD Nexus পরিচিতি ভিডিও"><b>▶</b></button></section>
+<section><h2 class="rv">Explore the World · জগৎ</h2><div class="w rv"><a class="wc" href="world.html"><svg viewBox="0 0 48 48"><circle class="spin" cx="24" cy="24" r="20" stroke-dasharray="5 7"/><path class="draw" d="M11 30l8-12 9 8 9-13"/></svg><span><h3>World Atlas</h3>মানচিত্র: প্রতিটা অঞ্চল আর পথ</span><i>→</i></a><a class="wc" href="canon.html"><svg viewBox="0 0 48 48"><path class="draw" d="M24 6l15 6v11c0 10-7 16-15 19-8-3-15-9-15-19V12z M17 24l5 5 10-11"/></svg><span><h3>The Code of Nexus</h3>নিয়ম: যে কথায় এই জগৎ চলে</span><i>→</i></a><a class="wc" href="memory.html"><svg viewBox="0 0 48 48"><path d="M14 42h20M18 42V30h12v12"/><path class="flame" d="M24 6c8 9 7 17 0 19-7-2-8-10 0-19z"/></svg><span><h3>Hall of Memory</h3>স্মৃতিঘর: যাঁদের ভোলা হয় না</span><i>→</i></a></div></section>
+
+<section id="me"><h2 class="rv">The Creator</h2><div class="me rv"><div class="ring"><img src="images/akd-smile.webp" alt="Al-Amin Khan Dipto"></div><h3>Al-Amin Khan Dipto (AkD)</h3><p>Founder · Creative Director</p><q>The past is not a burden. It is the foundation of identity.</q><div class="qr"><img src="images/instagram-qr.png" alt="Instagram QR"><i></i></div><p>ফোনের ক্যামেরা দিয়ে scan করো</p><a class="btn" target="_blank" href="https://www.instagram.com/alamin_dipto">@alamin_dipto</a></div></section><footer>Nothing is Forgotten.</footer></main>
+<script>
+function pick(i){cur=i;all=false;draw()}
+function keep(c){try{localStorage.setItem('akd-last',JSON.stringify(c))}catch(e){}cont(c)}
+function cont(c){if(!c){try{c=JSON.parse(localStorage.getItem('akd-last'))}catch(e){}}if(!c)return;var a=document.getElementById('cont');a.hidden=false;a.href=c.u;a.textContent='পড়া চালিয়ে যাও: অধ্যায় '+c.n+', '+c.t+' ▸'}
+var ALL=__ALL__,CH=__CH__,V=__VOL__,P=__CAST__,cur=V.length-1,all=false,$=function(i){return document.getElementById(i)},S='';
+function el(t,c,h){var e=document.createElement(t);e.className=c;e.innerHTML=h;return e}
+function draw(){var l=CH.filter(function(c){return c.v==cur+1}),s=all?l:l.slice(0,5);$('th').replaceWith(el('div','th',''));var t=document.querySelector('.th');t.id='th';
+s.forEach(function(c,i){var a=el('a','kn','<small>অধ্যায় '+c.n+' · '+c.d+'</small><h3>'+c.t+'</h3>');a.href=S+c.u;a.onclick=function(){keep(c)};a.style.animationDelay=Math.min(i,8)*.1+'s';t.appendChild(a)});
+$('more').textContent=all?'ছোট করো':'বিস্তারিত: সব '+l.length+'টা অধ্যায়';[].forEach.call($('vols').children,function(b,i){b.setAttribute('aria-pressed',i==cur)})}
+V.forEach(function(v,i){var b=el('button','vol','<b>'+v.r+'</b>'+v.t+'<small>'+v.s+'</small>');b.onclick=function(){pick(i)};$('vols').appendChild(b)});
+$('more').onclick=function(){all=!all;draw()};cur=0;draw();cont();
+P.forEach(function(c){var b=el('button','fc','<img alt="'+c.n+'" src="'+c.i+'"><em>'+c.n+'<small>'+c.g+'</small></em>');b.onclick=function(){var o=$('info');o.hidden=false;o.innerHTML='<img src="'+c.i+'" alt="'+c.n+'" style="float:right;width:92px;height:118px;object-fit:cover;object-position:top;border:1px solid var(--g);border-radius:46px 46px 8px 8px;margin:0 0 10px 12px"><h3>'+c.n+'</h3><b>'+c.g+' · '+c.ty+'</b><p>'+c.x+'</p><a class="more" href="'+S+'characters/'+c.s+'.html">পুরো নথি ▸</a>';[].forEach.call($('cast').children,function(k){k.classList.toggle('on',k==b)})};$('cast').appendChild(b)});
+setTimeout(function(){$('gate').classList.add('open')},200);
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('on')})});document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+[['Home','#top'],['Stories','#story'],['Volume I','#v1'],['Volume II','#v2'],['Characters','#people'],['Map',S+'world.html'],['Core',S+'canon.html'],['Legacy Hall',S+'memory.html'],['About',S+'about.html'],['Disclaimer',S+'legal.html']].forEach(function(m){var a=el('a','',m[0]);a.href=m[1];if(m[1][0]!='#')a.onclick=function(e){$('menu').hidden=true;var h=m[1];if(h=='#v1'||h=='#v2'){e.preventDefault();pick(+h[2]-1);$('story').scrollIntoView()}else if(h=='#top'){e.preventDefault();top0()}};$('menu').appendChild(a)});
+function tog(id){var o=$(id).hidden;$('menu').hidden=$('find').hidden=true;$(id).hidden=!o;if(o&&id=='find')$('q').focus()}
+$('mb').onclick=function(){tog('menu')};$('sb').onclick=function(){tog('find')};
+$('q').oninput=function(){var q=this.value.trim().toLowerCase(),r=$('res');r.innerHTML='';if(!q)return;var l=CH.map(function(c){return[c.t+' · অধ্যায় '+c.n,c.u]}).concat(ALL).filter(function(x){return x[0].toLowerCase().indexOf(q)>-1}).slice(0,12);
+l.forEach(function(x){var a=el('a','',x[0]);a.href=S+x[1];r.appendChild(a)});if(!l.length)r.textContent='কিছু পাওয়া যায়নি'};
+function top0(){$('menu').hidden=$('find').hidden=true;scrollTo({top:0,behavior:'smooth'})}
+$('home').onclick=top0;$('lg').onclick=top0;
+$('vid').onclick=function(){if(location.hostname.slice(-9)=='github.io'){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/FxTFdF02FLI?autoplay=1';f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;f.className='vid';this.replaceWith(f)}else window.open('https://youtu.be/FxTFdF02FLI')};var pos=[];document.addEventListener('click',function(e){if(e.target.closest('a[href^="#"]'))pos.push(scrollY)},true);
+$('back').onclick=function(){$('menu').hidden=$('find').hidden=true;if(pos.length)scrollTo({top:pos.pop(),behavior:'smooth'});else scrollBy({top:-innerHeight,behavior:'smooth'})};
+P.forEach(function(c,i){var m=el('img','','');m.src=c.i;m.alt='';var left=i%2==0;m.style.cssText=(left?'left:':'right:')+(1+(i%4)*3)+'%;top:'+(10+Math.floor(i/2)*22)+'%;animation-delay:-'+i*1.7+'s';$('drift').appendChild(m)});
+var c=$('sky'),x=c.getContext('2d'),D=[],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function size(){c.width=innerWidth;c.height=innerHeight}size();onresize=size;for(var i=0;i<60;i++)D.push([Math.random(),Math.random(),Math.random()*1.8+.4,Math.random()+.3]);
+(function f(){x.clearRect(0,0,c.width,c.height);x.fillStyle='#e2bd6b';D.forEach(function(d){d[1]-=d[3]*.0005;if(d[1]<0)d[1]=1;x.globalAlpha=d[3]*.6;x.beginPath();x.arc(d[0]*c.width,d[1]*c.height,d[2],0,7);x.fill()});if(!still)requestAnimationFrame(f)})();
+</script></body></html>

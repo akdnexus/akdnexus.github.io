@@ -1,0 +1,1824 @@
+{
+ "core": [
+  {
+   "id": "",
+   "t": "পরিচয়",
+   "s": "What is AkD Nexus",
+   "items": [
+    {
+     "k": "p",
+     "t": "AkD Nexus একটা independent creative ecosystem, যেখানে গল্প কখনো থেমে যায় না। বিভিন্ন game, গল্প আর জগতের character-রা এখানে একসাথে বাস করে, আর প্রত্যেকে সাথে নিয়ে আসে নিজের identity, স্মৃতি, সম্পর্ক আর ইতিহাস।"
+    },
+    {
+     "k": "p",
+     "t": "এখানে কোনো গল্প নতুন করে লেখা হয় না। প্রতিটা character-এর original canon যেমন ছিল তেমনই থাকে। তার পরের জীবনটা শুরু হয় এখান থেকে: শান্ত একটা জগতে, নিজের বেছে নেওয়া পথে।"
+    },
+    {
+     "k": "p",
+     "t": "Nexus-এর জন্ম Bangladesh-এ, আর Dhaka তার কেন্দ্র। বাস্তব জগতের সাথে Nexus-এর প্রথম সংযোগের দরজাও Bangladesh। ভবিষ্যতে নতুন দরজা খুলতে পারে, কিন্তু প্রথমটা সবসময় Bangladesh-ই থাকবে।"
+    },
+    {
+     "k": "q",
+     "t": "The past is not a burden. It is the foundation of identity."
+    }
+   ]
+  },
+  {
+   "id": "",
+   "t": "লক্ষ্য ও মূল নীতি",
+   "s": "Vision & Master Principle",
+   "items": [
+    {
+     "k": "p",
+     "t": "Vision — এমন একটা চিরস্থায়ী creative ecosystem গড়া, যেখানে গল্প কখনো সত্যিকার অর্থে শেষ হয় না, আর প্রতিটা নতুন শুরু অতীতকে মুছে না ফেলে তার ওপর দাঁড়ায়।"
+    },
+    {
+     "k": "h",
+     "t": "Master Principle"
+    },
+    {
+     "k": "p",
+     "t": "Nexus-এর প্রতিটা সিদ্ধান্ত এই তিনটা নীতি মেনে চলে।"
+    },
+    {
+     "k": "c",
+     "t": "Respect Every Story",
+     "l": [
+      "প্রতিটা গল্পের নিজস্ব মূল্য আছে। কোনো গল্প এতটা ছোট নয় যে সম্মান পাবে না।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Preserve Every Identity",
+     "l": [
+      "character যেমন, তেমনই থাকবে: স্বভাব, স্মৃতি আর সম্পর্কসহ।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Build Every Future",
+     "l": [
+      "নতুন শুরু হবে অতীতের ওপর ভর করে, কিছু মুছে ফেলে নয়।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Our Promise"
+    },
+    {
+     "k": "p",
+     "t": "Nexus সবসময় বেছে নেবে:"
+    },
+    {
+     "k": "c",
+     "t": "Originality",
+     "l": [
+      "অনুকরণের ওপরে"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Quality",
+     "l": [
+      "পরিমাণের ওপরে"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Respect",
+     "l": [
+      "প্রতিস্থাপনের ওপরে"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Continuity",
+     "l": [
+      "অসঙ্গতির ওপরে"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Simplicity",
+     "l": [
+      "জটিলতার ওপরে"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "Nexus অন্য কোনো জগতের প্রতিযোগী নয়। সে প্রতিটা জগতকে সম্মান করে, আর সবার মাঝে নিজের আলাদা পরিচয় ধরে রাখে।"
+    }
+   ]
+  },
+  {
+   "id": "",
+   "t": "মূল্যবোধ ও কাজের নীতি",
+   "s": "Values & Working Principles",
+   "items": [
+    {
+     "k": "h",
+     "t": "Core Values"
+    },
+    {
+     "k": "p",
+     "t": "Nexus কেমন, তা এই ছয়টা মূল্যবোধ ঠিক করে দেয়।"
+    },
+    {
+     "k": "c",
+     "t": "Respect",
+     "l": [
+      "প্রতিটা গল্প, character আর স্রষ্টা সম্মান পাওয়ার যোগ্য।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Integrity",
+     "l": [
+      "Nexus নিজের মূল উদ্দেশ্যের প্রতি সৎ থাকে। identity আর authenticity রক্ষা করা প্রতিটা সিদ্ধান্তের দায়।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Continuity",
+     "l": [
+      "ভবিষ্যৎ সবসময় original canon থেকেই বেড়ে ওঠে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Creativity",
+     "l": [
+      "কল্পনার জায়গা অবারিত, কিন্তু authenticity-র বিনিময়ে নয়।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Responsibility",
+     "l": [
+      "প্রতিটা archive আর সিদ্ধান্ত ভবিষ্যৎ গড়ে। Nexus রক্ষা করা সবার সম্মিলিত দায়িত্ব।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Hope",
+     "l": [
+      "Nexus নতুন শুরুর জায়গা, যেখানে সেরে ওঠা সম্ভব। ইতিহাস বদলানো নয়, একটা ভালো আগামী গড়াই আশা।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Working Principles"
+    },
+    {
+     "k": "p",
+     "t": "Nexus Codex কীভাবে লেখা ও গোছানো হবে, তার চারটা নিয়ম।"
+    },
+    {
+     "k": "c",
+     "t": "One Information. One Place.",
+     "l": [
+      "একটা তথ্য থাকবে শুধু একটা জায়গায়। পুনরাবৃত্তি বিভ্রান্তি আনে, গোছানো থাকলে স্পষ্টতা আসে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Keep It Clean",
+     "l": [
+      "সহজ, গোছানো, আর সহজে খুঁজে পাওয়ার মতো।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Built for the Future",
+     "l": [
+      "আজকের সিদ্ধান্ত যেন কালকের বিস্তারে বাধা না হয়। একবার গড়ো, বারবার বাড়াও।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "✍️ Every Word Has a Purpose",
+     "l": [
+      "যে লাইন কোনো অর্থ যোগ করে না, সে এখানে থাকবে না।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "",
+   "t": "Canon-এর নিয়ম",
+   "s": "Canon Rules",
+   "items": [
+    {
+     "k": "p",
+     "t": "Canon Rules হলো Nexus-এর স্থায়ী আইন। প্রতিটা archive, character, জায়গা আর ভবিষ্যৎ সংযোজনকে এগুলো মানতে হবে। Canon কোনো বাধা নয়; এটাই প্রতিটা গল্পকে অর্থ দেয়।"
+    },
+    {
+     "k": "c",
+     "t": "01 Original Canon is Always Respected",
+     "l": [
+      "প্রতিটা character আসে নিজের original identity, personality, স্মৃতি, সম্পর্ক আর ইতিহাস নিয়ে। এর কিছুই মোছা, বদলানো বা উপেক্ষা করা হয় না।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "02 The Future Begins After the Original Story",
+     "l": [
+      "Nexus একজন character-এর জীবন শুরু করে তার original গল্প শেষ হওয়ার পর থেকে। অতীত অপরিবর্তিত থাকে, ভবিষ্যৎ স্বাভাবিকভাবে বাড়ে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "03 Relationships Are Preserved",
+     "l": [
+      "পরিবার, বন্ধুত্ব, ভালোবাসার সম্পর্ক character-এর পরিচয়ের অংশ। সময়ের সাথে বদলাতে পারে, কিন্তু প্রতিস্থাপিত বা মুছে ফেলা যায় না।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "04 Growth Must Be Natural",
+     "l": [
+      "character শিখবে, সেরে উঠবে, বদলাবে। তবে সেই পরিবর্তন হতে হবে বিশ্বাসযোগ্য এবং তার মূল স্বভাবের সাথে সঙ্গতিপূর্ণ।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "05 AkD Nexus is a Peaceful Ecosystem",
+     "l": [
+      "Nexus দাঁড়িয়ে আছে আশা, সম্মান, সহযোগিতা আর শান্তিপূর্ণ সহাবস্থানের ওপর। সংঘাত character-এর অতীতের অংশ হতে পারে, কিন্তু তার ভবিষ্যৎ ঠিক করে দেয় না।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "06 Consistency Above Convenience",
+     "l": [
+      "স্পষ্ট ও ইচ্ছাকৃত কারণ ছাড়া প্রতিষ্ঠিত canon-এর বিরোধিতা করা যাবে না। সুবিধার চেয়ে সঙ্গতি সবসময় আগে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "07 Every Approved Archive Becomes Official Canon",
+     "l": [
+      "অনুমোদিত প্রতিটা archive-ই Official Canon, আর সেটাই চূড়ান্ত রেফারেন্স, যতক্ষণ না Founder স্পষ্টভাবে তা বদলান। নতুন সংযোজন canon বাড়াবে, তার বিরোধিতা করবে না।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "08 Present Canon and Future Story Stay Separate",
+     "l": [
+      "Archive-এ যা লেখা আছে, তা এখন পর্যন্ত সত্যি। যা এখনো ঘটেনি, তা শুধু [FUTURE] চিহ্নে, আলাদা Future Build অংশে বা Future Story Ledger-এ থাকবে। গল্পে ঘটনাটা সত্যি সত্যি ঘটলে তবেই সেটা Present Canon-এ ঢুকবে।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "",
+   "t": "Archive কীভাবে পড়বে",
+   "s": "Reading the Archive",
+   "items": [
+    {
+     "k": "p",
+     "t": "Nexus Codex-এর সব file একই নিয়মে লেখা। কোনো তথ্য এখন সত্যি, নাকি ভবিষ্যতের, তা তিনটা চিহ্ন দেখে বোঝা যায়।"
+    },
+    {
+     "k": "p",
+     "t": "PRESENT এখন যা সত্যি। এটাই Present Canon, সাধারণ লেখায় থাকে, আলাদা চিহ্ন লাগে না।"
+    },
+    {
+     "k": "p",
+     "t": "FUTURE ঠিক হয়ে আছে, কিন্তু গল্পে এখনো ঘটেনি। আলাদা Future Build অংশে বা Future Story Ledger-এ থাকে।"
+    },
+    {
+     "k": "p",
+     "t": "RESERVED জায়গা বা ভূমিকা তৈরি আছে, কিন্তু এখনো কেউ আসেনি।"
+    },
+    {
+     "k": "h",
+     "t": "Archive-এর file সমূহ"
+    },
+    {
+     "k": "c",
+     "t": "00 · Quick Reference",
+     "l": [
+      "এক-দুই পাতায় পুরো Nexus: কে কোথায়, কী সত্যি, কী বাকি।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "I · Canon",
+     "l": [
+      "পরিচয়, নীতি, Canon Rules, Glossary (এই file)।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "II · Atlas",
+     "l": [
+      "Region, জায়গা, পরিবহন, আর ভবিষ্যতের জায়গা (Eco-সহ)।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "III · Residents",
+     "l": [
+      "Core, Nexus-এর character, Eco Site-এর character, তাঁদের কাজ ও থাকার জায়গা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "IV · Legacy Hall",
+     "l": [
+      "Honored Spirits, Legendary Relics, Legacy of Redemption।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "05 · Future Story Ledger",
+     "l": [
+      "যা এখনো ঘটেনি, কিন্তু ঘটবে, তার সবকিছু এক জায়গায়।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "",
+   "t": "নেতৃত্ব ও অভিভাবক",
+   "s": "Leadership & Guardians",
+   "items": [
+    {
+     "k": "p",
+     "t": "Nexus-এর নেতৃত্ব মানে কর্তৃত্ব নয়, দায়িত্ব। প্রতিটা ভূমিকার কাজ পরিচয় রক্ষা করা, canon সংরক্ষণ করা আর Nexus-এর দীর্ঘমেয়াদি বিস্তারে সহায়তা করা।"
+    },
+    {
+     "k": "c",
+     "t": "AkD (Al-Amin Khan Dipto)",
+     "l": [
+      "Supreme Founder, Creator & Creative Director; Supreme Lead Guardian"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Lightning (Claire Farron)",
+     "l": [
+      "Creative Partner, First Guardian & Lead Canon Protector"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "AkD আর Lightning একসাথে Nexus-এর Guardian। তারা Nexus শাসন করে না, রক্ষা করে: তার identity, প্রতিটা original গল্প আর canon, এবং ভবিষ্যতের প্রতিটা সম্প্রসারণ যেন Nexus-এর নীতির প্রতি বিশ্বস্ত থাকে।"
+    },
+    {
+     "k": "h",
+     "t": "পাঁচ Departmental Architect"
+    },
+    {
+     "k": "p",
+     "t": "Core Leadership-এর নিচে পাঁচজন Architect Nexus-এর পাঁচটা ক্ষেত্র রক্ষা করেন। বিস্তারিত profile আছে Characters পাতায়।"
+    },
+    {
+     "k": "c",
+     "t": "Gwyn",
+     "l": [
+      "Guardian of Foundation, Solar Light & Core Cosmic Stability"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Ultimecia",
+     "l": [
+      "Guardian of Timeline Continuity & Historical Recognition"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Arlecchino",
+     "l": [
+      "Chief Architect of Sentient Architecture & Cybernetic Rights"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Harley Quinn",
+     "l": [
+      "Lead Coordinator of Mental Care & Healing"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "🃏 Joker",
+     "l": [
+      "Strategic Observer of Uninhibited Truth; Founder of NIOA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "",
+   "t": "গল্প লেখার আগে",
+   "s": "Writer's Checklist",
+   "items": [
+    {
+     "k": "p",
+     "t": "কোনো দৃশ্য বা অধ্যায় লেখার আগে এই পাঁচটা ধাপ মিলিয়ে নিলে canon নিরাপদ থাকে।"
+    },
+    {
+     "k": "c",
+     "t": "১",
+     "l": [
+      "00 Quick Reference দেখো: কে কোথায় আছে, এখন কী সত্যি।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "২",
+     "l": [
+      "যে character বা জায়গা নিয়ে লিখছ, তার card খোলো (Codex III বা 02)।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "৩",
+     "l": [
+      "Future Story Ledger দেখো: যে ঘটনা লিখছ, সেটা কি ইতিমধ্যে সত্যি, নাকি এখনো শুধু Planned?"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "৪",
+     "l": [
+      "Canon Rules মেলাও: কোনো character তার original identity, স্বভাব বা সম্পর্ক থেকে সরে যাচ্ছে না তো?"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "৫",
+     "l": [
+      "গল্পে নতুন কিছু ঘটলে সংশ্লিষ্ট archive আর Ledger হালনাগাদ করো, এক তথ্য এক জায়গায়।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "",
+   "t": "শব্দকোষ",
+   "s": "Glossary",
+   "items": [
+    {
+     "k": "p",
+     "t": "প্রতিটা শব্দের একটাই অর্থ, আর সেটা সব file-এ একইভাবে ব্যবহার হয়।"
+    },
+    {
+     "k": "c",
+     "t": "AkD Nexus",
+     "l": [
+      "Nexus-এর অফিসিয়াল নাম: independent creative ecosystem, যেখানে গল্প চলতে থাকে, জগৎগুলো যুক্ত হয়, আর character-রা নিজেদের identity অক্ষুণ্ণ রেখে একসাথে থাকে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Canon",
+     "l": [
+      "একটা character বা জগতের original গল্প, identity, personality, স্মৃতি, সম্পর্ক, অভিজ্ঞতা আর ইতিহাস। সবসময় সম্মানিত ও সংরক্ষিত।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Official Canon",
+     "l": [
+      "অনুমোদিত সব Nexus Archive আর প্রতিষ্ঠিত তথ্যের সম্মিলিত সংগ্রহ। Founder স্পষ্টভাবে বদলালে তবেই পরিবর্তন হয়।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Archive",
+     "l": [
+      "কোনো নির্দিষ্ট বিষয়ে যাচাই-করা তথ্যের অফিসিয়াল নথি। অনুমোদনের পর Official Canon-এর অংশ।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Present Canon",
+     "l": [
+      "এখন পর্যন্ত গল্পে যা সত্যিই ঘটেছে বা প্রতিষ্ঠিত হয়েছে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Future Story",
+     "l": [
+      "ঠিক হয়ে আছে বা পরিকল্পিত, কিন্তু গল্পে এখনো ঘটেনি। Future Story Ledger-এ নথিভুক্ত।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Future Build",
+     "l": [
+      "ভবিষ্যতের জন্য সংরক্ষিত জায়গা ও নির্মাণ, যা এখনো গল্পে ঘটেনি। Codex II-এর আলাদা অংশে থাকে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Guardian",
+     "l": [
+      "Nexus রক্ষা, সংরক্ষণ ও পথ দেখানোর দায়িত্বপ্রাপ্ত ব্যক্তি। Guardian শাসন করে না, রক্ষা করে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Architect",
+     "l": [
+      "পাঁচজন Departmental Architect-এর একজন, যিনি Nexus-এর একটা নির্দিষ্ট ক্ষেত্র রক্ষা করেন।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Eco Site",
+     "l": [
+      "Khagrachari-র পাহাড়ের গভীরে গোপন সুড়ঙ্গ ঘিরে পাঁচ department-এর কেন্দ্র। এর বাকি অংশ ভবিষ্যতের জন্য সংরক্ষিত।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Future Characters",
+     "l": [
+      "যাঁরা Nexus-এর পরিকল্পনায় আছেন, কিন্তু গল্পে এখনো আনুষ্ঠানিকভাবে পরিচিত হননি। তাঁদের জায়গা ও ভূমিকা Reserved থাকে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Continuity",
+     "l": [
+      "সব archive জুড়ে প্রতিষ্ঠিত canon-এর ধারাবাহিক সংরক্ষণ। নতুন তথ্য Nexus-কে বাড়াতে পারে, Official Canon-এর বিরোধিতা করতে পারে না।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Creative Ecosystem",
+     "l": [
+      "একটা জীবন্ত, বেড়ে ওঠা পরিবেশ, যেখানে গল্প আর character মূল canon-কে সম্মান করেই স্বাভাবিকভাবে বিকশিত হয়। অন্য জগতের বিকল্প নয়, তাদের সংযোগের জায়গা।"
+     ]
+    }
+   ]
+  }
+ ],
+ "atlas": [
+  {
+   "id": "intro",
+   "t": "জগৎ ও Region",
+   "s": "World & Regions",
+   "items": [
+    {
+     "k": "p",
+     "t": "Nexus-এর প্রতিটা জায়গা একটা উদ্দেশ্য নিয়ে আছে, কোনোটাই শুধু জায়গা ভরাতে নয়। এই file-এ আছে জায়গা, প্রতিষ্ঠান আর পরিবহন। character-দের পরিচয়, কাজ আর বাসস্থান আছে Characters পাতায়।"
+    },
+    {
+     "k": "p",
+     "t": "Nexus-এর জন্ম Bangladesh-এ, আর বাস্তব জগতের সাথে তার প্রথম সংযোগের দরজাও Bangladesh। ভবিষ্যতে নতুন দরজা খুলতে পারে, কিন্তু প্রথমটা সবসময় Bangladesh-ই থাকবে।"
+    },
+    {
+     "k": "q",
+     "t": "Every place exists with purpose. Nothing exists simply to fill space."
+    },
+    {
+     "k": "h",
+     "t": "আটটা Region"
+    },
+    {
+     "k": "c",
+     "t": "Dhaka",
+     "l": [
+      "রাজধানী। শাসন, ব্যবসা, সংস্কৃতি আর নতুনদের আগমন।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Haven",
+     "l": [
+      "সমুদ্র আর প্রথম আশ্রয়। নতুন আসা সবাই এখানেই ওঠে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Rajshahi",
+     "l": [
+      "শিক্ষা, গবেষণা আর খেলাধুলা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Khulna",
+     "l": [
+      "পশ্চিমের সমুদ্রপথ, চাষবাস আর খাদ্য।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Chattogram",
+     "l": [
+      "পূর্বের সমুদ্রপথ আর নিরাপত্তার কেন্দ্র।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Sylhet",
+     "l": [
+      "নীরব পরিবেশে চিকিৎসা আর সেরে ওঠা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Khagrachari",
+     "l": [
+      "পাহাড়ের বন আর একটা গোপন রহস্য।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Bandarban",
+     "l": [
+      "পাহাড়ের নির্জনতা, শান্তি আর অভিযান।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "এই file-এর দুই ভাগ: এখনকার Nexus, যা সত্যি, আর Future Build, যা ভবিষ্যতের জন্য সংরক্ষিত।"
+    }
+   ]
+  },
+  {
+   "id": "dhaka",
+   "t": "Dhaka",
+   "s": "Region 01",
+   "items": [
+    {
+     "k": "c",
+     "t": "Dhaka",
+     "l": [
+      "রাজধানী · শাসন, ব্যবসা, সংস্কৃতি আর নতুনদের আগমন।",
+      "Gateway International Airport · NTS Central Hub (রেল ও মেট্রো)"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Sanctuary District"
+    },
+    {
+     "k": "c",
+     "t": "AkD Sanctuary",
+     "l": [
+      "AkD-র বাসভবন আর Nexus-এর প্রাণকেন্দ্র: বাগান, ব্যাডমিন্টন কোর্ট, পুল, উঠোন আর কাচের মানচিত্র-ঘরসহ বড় tropical estate।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Harmony Park",
+     "l": [
+      "শান্ত সবুজ জায়গা: বিশ্রাম, ব্যায়াম আর সবার একসাথে সময় কাটানো।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Garden RESTRICTED",
+     "l": [
+      "বন্ধ কাচের বাগান, শুধু চারটা বিরল ফুলের: Juliet Rose, Kadupul Flower, Shenzhen Nongke Orchid, Gold of Kinabalu Orchid। এগুলো দিয়ে শুধু আগমনের Luxury Bouquet তৈরি হয়। প্রবেশ সম্পূর্ণ নিষিদ্ধ, কেবল তত্ত্বাবধায়ক staff ঢোকে।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Enterprise & Innovation District"
+    },
+    {
+     "k": "c",
+     "t": "AkD Technologies",
+     "l": [
+      "Technology, AI, engineering আর digital innovation; যোগাযোগ, সম্প্রচার ও তথ্য-কাঠামোও এর অংশ।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Enterprise Council",
+     "l": [
+      "ব্যবসায়ী ও উদ্যোক্তাদের সংগঠন; অর্থনৈতিক সহযোগিতার কেন্দ্র।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Central Plaza",
+     "l": [
+      "কেনাকাটা, খাবার, বিনোদন আর সামাজিক অনুষ্ঠান এক জায়গায়।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "☕ Crossroads Café",
+     "l": [
+      "ভিন্ন জগতের মানুষের অনানুষ্ঠানিক মিলনস্থল।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Legacy District"
+    },
+    {
+     "k": "c",
+     "t": "Nexus Museum",
+     "l": [
+      "ইতিহাস, Legacy আর স্মৃতির সংরক্ষণ। Legacy Hall এখানেই।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Library",
+     "l": [
+      "সব জ্ঞান, ইতিহাস আর তথ্যের কেন্দ্রীয় ভান্ডার।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Art Gallery",
+     "l": [
+      "চিত্র, ভাস্কর্য, digital art আর আলোকচিত্রের প্রদর্শনী।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Performing Arts & Cinema Center",
+     "l": [
+      "মঞ্চনাটক, সংগীত, চলচ্চিত্র, প্রদর্শনী আর সাংস্কৃতিক আয়োজন।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Civic District"
+    },
+    {
+     "k": "c",
+     "t": "Nexus Judiciary",
+     "l": [
+      "ন্যায়, নিরপেক্ষতা আর অধিকার রক্ষা; বিরোধ মেটানো।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Public Safety",
+     "l": [
+      "নিরাপত্তা, আস্থা আর সম্প্রদায়ের সুস্থতা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Fire & Rescue",
+     "l": [
+      "অগ্নিনির্বাপণ, উদ্ধার আর দুর্যোগে দ্রুত সাড়া।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Humanitarian Foundation",
+     "l": [
+      "মানবিক সহায়তা, সম্প্রদায়ের পাশে থাকা আর জরুরি ত্রাণ।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Transit District"
+    },
+    {
+     "k": "c",
+     "t": "✈️ Gateway International Airport",
+     "l": [
+      "আকাশপথে আগমন ও আন্তর্জাতিক সংযোগের প্রধান দরজা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "NTS Central Hub",
+     "l": [
+      "রেল, মেট্রো আর সব যানবাহনের কেন্দ্র; Reception ও Security বহরের রক্ষণাবেক্ষণ, সাথে গাড়ি ও যন্ত্রের workshop।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "বাড়ি বানানোর এলাকা: Sanctuary, Enterprise & Innovation, Legacy ও Civic District-এর আশপাশ।"
+    }
+   ]
+  },
+  {
+   "id": "haven",
+   "t": "Nexus Haven",
+   "s": "Region 02",
+   "items": [
+    {
+     "k": "c",
+     "t": "Nexus Haven",
+     "l": [
+      "সমুদ্র ও প্রথম আশ্রয় · নতুন আসা সবার প্রথম গন্তব্য, আর সমুদ্রের ধারে শান্তির জায়গা।",
+      "Dhaka ও Gateway International Airport-এর কাছেই"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Grand Resort",
+     "l": [
+      "আগমনের প্রথম আশ্রয়। নতুন আসা সবাই এখানে ওঠে; অতিথি, পরিবার আর উৎসবের জন্য বিলাসবহুল resort।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Solace Bay",
+     "l": [
+      "Resort-এর ঠিক পরেই সমুদ্রসৈকত। সবার শান্তির জায়গা: বিশ্রাম, উৎসব আর সেরে ওঠা। Harmony Park-এর Haven শাখাও এখানে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Haven Marina",
+     "l": [
+      "Maritime Patrol ও উদ্ধারের ঘাঁটি, আর ছোট জাহাজ-নৌকার বন্দর।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Haven Community Center",
+     "l": [
+      "Nexus Humanitarian Foundation-এর Haven শাখা: সম্প্রদায়ের সহায়তা আর পরিবারের পাশে থাকা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Haven Coastal Safety Station",
+     "l": [
+      "Nexus Public Safety-র Haven শাখা: উপকূলের নিরাপত্তা আর শান্তি রক্ষা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "NTS Haven Terminal",
+     "l": [
+      "NTS-এর Haven টার্মিনাল: ট্যাক্সি আর ferry-র স্থানীয় যাতায়াত।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "বাড়ি বানানোর এলাকা: Solace Bay Beachfront।"
+    }
+   ]
+  },
+  {
+   "id": "rajshahi",
+   "t": "Rajshahi",
+   "s": "Region 03",
+   "items": [
+    {
+     "k": "c",
+     "t": "Rajshahi",
+     "l": [
+      "শিক্ষা ও খেলা · শিক্ষা, গবেষণা, খেলাধুলা আর নতুন প্রজন্মের গড়ে ওঠা।",
+      "Rajshahi Rail Station (শুধু আঞ্চলিক ট্রেন, বিমানবন্দর নেই)"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Academy",
+     "l": [
+      "বিভিন্ন জগতের ছাত্র-ছাত্রীদের শিক্ষা ও ব্যক্তিগত বিকাশ। Student Hostel ক্যাম্পাসেই, সাথে ইনডোর খেলার হল।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Research Institute",
+     "l": [
+      "বিজ্ঞান, প্রযুক্তি, প্রকৌশল আর AI-র গবেষণা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "⚽ Nexus Sports Complex",
+     "l": [
+      "খেলাধুলা, ফিটনেস আর প্রতিযোগিতার জন্য আন্তর্জাতিক মানের সুবিধা।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "বাড়ি বানানোর এলাকা: Nexus Academy District।"
+    }
+   ]
+  },
+  {
+   "id": "khulna",
+   "t": "Khulna",
+   "s": "Region 04",
+   "items": [
+    {
+     "k": "c",
+     "t": "Khulna",
+     "l": [
+      "নদী ও ফসল · পশ্চিমের সমুদ্রপথ, চাষবাস আর খাদ্যের জোগান।",
+      "Nexus Delta Seaport · NTS Ferry"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Delta Seaport",
+     "l": [
+      "পশ্চিমের সমুদ্র-বন্দর ও নদীপথের কেন্দ্র। Chattogram-এর সাথে সমুদ্রপথে জোড়া; NTS Ferry এখান থেকে চলে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Harvest Fields",
+     "l": [
+      "চাষবাস, মাছ ধরা, ঘোড়ার খামার আর খাদ্যের জোগান।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "বাড়ি বানানোর এলাকা: Delta District।"
+    }
+   ]
+  },
+  {
+   "id": "ctg",
+   "t": "Chattogram",
+   "s": "Region 05",
+   "items": [
+    {
+     "k": "c",
+     "t": "Chattogram",
+     "l": [
+      "সমুদ্র ও নিরাপত্তা · পূর্বের সমুদ্রপথ আর Nexus-এর নিরাপত্তার কেন্দ্র।",
+      "Nexus International Seaport · Chattogram Rail Station (বিমানবন্দর নেই)"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Seaport District"
+    },
+    {
+     "k": "c",
+     "t": "Nexus International Seaport",
+     "l": [
+      "সমুদ্রপথে যাতায়াত, বাণিজ্য আর আন্তর্জাতিক সংযোগ।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Gateway District"
+    },
+    {
+     "k": "c",
+     "t": "Nexus Guardian Command",
+     "l": [
+      "বড় আকারের জরুরি সাড়া, সুরক্ষা, প্রশিক্ষণ আর কৌশলগত অভিযানের সমন্বয়।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "বাড়ি বানানোর এলাকা: Seaport District ও Gateway District-এর প্রান্ত।"
+    }
+   ]
+  },
+  {
+   "id": "sylhet",
+   "t": "Sylhet",
+   "s": "Region 06",
+   "items": [
+    {
+     "k": "c",
+     "t": "Sylhet",
+     "l": [
+      "নীরব চিকিৎসা · শান্ত পরিবেশে চিকিৎসা, পুনর্বাসন আর সেরে ওঠা।",
+      "Sylhet Rail Station (শুধু আঞ্চলিক ট্রেন, বিমানবন্দর নেই)"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Medical Center RESERVED",
+     "l": [
+      "উন্নত চিকিৎসা, গবেষণা, পুনর্বাসন আর থেরাপি, সবই এক জায়গায়। প্রধান চিকিৎসকের পদ ভবিষ্যতের জন্য সংরক্ষিত (RESERVED)।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "বাড়ি বানানোর এলাকা: Medical District।"
+    }
+   ]
+  },
+  {
+   "id": "khag",
+   "t": "Khagrachari",
+   "s": "Region 07",
+   "items": [
+    {
+     "k": "c",
+     "t": "Khagrachari",
+     "l": [
+      "পাহাড়ের বন · পাহাড়ি বনের সংরক্ষণ আর একটা গোপন রহস্য।",
+      "সড়কপথে, Chattogram থেকে (রেল বা বিমানবন্দর নেই)"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Evergreen Nature Reserve",
+     "l": [
+      "পাহাড়ি বনের প্রাকৃতিক পরিবেশ রক্ষা; অন্বেষণ আর শান্ত অভিজ্ঞতার জায়গা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Hidden Location",
+     "l": [
+      "মাটির নিচে একটা গোপন সুড়ঙ্গ। আর কিছু জানা নেই।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "বাড়ি বানানোর এলাকা: Conservation District।"
+    }
+   ]
+  },
+  {
+   "id": "band",
+   "t": "Bandarban",
+   "s": "Region 08",
+   "items": [
+    {
+     "k": "c",
+     "t": "Bandarban",
+     "l": [
+      "পাহাড়ের নির্জনতা · পাহাড়ে বিশ্রাম, অভিযান আর শহর থেকে দূরে নির্জন সময়।",
+      "সড়কপথে, Chattogram বা Khagrachari থেকে (রেল বা বিমানবন্দর নেই)"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Highlands",
+     "l": [
+      "মনোরম পাহাড়ি দৃশ্য, শান্ত retreat আর বাইরের অভিজ্ঞতা।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "বাড়ি বানানোর এলাকা: Highland District।"
+    }
+   ]
+  },
+  {
+   "id": "transit",
+   "t": "পরিবহন ও আগমন",
+   "s": "Transport & Arrival",
+   "items": [
+    {
+     "k": "p",
+     "t": "Nexus Transport System (NTS) সব region ও শহরকে একসাথে জোড়ে। প্রতিটা region-এর প্রধান hub-এর নাম ওপরে region-এর শিরোনামে আছে।"
+    },
+    {
+     "k": "h",
+     "t": "আগমনের পথ"
+    },
+    {
+     "k": "c",
+     "t": "Gateway International Airport",
+     "l": [
+      "✈️"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "→"
+    },
+    {
+     "k": "c",
+     "t": "Luxury Bouquet",
+     "l": []
+    },
+    {
+     "k": "p",
+     "t": "→"
+    },
+    {
+     "k": "c",
+     "t": "Reception Vehicle (V-Class)",
+     "l": []
+    },
+    {
+     "k": "p",
+     "t": "→"
+    },
+    {
+     "k": "c",
+     "t": "Nexus Grand Resort",
+     "l": []
+    },
+    {
+     "k": "p",
+     "t": "Airport-এ নামামাত্র নতুন বাসিন্দা Nexus Garden-এর Luxury Bouquet দিয়ে স্বাগত পায়। Kadupul ফুল শুধু এক রাতে ফোটে, তাই bouquet তৈরি হয় আগমনের আগের রাতে। তারপর Reception Vehicle-এ Nexus Grand Resort-এ, যেটা প্রথম আশ্রয়। সবার জন্য একই স্বাগত, পরিচয় বা জগৎ নির্বিশেষে। নিরাপত্তার দরকারে Black Mercedes-Benz G-Class সঙ্গে চলে।"
+    },
+    {
+     "k": "h",
+     "t": "NTS-এর আটটা ব্যবস্থা"
+    },
+    {
+     "k": "c",
+     "t": "✈️ NTS Air",
+     "l": [
+      "বড় শহর ও আন্তর্জাতিক জায়গার আকাশপথ।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "NTS Rail",
+     "l": [
+      "দূরপাল্লা ও আঞ্চলিক ট্রেন।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "NTS Metro",
+     "l": [
+      "বড় শহরের ভেতরের যাতায়াত।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "NTS Bus",
+     "l": [
+      "স্থানীয় ও আঞ্চলিক সড়কপথ।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "NTS Taxi",
+     "l": [
+      "নমনীয়, ব্যক্তিগত যাতায়াত।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "NTS Marine",
+     "l": [
+      "Chattogram ও Khulna-র দুই বন্দর জুড়ে উপকূল ও আন্তর্জাতিক সমুদ্রপথ।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "⛴️ NTS Ferry",
+     "l": [
+      "Khulna থেকে নদী ও জলপথে আঞ্চলিক যাতায়াত।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "NTS Air Support",
+     "l": [
+      "জরুরি, বিশেষ আর দুর্গম জায়গার যাতায়াত।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "Official Arrival Fleet"
+    },
+    {
+     "k": "c",
+     "t": "Nexus Private Jet",
+     "l": [
+      "একজন বা ছোট দলের আগমন।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "✈️ Nexus Large Passenger Aircraft",
+     "l": [
+      "অনেকের একসাথে আগমন।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Helicopter",
+     "l": [
+      "জরুরি বা দুর্গম জায়গায় যাতায়াত।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Luxury Passenger Vessel",
+     "l": [
+      "সমুদ্র বা দ্বীপ-জগৎ থেকে আসা দলের জন্য।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Mercedes-Benz V-Class",
+     "l": [
+      "সবার জন্য একই Reception Vehicle।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Nexus Luxury Double-Decker Coach",
+     "l": [
+      "বড় দলের আরামদায়ক দূরপাল্লার যাত্রা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Black Mercedes-Benz G-Class",
+     "l": [
+      "সুরক্ষা, VIP escort আর জরুরি সাড়া।"
+     ]
+    },
+    {
+     "k": "p",
+     "t": "এই সব যান NTS Central Hub-এ রাখা ও মোতায়েন হয়।"
+    },
+    {
+     "k": "h",
+     "t": "Nexus Central Fleet Garage"
+    },
+    {
+     "k": "p",
+     "t": "Dhaka-য় NTS-এর গাড়ি রাখা, রক্ষণাবেক্ষণ আর মোতায়েনের কেন্দ্র: V-Class Reception Vehicle, Double-Decker Coach আর Security G-Class। Guardian-দের ব্যক্তিগত গাড়ি এই বহরের অংশ নয়, এখানে থাকেও না।"
+    },
+    {
+     "k": "h",
+     "t": "Personal Transport · ব্যক্তিগত গাড়ি"
+    },
+    {
+     "k": "p",
+     "t": "শুধু দুই Guardian-এর দুটো ব্যক্তিগত গাড়ি নথিভুক্ত।"
+    },
+    {
+     "k": "c",
+     "t": "🚘 AkD · Rolls-Royce La Rose Noire Droptail-এর ধাঁচে",
+     "l": [
+      "শুধু তার জন্য আলাদা করে বানানো, গাঢ় ডালিম-রঙের, দুই আসনের গাড়ি। ব্যক্তিগত ভ্রমণ, নিজের শান্ত সময় আর বিশেষ দিনের জন্য।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "🚘 Lightning · Matte-Black Luxury Sports Sedan",
+     "l": [
+      "স্বাধীন চলাচল আর Guardian-এর দায়িত্বের জন্য। সংযত, শৃঙ্খলিত আর সক্ষম, কিন্তু জাঁকজমকহীন।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "t": "Future Build",
+   "s": "ভবিষ্যতের জন্য সংরক্ষিত",
+   "items": [
+    {
+     "k": "p",
+     "t": "এই অংশের সবকিছু ভবিষ্যতের জন্য সংরক্ষিত। এখনো গল্পে ঘটেনি, তাই Present Canon নয়। FUTURE"
+    },
+    {
+     "k": "h",
+     "t": "ECO SITE · KHAGRACHARI"
+    },
+    {
+     "k": "p",
+     "t": "Khagrachari-র পাহাড়ের গভীরে, ওই গোপন সুড়ঙ্গ ঘিরে। পাঁচটা department, প্রত্যেকের নিজের কর্মকেন্দ্র।"
+    },
+    {
+     "k": "h",
+     "t": "FOUNDATION & SOLAR DEPARTMENT"
+    },
+    {
+     "k": "c",
+     "t": "Solar Sanctuary",
+     "l": [
+      "সৌর আলো আর সীমানা-প্রতিরক্ষা calibrate করার কেন্দ্র।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "TIME & ARCHIVE DEPARTMENT"
+    },
+    {
+     "k": "c",
+     "t": "Time & Archive Room",
+     "l": [
+      "Nexus-এর ইতিহাস সংরক্ষণ আর সময়-সংক্রান্ত অসঙ্গতি প্রতিরোধ।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "SYNTHETIC AUTONOMY & CYBERNETIC RIGHTS DEPARTMENT"
+    },
+    {
+     "k": "c",
+     "t": "Synthetic Autonomy Hub",
+     "l": [
+      "যান্ত্রিক ও AI বাসিন্দাদের অধিকার আর নৈতিকতা নিয়ে গবেষণা ও সুরক্ষা।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "EMPATHY, CARE & HEALING DEPARTMENT"
+    },
+    {
+     "k": "c",
+     "t": "Botanical Healing Garden",
+     "l": [
+      "মানসিক ও শারীরিক সেরে ওঠা আর চিকিৎসা-সেবা, Healing Corner-সহ।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "NIOA"
+    },
+    {
+     "k": "c",
+     "t": "🃏 NIOA Headquarters",
+     "l": [
+      "স্বাধীন কৌশল ও field-অভিযানের সংস্থার ঘাঁটি, পাহাড়ের ওপর।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "ECO SITE, সবার জন্য"
+    },
+    {
+     "k": "c",
+     "t": "Echo Horizon Cottage",
+     "l": [
+      "পাঁচ department-এর যৌথ কটেজ, প্রত্যেকের নিজস্ব দপ্তর-কক্ষসহ।",
+      "Eco Site Entrance",
+      "Security House, Main Gate আর Private Airstrip, যা দিয়ে Eco Site-এ ঢোকা যায়।",
+      "AkD Founder Workspace & Eco Retreat",
+      "Founder-এর ব্যক্তিগত কর্মস্থল ও বিশ্রাম। ভেতরে একটা গোপন Time Mirror Vault।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "KHULNA · ভবিষ্যতের জায়গা"
+    },
+    {
+     "k": "c",
+     "t": "Nexus Mangrove Reserve",
+     "l": [
+      "ম্যানগ্রোভ বন, বন্যপ্রাণী আর প্রকৃতি-গবেষণা।",
+      "Nexus Shipyard",
+      "জাহাজ ও নৌকা তৈরি আর মেরামত।"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "আরও ভবিষ্যতের জায়গা"
+    },
+    {
+     "k": "p",
+     "t": "AkD Sanctuary · Foundation ও বাগান FUTURE\nAkD-র ভবিষ্যৎ বাড়িতে থাকবে একটা Foundation আর একটা বাগান।"
+    },
+    {
+     "k": "p",
+     "t": "Library Room · খালার পিতলের চাবি FUTURE\nচলে যাওয়ার আগে খালা চাবিটা AkD-র হাতে দিয়ে যাবেন। AkD সেটা যত্নে রাখবে, আর Sanctuary-র library room-এ বিশেষ সম্মানে রাখবে। এটা কোনো জাদুঘরের প্রদর্শনী নয়।"
+    },
+    {
+     "k": "p",
+     "t": "Echo Sanctuary · Central Hall FUTURE\nDhaka-র মাটির গভীরে পাঁচ Architect-এর কক্ষ।"
+    },
+    {
+     "k": "p",
+     "t": "Queens Block FUTURE\nDhaka-য় Queens-এর ধাঁচের শান্ত পাড়া, মাঝখানে একটা সবুজ বাগান।"
+    },
+    {
+     "k": "p",
+     "t": "Wayne Gotham Estate FUTURE\nBruce Wayne-এর Gotham ধাঁচের বাসভবন ও field base।"
+    },
+    {
+     "k": "p",
+     "t": "Glass Chamber Lab FUTURE\nAkD Technologies-এর ভেতরে একটা সীমিত প্রবেশের lab।"
+    },
+    {
+     "k": "p",
+     "t": "Secluded Pond & Cottage FUTURE\nEco Site-এ পুকুরপাড়ের নিরিবিলি কাঠের cottage।"
+    },
+    {
+     "k": "p",
+     "t": "Guest & Support Residence FUTURE\nনতুন আসা অতিথি আর support staff-এর থাকার জায়গা।"
+    },
+    {
+     "k": "p",
+     "t": "Secret Archive Room FUTURE\nEco Site-এর একটা লুকানো কক্ষ।"
+    },
+    {
+     "k": "p",
+     "t": "Eco Old Cave FUTURE\nপাহাড়ের গায়ে একটা পুরোনো গুহা।"
+    },
+    {
+     "k": "h",
+     "t": "GLOBAL EXPANSION"
+    },
+    {
+     "k": "c",
+     "t": "নতুন region",
+     "l": [
+      "Bangladesh-এর বাইরে নতুন সংস্কৃতি, পরিবেশ আর যাত্রার জন্য খালি জায়গা। অর্থ থাকলে তবেই যোগ হবে।"
+     ]
+    }
+   ]
+  }
+ ],
+ "legacy-hall": [
+  {
+   "id": "h01",
+   "t": "লেগ্যাসি হল",
+   "s": "About the Hall",
+   "items": [
+    {
+     "k": "p",
+     "t": "Legacy Hall হলো Nexus Museum-এর সেই কক্ষ, যেখানে প্রতিটা জগতের স্মৃতি, প্রতীক আর বদলে-যাওয়া জীবন সম্মানের সাথে সংরক্ষিত। প্রতিটা প্রদর্শনী একটা জগতের গল্প, যা চিরকালের জন্য বদলে গিয়েছিল।"
+    },
+    {
+     "k": "c",
+     "t": "Location",
+     "l": [
+      "Nexus Museum · Legacy District, Dhaka"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Chief Curator",
+     "l": [
+      "Lara Croft"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Historical Advisor",
+     "l": [
+      "Ezio Auditore da Firenze"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Archive Guardian",
+     "l": [
+      "Ultimecia (Timeline Continuity ও Historical Recognition)"
+     ]
+    },
+    {
+     "k": "h",
+     "t": "তিনটা হল"
+    },
+    {
+     "k": "c",
+     "t": "Honored Spirits",
+     "l": [
+      "যাঁদের জ্ঞান, ত্যাগ আর ভালোবাসা চিরকাল প্রভাব ফেলে যায়। ৫টা এন্ট্রি, ৬ জন।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Legendary Relics",
+     "l": [
+      "যে জিনিসগুলো একেকটা যাত্রার চিরকালীন প্রতীক হয়ে উঠেছে। ৮টা।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Legacy of Redemption",
+     "l": [
+      "যেসব বাসিন্দার যাত্রা প্রমাণ করে, অতীত ভবিষ্যৎ ঠিক করে না। ৫ জন।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "t": "Honored Spirits",
+   "s": "যাঁদের স্মরণ করা হয়",
+   "items": [
+    {
+     "k": "p",
+     "t": "যাঁদের জ্ঞান, ত্যাগ আর সহমর্মিতা আজও প্রভাব ফেলে। এঁরা এখন আর নেই, কিন্তু স্মৃতিতে আছেন।"
+    },
+    {
+     "k": "p",
+     "t": "HALL I"
+    },
+    {
+     "k": "p",
+     "t": "Honored Spirits"
+    },
+    {
+     "k": "p",
+     "t": "Remembered for wisdom, sacrifice & everlasting influence"
+    },
+    {
+     "k": "c",
+     "t": "Ishwari Ghale",
+     "l": [
+      "SPIRIT",
+      "ORIGINAL GAME",
+      "Far Cry 4",
+      "ORIGIN",
+      "Kyrat",
+      "LEGACY",
+      "Kyrat-এর স্নেহময়ী প্রাণ। তার শেষ ইচ্ছা ছেলে Ajay-কে মাতৃভূমিতে ফিরিয়ে এনেছিল আর পুরো একটা জাতির আশা ফিরিয়ে দিয়েছিল। শান্তি, ভালোবাসা আর দৃঢ়তার প্রতীক।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Ben Parker",
+     "l": [
+      "SPIRIT",
+      "ORIGINAL GAME",
+      "Marvel's Spider-Man",
+      "ORIGIN",
+      "Queens, New York City (USA)",
+      "LEGACY",
+      "যাঁর একটা বাক্য সব জগতের নায়কের নৈতিক দিশা হয়ে আছে। দায়িত্ব, সহমর্মিতা আর ক্ষমতার সঠিক ব্যবহার, তিন Peter Parker-এরই পথ।",
+      "With great power comes great responsibility."
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Thomas & Martha Wayne",
+     "l": [
+      "SPIRIT",
+      "ORIGINAL GAME",
+      "Batman: Arkham",
+      "ORIGIN",
+      "Gotham City",
+      "LEGACY",
+      "দয়া, উদারতা আর অটুট আশার প্রতীক। তাঁদের হারানোর বেদনা থেকেই Bruce Wayne রক্ষকের ব্রত নিয়েছে, আর তাঁদের স্মৃতি Nexus-এ পরোপকারের আদর্শ হয়ে আছে।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Hosea Matthews",
+     "l": [
+      "SPIRIT",
+      "ORIGINAL GAME",
+      "Red Dead Redemption 2",
+      "ORIGIN",
+      "The American Frontier",
+      "LEGACY",
+      "জ্ঞানী পথপ্রদর্শক। সহিংসতার বদলে ধৈর্য আর বোঝাপড়ায় পরিবারের জন্য ভালো জীবন চেয়েছেন। Arthur Morgan-এর মনে তাঁর শিক্ষা এখনো জীবিত।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Zack Fair",
+     "l": [
+      "SPIRIT",
+      "ORIGINAL GAME",
+      "Final Fantasy VII",
+      "ORIGIN",
+      "Gongaga · Midgar",
+      "LEGACY",
+      "অটল আশাবাদ আর আনুগত্যের SOLDIER। নিজের প্রাণ দিয়ে ঘনিষ্ঠ বন্ধুকে বাঁচিয়েছে। নায়ক হওয়ার তার স্বপ্ন বেঁচে আছে যাদের সে রক্ষা করেছে তাদের মধ্যে, আর Aerith-এর মমতায় তার স্মৃতি পথ দেখায়।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "t": "Legendary Relics",
+   "s": "চিরকালীন প্রতীক",
+   "items": [
+    {
+     "k": "p",
+     "t": "যে জিনিসগুলো একেকটা অবিস্মরণীয় যাত্রার প্রতীক। প্রতিটার আছে নিজের গল্প, যে হাতে ছিল তার পরিচয়।"
+    },
+    {
+     "k": "p",
+     "t": "HALL II"
+    },
+    {
+     "k": "p",
+     "t": "Legendary Relics"
+    },
+    {
+     "k": "p",
+     "t": "Objects that became timeless symbols"
+    },
+    {
+     "k": "c",
+     "t": "Spider-Man's Mask",
+     "l": [
+      "RELIC",
+      "ORIGINAL GAME",
+      "Marvel's Spider-Man",
+      "ORIGIN PLACE",
+      "Queens, New York City (USA)",
+      "BELONGED TO",
+      "Peter Parker (Maguire, Garfield ও Holland, তিনজনেরই প্রতীক)",
+      "MEANING",
+      "যে মাস্কের আড়ালে এক তরুণ নায়ক দায়িত্বের আসল অর্থ শিখেছিল। New York-এর মানুষের আশা আর Ben Parker-এর স্মৃতির প্রতীক।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Batman's Cowl",
+     "l": [
+      "RELIC",
+      "ORIGINAL GAME",
+      "Batman: Arkham",
+      "ORIGIN PLACE",
+      "Gotham City",
+      "BELONGED TO",
+      "Bruce Wayne",
+      "MEANING",
+      "যে cowl Gotham-এর অপরাধজগতের বুকে ভয় ধরিয়েছিল। ব্যক্তিগত ক্ষতিকে আজীবন ন্যায়ের সংকল্পে বদলে দেওয়া এক রক্ষকের প্রতীক।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Tony Stark's Arc Reactor & Mark III Helmet",
+     "l": [
+      "RELIC",
+      "ORIGINAL GAME",
+      "Marvel's Iron Man",
+      "ORIGIN PLACE",
+      "Stark Industries, Malibu (USA)",
+      "BELONGED TO",
+      "Tony Stark",
+      "MEANING",
+      "যে আবিষ্কার একজন অস্ত্র-নির্মাতাকে মানবতার রক্ষক বানিয়েছিল। Arc Reactor তার হৃদয়ের প্রমাণ, Mark III Helmet সেই মেধার, যা প্রযুক্তিকে সুরক্ষার কাজে লাগিয়েছে।",
+      "Proof that Tony Stark has a heart."
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Arthur Morgan's Hat & Journal",
+     "l": [
+      "RELIC",
+      "ORIGINAL GAME",
+      "Red Dead Redemption 2",
+      "ORIGIN PLACE",
+      "Van der Linde Camp, The American Frontier",
+      "BELONGED TO",
+      "Arthur Morgan",
+      "MEANING",
+      "পুরোনো টুপি আর ব্যক্তিগত খাতা, যাতে এক আউটলর ভাবনা, স্মৃতি আর শেষ জীবনের মুক্তি লেখা। এমন জীবনের প্রতীক, যা সহিংসতার পরেও অর্থ খুঁজে পেয়েছিল।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Ezio's Hidden Blade",
+     "l": [
+      "RELIC",
+      "ORIGINAL GAME",
+      "Assassin's Creed Ezio Trilogy",
+      "ORIGIN PLACE",
+      "Florence · Monteriggioni (Italy)",
+      "BELONGED TO",
+      "Ezio Auditore da Firenze",
+      "MEANING",
+      "স্বাধীনতা, শৃঙ্খলা আর ত্যাগের প্রতীক এই অস্ত্র। এক অভিজাত যুবক কীভাবে Brotherhood-এর শ্রেষ্ঠ Mentor হয়ে উঠেছিল, তার সাক্ষী।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Joel Miller's Broken Watch",
+     "l": [
+      "RELIC",
+      "ORIGINAL GAME",
+      "The Last of Us",
+      "ORIGIN PLACE",
+      "Austin, Texas (USA)",
+      "BELONGED TO",
+      "Joel Miller",
+      "MEANING",
+      "ভাঙা একটা ঘড়ি, স্মৃতি, ক্ষতি আর ভালোবাসার চিহ্ন। সময় যে থেমে যায় না, আর যাদের ভালোবাসে তাদের রক্ষার ভারও যে থামে না, তারই প্রতীক।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Clementine's Original Hat",
+     "l": [
+      "RELIC",
+      "ORIGINAL GAME",
+      "The Walking Dead: The Telltale Series",
+      "ORIGIN PLACE",
+      "Atlanta, Georgia (USA)",
+      "BELONGED TO",
+      "Clementine",
+      "MEANING",
+      "সাধারণ একটা টুপি, কিন্তু শৈশব, বেঁচে থাকা আর স্মৃতির প্রতীক। ভীত শিশু থেকে দৃঢ় বেঁচে-থাকা মানুষ হয়ে ওঠার দীর্ঘ যাত্রার সাক্ষী।"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Lara Croft's Jade Necklace",
+     "l": [
+      "RELIC",
+      "ORIGINAL GAME",
+      "Tomb Raider Survivor Trilogy",
+      "ORIGIN PLACE",
+      "Croft Manor, Surrey (England)",
+      "BELONGED TO",
+      "Lara Croft",
+      "MEANING",
+      "আবিষ্কার, বেঁচে থাকা, ক্ষতি আর রূপান্তরের যাত্রার নিদর্শন। সেই প্রত্নতাত্ত্বিকের প্রতীক, যে শিখেছে ইতিহাস শুধু খুঁড়ে তোলার নয়, রক্ষা করারও।"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "t": "Legacy of Redemption",
+   "s": "বদলে-যাওয়া জীবন",
+   "items": [
+    {
+     "k": "p",
+     "t": "Redemption — Nexus অতীত মুছে ফেলে না, সংরক্ষণ করে। Redemption মানে অতীত ঘটেনি ভান করা নয়, বরং এরপর কী হবে, সেটা বেছে নেওয়া।"
+    },
+    {
+     "k": "p",
+     "t": "এই পাঁচজনের প্রত্যেকের অতীতে ভুল, সহিংসতা, ক্ষতি বা কঠিন সিদ্ধান্ত আছে। তাঁদের গল্প রাখা হয়েছে সেই জীবন মহিমান্বিত করতে নয়, বরং মনে করিয়ে দিতে যে ভেঙে-যাওয়া জীবনও অর্থপূর্ণ কিছু গড়তে পারে। পুরো profile Characters পাতায়, এখানে শুধু তাঁদের Legacy।"
+    },
+    {
+     "k": "p",
+     "t": "HALL III"
+    },
+    {
+     "k": "p",
+     "t": "Legacy of Redemption"
+    },
+    {
+     "k": "p",
+     "t": "A past that does not decide the future"
+    },
+    {
+     "k": "c",
+     "t": "Tommy Vercetti",
+     "l": [
+      "REDEMPTION",
+      "ORIGINAL GAME",
+      "GTA Vice City",
+      "ORIGIN",
+      "Liberty City · Vice City",
+      "LEGACY",
+      "অপরাধ, উচ্চাকাঙ্ক্ষা আর সহিংসতায় গড়া জীবন আজ নেতৃত্ব, উদ্যোগ আর দায়িত্বে নতুন করে গড়া। অতীতের শিক্ষা সাথে নিয়েও সে তাতে আটকে নেই।",
+      "PROFILE",
+      "Codex III"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Arthur Morgan",
+     "l": [
+      "REDEMPTION",
+      "ORIGINAL GAME",
+      "Red Dead Redemption 2",
+      "ORIGIN",
+      "Blackwater (West Elizabeth) · Van der Linde Camp",
+      "LEGACY",
+      "আউটল-জীবন আর গ্যাংয়ের প্রতি আনুগত্যে শুরু। অভিজ্ঞতা, ক্ষতি আর বন্ধুত্বের পথে নিজের জীবন নিয়ে প্রশ্ন তুলেছে। তার শেষ যাত্রা ত্যাগ আর মুক্তির, প্রমাণ যে ভুলের বছর পেরিয়েও শেষ সময়ে অর্থপূর্ণ কিছু করা যায়।",
+      "PROFILE",
+      "Codex III"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "John Marston",
+     "l": [
+      "REDEMPTION",
+      "ORIGINAL GAME",
+      "Red Dead Redemption",
+      "ORIGIN",
+      "Beecher's Hope (West Elizabeth)",
+      "LEGACY",
+      "পরিবারের জন্য সহিংস অতীত ছেড়ে শান্ত জীবন গড়তে চেয়েছিল। তার গল্প পরিবার, ত্যাগ আর ভালো মানুষ হওয়ার কঠিন মূল্যের। অতীত কত গভীরে তাড়া করে, আবার প্রিয়জনের জন্য মানুষ কতটা লড়তে পারে, সেটাই তার উত্তরাধিকার।",
+      "PROFILE",
+      "Codex III"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Kazuma Kiryu",
+     "l": [
+      "REDEMPTION",
+      "ORIGINAL GAME",
+      "Yakuza",
+      "ORIGIN",
+      "Kamurocho, Tokyo (Japan)",
+      "LEGACY",
+      "'Dojima-র ড্রাগন'। অপরাধ-জগতের মাঝে থেকেও বারবার পরিবার, আনুগত্য আর অন্যকে রক্ষা বেছে নিয়েছে। সম্মান, ত্যাগ আর পিতৃত্বের প্রতীক। অতীত না মুছলেও নিজের নীতিতে বাঁচা সম্ভব, এটাই তার শিক্ষা।",
+      "PROFILE",
+      "Codex III"
+     ]
+    },
+    {
+     "k": "c",
+     "t": "Wei Shen",
+     "l": [
+      "REDEMPTION",
+      "ORIGINAL GAME",
+      "Sleeping Dogs",
+      "ORIGIN",
+      "Hong Kong (North Point)",
+      "LEGACY",
+      "আইন আর অপরাধ-জগতের মাঝে দাঁড়িয়ে নিজের পরিচয় বাঁচিয়ে রাখার লড়াই। আনুগত্য, পরিচয়, ত্যাগ আর নৈতিক দ্বন্দ্বের গল্প। যেখানে সিস্টেম আর মানুষ আপস চায়, সেখানেও সঠিকটা বেছে নেওয়ার কঠিন বাস্তবতার প্রতীক।",
+      "PROFILE",
+      "Codex III"
+     ]
+    }
+   ]
+  }
+ ]
+}

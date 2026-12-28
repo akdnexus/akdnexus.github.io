@@ -317,20 +317,27 @@ _TIDY = """<!--tidy--><style>
 #lv a.ct>i{position:static!important}
 #lv a.ct.off{display:none!important}
 #camp #rgs,#camp details.all{display:none!important}
-#roster .rt{opacity:1!important;animation:none!important;margin:0 0 12px}
-#roster .pv{width:100%;max-width:360px;margin:0 auto}
-#roster #tl>button::after{content:attr(title);position:absolute;left:0;right:0;bottom:0;padding:14px 3px 3px;font-size:10px;line-height:1.25;text-align:center;color:#f4eedd;background:linear-gradient(transparent,#0b1015f2 45%);pointer-events:none}
-@media(min-width:701px){#camp,#roster,#video{padding-top:48px!important;padding-bottom:24px!important}}
+@media(min-width:701px){#roster #tl>button:nth-of-type(n+13){display:none}
+#roster .pv{min-height:0!important;height:auto!important}
+#roster .pv .pi{height:300px!important;min-height:0!important}
+#roster .pv .pi img{width:100%;height:100%!important;object-fit:contain}
+#video .trl{display:block;max-width:640px;margin-left:auto;margin-right:auto}
+#camp,#roster,#video{padding-top:48px!important;padding-bottom:24px!important}}
 #worlds,#founder{display:none!important}
 #lv details>summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;border-bottom:1px solid #c9a24b55;margin-bottom:8px;font-weight:700}
 #lv details>summary::after{content:"+";color:#d9b66a}
 #lv details[open]>summary::after{content:"−"}
 @media(max-width:700px){
 #camp #rgs{display:none!important}
-#roster .pv .pd p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}
-#roster #tl{display:flex!important;flex-wrap:nowrap;overflow-x:auto;max-height:none!important;gap:8px}
-#roster #tl>button{flex:0 0 84px;height:112px}
-#roster #tl>button[hidden]{display:none!important}
+#roster .pv{display:flex!important;flex-direction:row;min-height:0!important;height:auto!important}
+#roster .pv .pi{width:120px;flex:none;height:170px!important;min-height:0!important}
+#roster .pv .pi img{width:100%;height:100%!important;object-fit:cover}
+#roster .pv .pt{display:none}
+#roster .pv .pd{height:auto!important;padding:10px!important}
+#roster .pv .pd p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:13px}
+#roster #tl{display:flex!important;flex-wrap:nowrap;overflow-x:auto;height:auto!important;max-height:none!important;gap:8px}
+#roster #tl>button{flex:0 0 78px;height:100px}
+#roster #tl>button:nth-of-type(n+11){display:none}
 #roster .ros{display:block!important}
 #roster .ros>div{min-width:0}
 #video .qk{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
@@ -370,6 +377,6 @@ for _f in [P('index.html'), P('characters.html')] + _g.glob(P('volume-*.html')):
 
 print('ঠিক আছে: %d অধ্যায়, %d Volume। data.js, sitemap.xml, llms.txt তৈরি।' % (len(chapters), len(volumes)))
 
-# notun design (shobar sheshe)
-import runpy as _rp
-_rp.run_path(P("tools/redesign.py"))["run"]()
+# নতুন design (stories বাদে সব পাতা)
+import runpy
+runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "nexus_theme.py"))
