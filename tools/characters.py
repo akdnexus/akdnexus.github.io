@@ -38,12 +38,9 @@ def snip(c):
     return v if len(v) < 96 else v[:94].rsplit(' ', 1)[0] + '…'
 
 def origin(c):
-    # Eco Site চরিত্রের আসল game: residents.html-এর T2/T3 তালিকা থেকে
+    # Eco Site চরিত্রের আসল game: tools/origins.json থেকে
     if not c['gid'].startswith('e'): return ''
-    t = open(os.path.join(R, 'residents.html'), encoding='utf-8').read()
-    for n, g in re.findall(r"\['[^'\[\]]+','([^']+)','((?:\\.|[^'])+)'\]", t):
-        if c['name'].startswith(n): return g.replace('\\', '')
-    return ''
+    return json.load(open(os.path.join(R, 'tools', 'origins.json'), encoding='utf-8')).get(c['name'], '')
 
 def card(c):
     im = img_of(c['slug'])

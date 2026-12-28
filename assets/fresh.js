@@ -23,7 +23,7 @@ var P=window.NXP||'',$=function(s){return document.querySelector(s)},all=functio
 all('.doors .nxdoor').forEach(function(d){var l=d.querySelector('a');if(l.getAttribute('href')=='characters.html'){d.remove();return}
 var a=document.createElement('a');a.className='nxdoor';a.href=l.getAttribute('href');a.innerHTML='<i>'+d.querySelector('i').textContent+'</i><h3>'+d.querySelector('h3').textContent+'</h3><span>ভিতরে যাও →</span>';d.replaceWith(a)});
 var dh=$('.doors');if(dh)dh.previousElementSibling.textContent='তিন দরজার ওপারে';
-var p=$('#people');if(p){var h=p.querySelector('h2');h.textContent='কারা থাকে এখানে';h.insertAdjacentHTML('afterend','<p>২৮টা game-এর চেনা মুখ, Nexus Core আর Eco Site-এর Architect।</p>');var btn=p.querySelector('a.btn');if(btn)btn.textContent='১৩২ জনের সবাইকে দেখো →'}
+var p=$('#people');if(p){var h=p.querySelector('h2');h.textContent='কারা থাকে এখানে';h.insertAdjacentHTML('afterend','<p>২৮টা game-এর চেনা মুখ, Nexus Core আর Eco Site-এর Architect।</p>');var btn=p.querySelector('a.btn');if(btn)btn.textContent=(window.ALL?String(window.ALL.length).replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d]})+' জনের ':'')+'সবাইকে দেখো →'}
 /* চার পাতার মধ্যে যাতায়াত */
 var N=[['চরিত্র','characters.html'],['World Atlas','world.html'],['The Code','canon.html'],['স্মৃতিঘর','memory.html']];
 var file=location.pathname.split('/').pop().replace('.html',''),i=N.map(function(n){return n[1].replace('.html','')}).indexOf(file),m=$('main');

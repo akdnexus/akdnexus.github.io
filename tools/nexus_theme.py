@@ -23,7 +23,7 @@ for slug in ['al-amin-khan-dipto-akd', 'lightning-claire-farron', 'gwyn', 'ultim
 slugify = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 # Eco Site চরিত্রের আসল game গুলোও (residents.html-এর তালিকা থেকে)
 ECO = [c['name'] for c in C if c['gid'].startswith('e')]
-ORIG = {g.replace('\\', '') for n, g in re.findall(r"\['[^'\[\]]+','([^']+)','((?:\\.|[^'])+)'\]", rd(P('residents.html'))) if any(x.startswith(n) for x in ECO)}
+ORIG = set(json.loads(rd(P('tools', 'origins.json'))).values())
 GAMES = sorted({c['game'] for c in C if c['gid'].startswith('g')} | ORIG, key=lambda x: (-len(x), x.casefold()))
 LOGOS = GAMES  # logo-র বদলে game-এর নামে আলো চলে
 LOGOJS = '''(function(){var L=%s;var st=document.createElement('style');st.textContent='.gmn{font-weight:700;background:linear-gradient(90deg,#e2bd6b 30%%,#fff6d8 50%%,#e2bd6b 70%%) 0 0/250%% 100%%;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;border-bottom:2px solid #e2bd6b66;animation:gmn 3s linear infinite}@keyframes gmn{from{background-position:100%% 0}to{background-position:-150%% 0}}@media(prefers-reduced-motion:reduce){.gmn{animation:none}}';document.head.appendChild(st);
@@ -34,7 +34,7 @@ run();new MutationObserver(run).observe(document.body,{childList:true,subtree:tr
 old = rd(P('index.html'))
 meta = '\n'.join(re.findall(r'<meta (?:name="(?:description|google-site-verification|twitter:[^"]+|theme-color)"|property="og:[^"]+")[^>]*>|<link rel="(?:canonical|icon|apple-touch-icon|manifest)"[^>]*>', old))
 h = rd(P('tools', 'nexus_home.html'))
-if 'data-nx-home' not in old:
+if True:  # Home সবসময় নতুন করে বানানো হয়, তাই নতুন অধ্যায় নিজে ওঠে
     h = h.replace('__META__', meta + '<meta data-nx-home>')
     for k, v in (('__ALL__', ALL), ('__CH__', CH), ('__VOL__', V), ('__CAST__', CAST)):
         h = h.replace(k, j(v), 1)
