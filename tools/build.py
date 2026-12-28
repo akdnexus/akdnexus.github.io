@@ -380,3 +380,18 @@ print('ঠিক আছে: %d অধ্যায়, %d Volume। data.js, site
 # নতুন design (stories বাদে সব পাতা)
 import runpy
 runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "nexus_theme.py"))
+
+# Canonical sitemap after the new theme and character pages have been generated.
+import xml.etree.ElementTree as _ET
+_base = BASE if BASE.endswith('/') else BASE + '/'
+_static = ['', 'about.html', 'legal.html', 'canon.html', 'world.html', 'characters.html', 'memory.html']
+_static += [v['page'] for v in volumes]
+_story = [c['url'] for c in chapters]
+_chars = json.loads(read(P('assets', 'characters.json')))
+_profile = ['characters/%s.html' % c['slug'] for c in _chars]
+_urls = list(dict.fromkeys(_static + _story + _profile))
+_sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+_sitemap += ''.join('<url><loc>%s%s</loc></url>\n' % (_base, u) for u in _urls)
+_sitemap += '</urlset>\n'
+write(P('sitemap.xml'), _sitemap)
+

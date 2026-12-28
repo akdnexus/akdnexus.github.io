@@ -24,7 +24,7 @@ slugify = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 # Eco Site চরিত্রের আসল game গুলোও (residents.html-এর তালিকা থেকে)
 ECO = [c['name'] for c in C if c['gid'].startswith('e')]
 ORIG = {g.replace('\\', '') for n, g in re.findall(r"\['[^'\[\]]+','([^']+)','((?:\\.|[^'])+)'\]", rd(P('residents.html'))) if any(x.startswith(n) for x in ECO)}
-GAMES = sorted({c['game'] for c in C if c['gid'].startswith('g')} | ORIG, key=len, reverse=True)
+GAMES = sorted({c['game'] for c in C if c['gid'].startswith('g')} | ORIG, key=lambda x: (-len(x), x.casefold()))
 LOGOS = GAMES  # logo-র বদলে game-এর নামে আলো চলে
 LOGOJS = '''(function(){var L=%s;var st=document.createElement('style');st.textContent='.gmn{font-weight:700;background:linear-gradient(90deg,#e2bd6b 30%%,#fff6d8 50%%,#e2bd6b 70%%) 0 0/250%% 100%%;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;border-bottom:2px solid #e2bd6b66;animation:gmn 3s linear infinite}@keyframes gmn{from{background-position:100%% 0}to{background-position:-150%% 0}}@media(prefers-reduced-motion:reduce){.gmn{animation:none}}';document.head.appendChild(st);
 function run(){[].forEach.call(document.querySelectorAll('.cg>h2,.gm,#info b,.fc small,.memory .c>div'),function(e){if(e.querySelector('.gmn'))return;var w=document.createTreeWalker(e,4),n;while(n=w.nextNode()){for(var i=0;i<L.length;i++){var k=n.data.indexOf(L[i]);if(k>-1){var m=n.splitText(k);m.splitText(L[i].length);var s=document.createElement('span');s.className='gmn';s.textContent=m.data;m.parentNode.replaceChild(s,m);return}}}})}
