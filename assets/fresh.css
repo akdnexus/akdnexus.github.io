@@ -24,3 +24,16 @@ main .cc,.cc.nxrv{opacity:1!important;border-radius:90px 90px 14px 14px!importan
 .tabs{transition:transform .35s}.tabs.off{transform:translateY(110%)}#nx-back,#back{display:none!important}
 @media(min-width:800px){.tabs{display:none!important}html body{padding-bottom:0!important}main{max-width:1060px!important}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+a.nxdoor{display:block;text-decoration:none;color:#f3ecda}a.nxdoor span{display:block;padding-top:10px;border-top:1px solid #e8c27222}
+.qr{width:220px!important;height:auto!important;max-height:none!important;overflow:visible!important}.qr img{height:auto!important;aspect-ratio:1}
+.end a,.sw a{display:inline-block;margin:6px;padding:12px 26px 9px;border:1px solid #e8c27266;border-radius:40px 40px 10px 10px;background:linear-gradient(#18234d,#0a0f22);color:#f3ecda!important;text-decoration:none;transition:.3s}
+.end a:hover,.sw a:hover,.sw a.on{background:var(--g);color:#14100a!important;transform:translateY(-4px)}
+.sw{position:relative;z-index:1;text-align:center;margin:22px auto}
+.sc .c h3 .em{display:inline-block;margin-right:8px;font-size:24px;animation:drive 1s cubic-bezier(.2,.8,.2,1) both}
+.sc .c h3 .who{display:inline-block;background:var(--a);color:#10131f;border-radius:30px;padding:0 12px;margin:0 6px 6px 0}
+.sc .c h3 .what{display:block;background:linear-gradient(var(--a),var(--a)) left bottom/100% 2px no-repeat;padding-bottom:4px;animation:line 1.2s .3s ease-out both}
+.sc b.nm{color:#ffd98a;font-weight:600}
+@keyframes drive{from{transform:translateX(-60px);opacity:0}}@keyframes line{from{background-size:0 2px}}
+.tb{position:static!important}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0}.flow .g{display:block;margin:0;flex:0 1 210px}.flow>p{margin:0;color:var(--a);font-size:28px;animation:nudge 1.2s infinite}
+@keyframes nudge{50%{transform:translateX(6px)}}

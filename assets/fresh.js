@@ -17,3 +17,26 @@ secs.forEach(function(s){var h=s.querySelector('h2');if(!h||h.textContent.indexO
 var V=[['✈️','আকাশ পথ',40,9],['🚁','Helicopter',85,13],['🚗','সড়ক',130,7],['🚢','নৌ পথ',175,18]];
 h.insertAdjacentHTML('afterend','<svg class="road" viewBox="0 0 620 200" aria-hidden="true">'+V.map(function(v){return '<path d="M20 '+v[2]+'H600" stroke="#6fd6d055" stroke-dasharray="8 8"/><text x="20" y="'+(v[2]-10)+'">'+v[1]+'</text><text style="font-size:28px" y="'+(v[2]+8)+'">'+v[0]+'<animate attributeName="x" from="-40" to="640" dur="'+v[3]+'s" repeatCount="indefinite"/></text>'}).join('')+'</svg>')});}
 })();
+(function(){
+var P=window.NXP||'',$=function(s){return document.querySelector(s)},all=function(s){return [].slice.call(document.querySelectorAll(s))};
+/* তিন দরজা: পুরো box-ই link */
+all('.doors .nxdoor').forEach(function(d){var l=d.querySelector('a');if(l.getAttribute('href')=='characters.html'){d.remove();return}
+var a=document.createElement('a');a.className='nxdoor';a.href=l.getAttribute('href');a.innerHTML='<i>'+d.querySelector('i').textContent+'</i><h3>'+d.querySelector('h3').textContent+'</h3><span>ভিতরে যাও →</span>';d.replaceWith(a)});
+var dh=$('.doors');if(dh)dh.previousElementSibling.textContent='তিন দরজার ওপারে';
+var p=$('#people');if(p){var h=p.querySelector('h2');h.textContent='কারা থাকে এখানে';h.insertAdjacentHTML('afterend','<p>২৮টা game-এর চেনা মুখ, Nexus Core আর Eco Site-এর Architect।</p>');var btn=p.querySelector('a.btn');if(btn)btn.textContent='১৩২ জনের সবাইকে দেখো →'}
+/* চার পাতার মধ্যে যাতায়াত */
+var N=[['চরিত্র','characters.html'],['World Atlas','world.html'],['The Code','canon.html'],['স্মৃতিঘর','memory.html']];
+var file=location.pathname.split('/').pop().replace('.html',''),i=N.map(function(n){return n[1].replace('.html','')}).indexOf(file),m=$('main');
+if(i>=0&&m){var mk=function(t,u,c){return '<a class="'+(c||'')+'" href="'+P+u+'">'+t+'</a>'},a=N[(i+3)%4],z=N[(i+1)%4];
+m.insertAdjacentHTML('afterbegin','<nav class="sw">'+N.map(function(n,k){return mk(n[0],n[1],k==i?'on':'')}).join('')+'</nav>');
+m.insertAdjacentHTML('beforeend','<nav class="sw">'+mk('‹ আগে: '+a[0],a[1])+mk('⌂ হোম','index.html')+mk('পরে: '+z[0]+' ›',z[1])+'</nav>')}
+/* মূল জিনিস highlight */
+all('.sc .c h3').forEach(function(h){var t=h.textContent,e=t.match(/^([^A-Za-z0-9\u0980-\u09FF(]+)\s*/),icon='';if(e){icon=e[1];t=t.slice(e[0].length)}
+var x=t.split(' · ');if(!icon&&x.length<2)return;h.textContent='';
+var add=function(c,v){var s=document.createElement('span');s.className=c;s.textContent=v;h.appendChild(s)};
+if(icon)add('em',icon);if(x.length>1){add('who',x.shift());add('what',x.join(' · '))}else add('what',t)});
+all('.sc p,.sc .c div').forEach(function(el){if(el.children.length)return;var s=el.textContent.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]});el.innerHTML=s.replace(/AkD Nexus|Nexus Haven|AkD Sanctuary|Lightning|AkD/,'<b class="nm">$&</b>')});
+})();
+/* → দিয়ে জোড়া ধাপগুলো এক সারিতে */
+[].slice.call(document.querySelectorAll('.sc>p')).forEach(function(p){if(p.textContent.trim()!='→')return;var a=p.previousElementSibling,b=p.nextElementSibling;if(!a||!b)return;
+var f=a.classList.contains('flow')?a:null;if(!f){if(!a.classList.contains('g'))return;f=document.createElement('div');f.className='flow';a.before(f);f.appendChild(a)}f.appendChild(p);f.appendChild(b)});

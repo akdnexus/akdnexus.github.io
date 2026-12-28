@@ -151,5 +151,5 @@ for f in glob.glob(P('*.html')) + glob.glob(P('characters', '*.html')):
     s = rd(f)
     if os.path.basename(f).startswith('google') or 'http-equiv="refresh"' in s or 'assets/fresh.js' in s: continue
     pre = '../' if os.path.dirname(f) != R else ''
-    s = s.replace('</body>', '<link rel="stylesheet" href="%sassets/fresh.css?v=1"><script src="%sassets/fresh.js?v=1"></script></body>' % (pre, pre), 1)
+    s = s.replace('</body>', '<link rel="stylesheet" href="%sassets/fresh.css?v=3"><script src="%sassets/fresh.js?v=3"></script></body>' % (pre, pre), 1)
     wr(f, s)
