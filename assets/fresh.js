@@ -46,7 +46,7 @@ var f=a.classList.contains('flow')?a:null;if(!f){if(!a.classList.contains('g'))r
 var P=window.NXP||'',all=function(s){return [].slice.call(document.querySelectorAll(s))};
 /* চরিত্র: game ধরে ভাঁজ; খোঁজা বা filter করলে সব খোলা */
 var G=all('.cg');
-if(G.length){G.forEach(function(g,i){var h=g.querySelector('h2');if(!h)return;if(i&&'#'+g.id!=location.hash)g.classList.add('shut');h.onclick=function(){g.classList.toggle('shut')}});
+if(G.length){G.forEach(function(g,i){var h=g.querySelector('h2');if(!h)return;h.onclick=function(){g.classList.toggle('shut')}});
 var q=document.querySelector('main input'),kind=false,set=function(){document.body.classList.toggle('filtering',kind||!!(q&&q.value.trim()))};
 if(q)q.addEventListener('input',set);
 all('main button').forEach(function(b){b.addEventListener('click',function(){kind=!/^সব/.test(b.textContent.trim());set()})});

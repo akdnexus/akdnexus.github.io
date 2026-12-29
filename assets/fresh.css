@@ -49,3 +49,10 @@ main>nav.sw:first-child{display:none}
 footer:not(.end){display:none!important}
 .memory .c{cursor:pointer}.memory .c::before{filter:grayscale(1) brightness(.6);animation:none}
 .memory .c.lit{box-shadow:0 0 40px #ffb34766,inset 0 0 40px #ffb34722!important;border-color:#ffb347!important}.memory .c.lit::before{filter:none;animation:flame 1.6s ease-in-out infinite}
+
+/* ── চরিত্র: ছোট ছবি, সব খোলা ── */
+.cg .cgrid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))!important;gap:8px!important}
+.cg .cc{padding:6px!important;font-size:12px}.cg .cc p{display:none!important}
+.cg .cc .cp,.cg .cc .cp img{width:100%!important;height:auto!important;aspect-ratio:3/4;object-fit:cover}
+.cg .cc h3,.cg .cc b,.cg .cc strong{font-size:13px!important;line-height:1.35;overflow-wrap:anywhere}
+.cg .cc small{font-size:9px!important;letter-spacing:1px!important}
