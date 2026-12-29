@@ -37,3 +37,15 @@ a.nxdoor{display:block;text-decoration:none;color:#f3ecda}a.nxdoor span{display:
 .tb{position:static!important}
 .flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0}.flow .g{display:block;margin:0;flex:0 1 210px}.flow>p{margin:0;color:var(--a);font-size:28px;animation:nudge 1.2s infinite}
 @keyframes nudge{50%{transform:translateX(6px)}}
+
+/* ── গোছানো ধাপ ২ ── */
+main .cc,.cc.nxrv{border-radius:14px!important}
+.cg>h2{cursor:pointer;display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid #e8c27233;padding:12px 0!important;margin:0!important}
+.cg>h2::after{content:"+";margin-left:auto;color:var(--g);font-size:26px}.cg:not(.shut)>h2::after{content:"−"}.cg:not(.shut)>h2{margin-bottom:14px!important}
+body:not(.filtering) .cg.shut>*:not(h2){display:none!important}body:not(.filtering) .cg{margin:0 auto!important;padding-top:0!important;padding-bottom:0!important}
+main>nav.sw:first-child{display:none}
+.tb{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scrollbar-width:none}.tb::-webkit-scrollbar{display:none}
+.canon .emb,.world .emb,.memory .emb{width:96px;height:96px}.canon .top,.world .top,.memory .top{padding:14px 0 6px}
+footer:not(.end){display:none!important}
+.memory .c{cursor:pointer}.memory .c::before{filter:grayscale(1) brightness(.6);animation:none}
+.memory .c.lit{box-shadow:0 0 40px #ffb34766,inset 0 0 40px #ffb34722!important;border-color:#ffb347!important}.memory .c.lit::before{filter:none;animation:flame 1.6s ease-in-out infinite}

@@ -40,3 +40,23 @@ all('.sc p,.sc .c div').forEach(function(el){if(el.children.length)return;var s=
 /* → দিয়ে জোড়া ধাপগুলো এক সারিতে */
 [].slice.call(document.querySelectorAll('.sc>p')).forEach(function(p){if(p.textContent.trim()!='→')return;var a=p.previousElementSibling,b=p.nextElementSibling;if(!a||!b)return;
 var f=a.classList.contains('flow')?a:null;if(!f){if(!a.classList.contains('g'))return;f=document.createElement('div');f.className='flow';a.before(f);f.appendChild(a)}f.appendChild(p);f.appendChild(b)});
+
+/* ── গোছানো ধাপ ২ ── */
+(function(){
+var P=window.NXP||'',all=function(s){return [].slice.call(document.querySelectorAll(s))};
+/* চরিত্র: game ধরে ভাঁজ; খোঁজা বা filter করলে সব খোলা */
+var G=all('.cg');
+if(G.length){G.forEach(function(g,i){var h=g.querySelector('h2');if(!h)return;if(i&&'#'+g.id!=location.hash)g.classList.add('shut');h.onclick=function(){g.classList.toggle('shut')}});
+var q=document.querySelector('main input'),kind=false,set=function(){document.body.classList.toggle('filtering',kind||!!(q&&q.value.trim()))};
+if(q)q.addEventListener('input',set);
+all('main button').forEach(function(b){b.addEventListener('click',function(){kind=!/^সব/.test(b.textContent.trim());set()})});
+addEventListener('hashchange',function(){var g=location.hash&&document.getElementById(location.hash.slice(1));if(g)g.classList.remove('shut')})}
+/* একটাই footer */
+if(!document.querySelector('footer.end')){var f=document.createElement('footer');f.className='end';f.innerHTML='<div class="arch"></div><p>Nothing is rewritten. Nothing is forgotten.<br>Every story continues.</p>'+[['গল্প','index.html#story'],['চরিত্র','characters.html'],['World Atlas','world.html'],['The Code','canon.html'],['স্মৃতিঘর','memory.html'],['About','about.html'],['YouTube','https://www.youtube.com/@AkDNexus'],['Instagram','https://www.instagram.com/alamin_dipto'],['Disclaimer','legal.html']].map(function(l){return '<a href="'+(l[1].indexOf('http')?P:'')+l[1]+'">'+l[0]+'</a>'}).join('');document.body.appendChild(f)}
+/* মানচিত্রে ঢাকা থেকে গাড়ি */
+var map=document.querySelector('.map');
+if(map&&!matchMedia('(prefers-reduced-motion:reduce)').matches){all('.map path').forEach(function(p,i){var d=p.getAttribute('d');if(!d)return;var t=document.createElementNS('http://www.w3.org/2000/svg','text');t.textContent=['🚗','🚌','🚆','🚕','🚙','✈️','🚢'][i%7];t.setAttribute('text-anchor','middle');t.setAttribute('y','5');t.style.pointerEvents='none';
+var m=document.createElementNS('http://www.w3.org/2000/svg','animateMotion');m.setAttribute('path',d);m.setAttribute('dur',(4+i%4)+'s');m.setAttribute('repeatCount','indefinite');t.appendChild(m);map.appendChild(t)})}
+/* স্মৃতিঘর: ছুঁলে মোমবাতি জ্বলে */
+all('.memory .c').forEach(function(c){c.tabIndex=0;c.onclick=function(){c.classList.toggle('lit')};c.onkeydown=function(e){if(e.key=='Enter')c.click()}});
+})();
