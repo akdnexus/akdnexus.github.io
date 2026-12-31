@@ -395,3 +395,7 @@ _sitemap += ''.join('<url><loc>%s%s</loc></url>\n' % (_base, u) for u in _urls)
 _sitemap += '</urlset>\n'
 write(P('sitemap.xml'), _sitemap)
 
+
+# বাড়তি সুবিধা
+import runpy
+runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "extras.py"))
