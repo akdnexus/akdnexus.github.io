@@ -60,3 +60,14 @@ for f in glob.glob(P('*.html')) + glob.glob(P('characters', '*.html')) + stories
     wr(f, s2.replace('</head>', '<!--hd-->' + tag + '<!--/hd--></head>', 1))
 wr(P('manifest.webmanifest'), json.dumps({'name': 'AkD Nexus', 'short_name': 'AkD Nexus', 'start_url': './index.html', 'display': 'standalone', 'background_color': '#070b18', 'theme_color': '#070b18', 'icons': [{'src': 'images/icon-%d.png' % n, 'sizes': '%dx%d' % (n, n), 'type': 'image/png'} for n in (192, 512)]}))
 print('বাড়তি সুবিধা: %d অধ্যায়ে পড়ার tool, %d চরিত্রে অধ্যায়ের link' % (len(stories), n_linked))
+
+# ── Timeline আর খালি Volume ──
+D = json.loads(rd(P('assets', 'data.js')).split('window.AKD=', 1)[1].rstrip().rstrip(';'))
+body = ''
+for v in D['volumes']:
+    cs = [c for c in D['chapters'] if c['vol'] == v['id']]
+    li = ''.join('<a href="%s"><small>%s</small><b>%d · %s</b></a>' % (c['url'], html.escape(c['day']), int(re.findall(r'\d+', c['url'])[-1]), html.escape(c['bn'])) for c in cs) or '<p>শীঘ্রই আসছে</p>'
+    body += '<h2>Volume %s · %s</h2><div class="tl">%s</div>' % (v['roman'], html.escape(v['bn']), li)
+nx = re.search(r'<!--nx-->.*?<!--/nx-->', rd(P('about.html')), re.S)
+wr(P('timeline.html'), '<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Timeline · AkD Nexus</title><meta name="description" content="AkD Nexus-এর গল্প দিন ধরে"><style>body{margin:0;background:#070b18;color:#f3ecda;font:16px/1.7 sans-serif}main{max-width:720px;margin:auto;padding:20px 18px;position:relative;z-index:1}h1,h2{color:#e2bd6b}.tl{border-left:2px solid #e2bd6b88;margin-left:6px;padding-left:22px}.tl a{display:block;position:relative;padding:10px 0;color:inherit;text-decoration:none;border-bottom:1px solid #26304f}.tl a:before{content:"";position:absolute;left:-29px;top:20px;width:12px;height:12px;border-radius:50%%;background:#070b18;border:2px solid #e2bd6b}.tl small{display:block;color:#9fa8c3}</style></head><body><main><h1>Timeline</h1>%s</main>%s</body></html>' % (body, nx.group(0) if nx else '<a href="index.html">Home</a>'))
+put(P('index.html'), 'tm', '<script>(function(){var w=document.getElementById("th"),m=document.getElementById("more");function f(){var t=document.getElementById("th");if(t&&!t.children.length){t.innerHTML="<p>শীঘ্রই আসছে</p>";m.hidden=true}else if(t&&!t.querySelector("p"))m.hidden=false}var v=document.getElementById("vols");if(v)v.addEventListener("click",function(){setTimeout(f)});var s=document.getElementById("story");if(s){var a=document.createElement("a");a.href="timeline.html";a.className="more";a.style.cssText="display:inline-block;margin-left:8px";a.textContent="Timeline";s.appendChild(a)}})();</script>')

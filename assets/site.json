@@ -15,6 +15,23 @@
       "bn": "সোনালি দরজার আগে",
       "en": "Before the Golden Gate",
       "tag": "একটা সুতো ধরে এগোও। প্রতিটা অধ্যায় একটা করে গিঁট।"
+    },
+    {
+      "id": 2,
+      "roman": "II",
+      "bn": "যে পথ ডাকে না",
+      "en": "The Path That Does Not Call",
+      "tag": "যে পথ ডাকে না, সেখানেও কেউ হাঁটে।",
+      "status": "সমাপ্ত"
+    },
+    {
+      "id": 3,
+      "roman": "III",
+      "bn": "Volume III",
+      "en": "",
+      "tag": "নতুন গল্প আসছে।",
+      "status": "চলমান",
+      "name_from_story": true
     }
   ],
   "codex": [

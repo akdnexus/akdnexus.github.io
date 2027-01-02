@@ -104,6 +104,12 @@ for _vid in sorted({c['vol'] for c in chapters} - {v['id'] for v in site['volume
                             'tag': _first['_vtag'] or 'নতুন Volume-এর গল্প চলছে।', '_auto_vol': True})
     print('নোট: Volume %d নিজে বানানো হলো (অধ্যায়ের লেখা থেকে)।' % _vid)
 _last_active = max([c['vol'] for c in chapters] or [1])
+# Volume-এর নাম প্রথম অধ্যায়ের header থেকে নেওয়া: <p>বাংলা নাম<br><span class="en">English</span></p>
+for v in site['volumes']:
+    _cs = [c for c in chapters if c['vol'] == v['id']]
+    if v.get('name_from_story') and _cs:
+        _m = re.search(r'<header\b.*?<p>([^<]+)<br\s*/?>\s*<span class="en">([^<]+)</span>\s*</p>', read(P(_cs[0]['url'])), re.S)
+        if _m: v['bn'], v['en'] = tx(_m.group(1)), tx(_m.group(2))
 for v in site['volumes']:
     if not v.get('status'): v['status'] = 'চলমান' if v['id'] >= _last_active else 'সমাপ্ত'
 volumes = []
